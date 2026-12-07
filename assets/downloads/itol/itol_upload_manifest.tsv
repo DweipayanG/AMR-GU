@@ -1,0 +1,71 @@
+scope	kind	file
+Cohort	Tree (Newick)	trees/tree_16s_rrna_ml.nwk
+Cohort	Tree (Newick)	trees/tree_core24_markers_ml.nwk
+Cohort	Tree (Newick)	trees/tree_rmlst50_concat_ml.nwk
+Cohort	Tree (Newick)	trees/whole_genome_mash_nj.nwk
+Cohort	iTOL Annotation	annotations/itol_00_labels.txt
+Cohort	iTOL Annotation	annotations/itol_01_tree_colors_species.txt
+Cohort	iTOL Annotation	annotations/itol_02_strip_species.txt
+Cohort	iTOL Annotation	annotations/itol_03_strip_genus.txt
+Cohort	iTOL Annotation	annotations/itol_04_strip_purity.txt
+Cohort	iTOL Annotation	annotations/itol_05_strip_concordance.txt
+Cohort	iTOL Annotation	annotations/itol_06_strip_mlst_scheme.txt
+Cohort	iTOL Annotation	annotations/itol_07_text_mlst_rst.txt
+Cohort	iTOL Annotation	annotations/itol_08_binary_markers.txt
+Cohort	iTOL Annotation	annotations/itol_09a_heatmap_copy_numbers.txt
+Cohort	iTOL Annotation	annotations/itol_09b_heatmap_completeness_ani.txt
+Cohort	iTOL Annotation	annotations/itol_10a_bar_genome_mb.txt
+Cohort	iTOL Annotation	annotations/itol_10b_bar_gc_pct.txt
+Cohort	iTOL Annotation	annotations/itol_10c_bar_hk_pct.txt
+Cohort	iTOL Annotation	annotations/itol_11_binary_amr_mobile.txt
+Cohort	iTOL Annotation	annotations/itol_12_popup_info.txt
+Species:abaumannii	TSV	species_trees/abaumannii/abaumannii_core_alignment_qc.tsv
+Species:abaumannii	TSV	species_trees/abaumannii/abaumannii_pairwise_core_snps.tsv
+Species:abaumannii	TXT	species_trees/abaumannii/itol_abaumannii_bar_core_cov.txt
+Species:abaumannii	TXT	species_trees/abaumannii/itol_abaumannii_binary_amr_plasmids.txt
+Species:abaumannii	ZIP	species_trees/abaumannii/itol_abaumannii_bundle.zip
+Species:abaumannii	TXT	species_trees/abaumannii/itol_abaumannii_labels.txt
+Species:abaumannii	TXT	species_trees/abaumannii/itol_abaumannii_strip_purity.txt
+Species:abaumannii	TXT	species_trees/abaumannii/itol_abaumannii_strip_st.txt
+Species:abaumannii	NWK	species_trees/abaumannii/tree_abaumannii_core_snp_ml.nwk
+Species:abaumannii	NWK	species_trees/abaumannii/tree_abaumannii_parsnp_fasttree.nwk
+Species:ecoli	TSV	species_trees/ecoli/ecoli_core_alignment_qc.tsv
+Species:ecoli	TSV	species_trees/ecoli/ecoli_pairwise_core_snps.tsv
+Species:ecoli	TXT	species_trees/ecoli/itol_ecoli_bar_core_cov.txt
+Species:ecoli	TXT	species_trees/ecoli/itol_ecoli_binary_amr_plasmids.txt
+Species:ecoli	ZIP	species_trees/ecoli/itol_ecoli_bundle.zip
+Species:ecoli	TXT	species_trees/ecoli/itol_ecoli_labels.txt
+Species:ecoli	TXT	species_trees/ecoli/itol_ecoli_strip_purity.txt
+Species:ecoli	TXT	species_trees/ecoli/itol_ecoli_strip_st.txt
+Species:ecoli	NWK	species_trees/ecoli/tree_ecoli_core_snp_ml.nwk
+Species:ecoli	NWK	species_trees/ecoli/tree_ecoli_parsnp_fasttree.nwk
+Species:klebsiella	TXT	species_trees/klebsiella/itol_klebsiella_bar_core_cov.txt
+Species:klebsiella	TXT	species_trees/klebsiella/itol_klebsiella_binary_amr_plasmids.txt
+Species:klebsiella	ZIP	species_trees/klebsiella/itol_klebsiella_bundle.zip
+Species:klebsiella	TXT	species_trees/klebsiella/itol_klebsiella_labels.txt
+Species:klebsiella	TXT	species_trees/klebsiella/itol_klebsiella_strip_purity.txt
+Species:klebsiella	TXT	species_trees/klebsiella/itol_klebsiella_strip_st.txt
+Species:klebsiella	TSV	species_trees/klebsiella/klebsiella_core_alignment_qc.tsv
+Species:klebsiella	TSV	species_trees/klebsiella/klebsiella_pairwise_core_snps.tsv
+Species:klebsiella	NWK	species_trees/klebsiella/tree_klebsiella_core_snp_ml.nwk
+Species:klebsiella	NWK	species_trees/klebsiella/tree_klebsiella_parsnp_fasttree.nwk
+Species:paeruginosa	TXT	species_trees/paeruginosa/itol_paeruginosa_bar_core_cov.txt
+Species:paeruginosa	TXT	species_trees/paeruginosa/itol_paeruginosa_binary_amr_plasmids.txt
+Species:paeruginosa	ZIP	species_trees/paeruginosa/itol_paeruginosa_bundle.zip
+Species:paeruginosa	TXT	species_trees/paeruginosa/itol_paeruginosa_labels.txt
+Species:paeruginosa	TXT	species_trees/paeruginosa/itol_paeruginosa_strip_purity.txt
+Species:paeruginosa	TXT	species_trees/paeruginosa/itol_paeruginosa_strip_st.txt
+Species:paeruginosa	TSV	species_trees/paeruginosa/paeruginosa_core_alignment_qc.tsv
+Species:paeruginosa	TSV	species_trees/paeruginosa/paeruginosa_pairwise_core_snps.tsv
+Species:paeruginosa	NWK	species_trees/paeruginosa/tree_paeruginosa_core_snp_ml.nwk
+Species:paeruginosa	NWK	species_trees/paeruginosa/tree_paeruginosa_parsnp_fasttree.nwk
+Species:saureus	TXT	species_trees/saureus/itol_saureus_bar_core_cov.txt
+Species:saureus	TXT	species_trees/saureus/itol_saureus_binary_amr_plasmids.txt
+Species:saureus	ZIP	species_trees/saureus/itol_saureus_bundle.zip
+Species:saureus	TXT	species_trees/saureus/itol_saureus_labels.txt
+Species:saureus	TXT	species_trees/saureus/itol_saureus_strip_purity.txt
+Species:saureus	TXT	species_trees/saureus/itol_saureus_strip_st.txt
+Species:saureus	TSV	species_trees/saureus/saureus_core_alignment_qc.tsv
+Species:saureus	TSV	species_trees/saureus/saureus_pairwise_core_snps.tsv
+Species:saureus	NWK	species_trees/saureus/tree_saureus_core_snp_ml.nwk
+Species:saureus	NWK	species_trees/saureus/tree_saureus_parsnp_fasttree.nwk

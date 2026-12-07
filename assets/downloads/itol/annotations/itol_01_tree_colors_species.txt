@@ -1,0 +1,439 @@
+TREE_COLORS
+SEPARATOR TAB
+DATA
+GU02KP	range	#2563eb	Escherichia coli
+GU02KP	label	#2563eb	normal
+GU03KS	range	#2563eb	Escherichia coli
+GU03KS	label	#2563eb	normal
+GU113PA	range	#2563eb	Escherichia coli
+GU113PA	label	#2563eb	normal
+GU114EC	range	#2563eb	Escherichia coli
+GU114EC	label	#2563eb	normal
+GU116EC	range	#2563eb	Escherichia coli
+GU116EC	label	#2563eb	normal
+GU117EC	range	#2563eb	Escherichia coli
+GU117EC	label	#2563eb	normal
+GU124KP	range	#2563eb	Escherichia coli
+GU124KP	label	#2563eb	normal
+GU125EC	range	#dc2626	Pseudomonas aeruginosa
+GU125EC	label	#dc2626	normal
+GU126EC	range	#2563eb	Escherichia coli
+GU126EC	label	#2563eb	normal
+GU128EC	range	#2563eb	Escherichia coli
+GU128EC	label	#2563eb	normal
+GU131AC	range	#2563eb	Escherichia coli
+GU131AC	label	#2563eb	normal
+GU134ABC	range	#2563eb	Escherichia coli
+GU134ABC	label	#2563eb	normal
+GU204KS	range	#059669	Klebsiella pneumoniae
+GU204KS	label	#059669	normal
+GU207KS	range	#059669	Klebsiella pneumoniae
+GU207KS	label	#059669	normal
+GU210PS	range	#2563eb	Escherichia coli
+GU210PS	label	#2563eb	normal
+GU218PS	range	#2563eb	Escherichia coli
+GU218PS	label	#2563eb	normal
+GU219EC	range	#db2777	Alcaligenes pakistanensis
+GU219EC	label	#db2777	normal
+GU220MRSA	range	#d97706	Staphylococcus aureus
+GU220MRSA	label	#d97706	normal
+GU222KP	range	#059669	Klebsiella pneumoniae
+GU222KP	label	#059669	normal
+GU236KS	range	#0284c7	Alcaligenes faecalis,Escherichia coli
+GU236KS	label	#0284c7	normal
+GU237KS	range	#059669	Klebsiella pneumoniae
+GU237KS	label	#059669	normal
+GU238EC	range	#0891b2	Klebsiella quasipneumoniae
+GU238EC	label	#0891b2	normal
+GU244KS	range	#059669	Klebsiella pneumoniae
+GU244KS	label	#059669	normal
+GU245AB	range	#7c3aed	Acinetobacter baumannii
+GU245AB	label	#7c3aed	normal
+GU246KS	range	#a21caf	Citrobacter sedlakii
+GU246KS	label	#a21caf	normal
+GU332PA	range	#dc2626	Pseudomonas aeruginosa
+GU332PA	label	#dc2626	normal
+GU355KP	range	#2563eb	Escherichia coli
+GU355KP	label	#2563eb	normal
+GU357KP	range	#2563eb	Escherichia coli
+GU357KP	label	#2563eb	normal
+GU358EC	range	#2563eb	Escherichia coli
+GU358EC	label	#2563eb	normal
+GU360MRSA	range	#dc2626	Pseudomonas aeruginosa
+GU360MRSA	label	#dc2626	normal
+GU361KS	range	#059669	Klebsiella pneumoniae
+GU361KS	label	#059669	normal
+GU362AS	range	#ca8a04	Unclassified plasmid/fragment (ColE1 rop+)
+GU362AS	label	#ca8a04	normal
+GU372EC	range	#2563eb	Escherichia coli
+GU372EC	label	#2563eb	normal
+GU373KS	range	#dc2626	Pseudomonas aeruginosa
+GU373KS	label	#dc2626	normal
+GU375EC	range	#94a3b8	Citrobacter portucalensis
+GU375EC	label	#94a3b8	normal
+GU376AS	range	#7c3aed	Acinetobacter baumannii
+GU376AS	label	#7c3aed	normal
+GU378PM	range	#65a30d	Proteus mirabilis
+GU378PM	label	#65a30d	normal
+GU380KS	range	#059669	Klebsiella pneumoniae
+GU380KS	label	#059669	normal
+GU383EC	range	#2563eb	Escherichia coli
+GU383EC	label	#2563eb	normal
+GU387PA	range	#dc2626	Pseudomonas aeruginosa
+GU387PA	label	#dc2626	normal
+GU389KS	range	#059669	Klebsiella pneumoniae
+GU389KS	label	#059669	normal
+GU391KP	range	#dc2626	Pseudomonas aeruginosa
+GU391KP	label	#dc2626	normal
+GU393EC	range	#2563eb	Escherichia coli
+GU393EC	label	#2563eb	normal
+GU401SM	range	#94a3b8	Serratia sarumanii
+GU401SM	label	#94a3b8	normal
+GU403EC	range	#2563eb	Escherichia coli
+GU403EC	label	#2563eb	normal
+GU414SA	range	#059669	Klebsiella pneumoniae
+GU414SA	label	#059669	normal
+GU416KS	range	#059669	Klebsiella pneumoniae
+GU416KS	label	#059669	normal
+GU417PA	range	#dc2626	Pseudomonas aeruginosa
+GU417PA	label	#dc2626	normal
+GU420CNS	range	#94a3b8	Staphylococcus epidermidis
+GU420CNS	label	#94a3b8	normal
+GU421KS	range	#059669	Klebsiella pneumoniae
+GU421KS	label	#059669	normal
+GU422EC	range	#7c3aed	Acinetobacter baumannii
+GU422EC	label	#7c3aed	normal
+GU423PA	range	#dc2626	Pseudomonas aeruginosa
+GU423PA	label	#dc2626	normal
+GU424EC	range	#2563eb	Escherichia coli
+GU424EC	label	#2563eb	normal
+GU425EC	range	#2563eb	Escherichia coli
+GU425EC	label	#2563eb	normal
+GU426EA	range	#dc2626	Pseudomonas aeruginosa
+GU426EA	label	#dc2626	normal
+GU428KS	range	#059669	Klebsiella pneumoniae
+GU428KS	label	#059669	normal
+GU429AS	range	#7c3aed	Acinetobacter baumannii
+GU429AS	label	#7c3aed	normal
+GU431PA	range	#dc2626	Pseudomonas aeruginosa
+GU431PA	label	#dc2626	normal
+GU433KS	range	#059669	Klebsiella pneumoniae
+GU433KS	label	#059669	normal
+GU435AS	range	#7c3aed	Acinetobacter baumannii
+GU435AS	label	#7c3aed	normal
+GU437KS	range	#059669	Klebsiella pneumoniae
+GU437KS	label	#059669	normal
+GU438SA	range	#d97706	Staphylococcus aureus
+GU438SA	label	#d97706	normal
+GU439EC	range	#2563eb	Escherichia coli
+GU439EC	label	#2563eb	normal
+GU440EC	range	#2563eb	Escherichia coli
+GU440EC	label	#2563eb	normal
+GU444SA	range	#94a3b8	Klebsiella pneumoniae,Staphylococcus aureus
+GU444SA	label	#94a3b8	normal
+GU445PV	range	#65a30d	Proteus mirabilis
+GU445PV	label	#65a30d	normal
+GU447EC	range	#059669	Klebsiella pneumoniae
+GU447EC	label	#059669	normal
+GU451KS	range	#059669	Klebsiella pneumoniae
+GU451KS	label	#059669	normal
+GU452EC	range	#2563eb	Escherichia coli
+GU452EC	label	#2563eb	normal
+GU508SA	range	#d97706	Staphylococcus aureus
+GU508SA	label	#d97706	normal
+GU509SA	range	#d97706	Staphylococcus aureus
+GU509SA	label	#d97706	normal
+GU511KS	range	#059669	Klebsiella pneumoniae
+GU511KS	label	#059669	normal
+GU512MRSA	range	#d97706	Staphylococcus aureus
+GU512MRSA	label	#d97706	normal
+GU514EC	range	#2563eb	Escherichia coli
+GU514EC	label	#2563eb	normal
+GU515KS	range	#059669	Klebsiella pneumoniae
+GU515KS	label	#059669	normal
+GU516EC	range	#2563eb	Escherichia coli
+GU516EC	label	#2563eb	normal
+GU518AS	range	#94a3b8	Stenotrophomonas
+GU518AS	label	#94a3b8	normal
+GU519ES	range	#059669	Klebsiella pneumoniae
+GU519ES	label	#059669	normal
+GU520KS	range	#059669	Klebsiella pneumoniae
+GU520KS	label	#059669	normal
+GU521KS	range	#0891b2	Klebsiella quasipneumoniae
+GU521KS	label	#0891b2	normal
+GU522EC	range	#2563eb	Escherichia coli
+GU522EC	label	#2563eb	normal
+GU524KS	range	#059669	Klebsiella pneumoniae
+GU524KS	label	#059669	normal
+GU525EC	range	#2563eb	Escherichia coli
+GU525EC	label	#2563eb	normal
+GU527KS	range	#059669	Klebsiella pneumoniae
+GU527KS	label	#059669	normal
+GU528KS	range	#059669	Klebsiella pneumoniae
+GU528KS	label	#059669	normal
+GU529PA	range	#dc2626	Pseudomonas aeruginosa
+GU529PA	label	#dc2626	normal
+GU530EC	range	#2563eb	Escherichia coli
+GU530EC	label	#2563eb	normal
+GU531PA	range	#0d9488	Enterococcus faecalis
+GU531PA	label	#0d9488	normal
+GU535EC	range	#2563eb	Escherichia coli
+GU535EC	label	#2563eb	normal
+GU599KS	range	#2563eb	Escherichia coli
+GU599KS	label	#2563eb	normal
+GU600EC	range	#2563eb	Escherichia coli
+GU600EC	label	#2563eb	normal
+GU601ST	range	#059669	Klebsiella pneumoniae
+GU601ST	label	#059669	normal
+GU602KS	range	#dc2626	Pseudomonas aeruginosa
+GU602KS	label	#dc2626	normal
+GU603EC	range	#7c3aed	Acinetobacter baumannii
+GU603EC	label	#7c3aed	normal
+GU605PS	range	#9333ea	Pseudomonas paraeruginosa
+GU605PS	label	#9333ea	normal
+GU607EC	range	#059669	Klebsiella pneumoniae
+GU607EC	label	#059669	normal
+GU608AB	range	#dc2626	Pseudomonas aeruginosa
+GU608AB	label	#dc2626	normal
+GU609EF	range	#ea580c	Enterobacter cloacae
+GU609EF	label	#ea580c	normal
+GU610AB	range	#2563eb	Escherichia coli
+GU610AB	label	#2563eb	normal
+GU612PS	range	#94a3b8	Achromobacter xylosoxidans
+GU612PS	label	#94a3b8	normal
+GU614SS	range	#059669	Klebsiella pneumoniae
+GU614SS	label	#059669	normal
+GU615MRSA	range	#dc2626	Pseudomonas aeruginosa
+GU615MRSA	label	#dc2626	normal
+GU616EC	range	#ea580c	Enterobacter cloacae
+GU616EC	label	#ea580c	normal
+GU617KS	range	#9333ea	Pseudomonas paraeruginosa
+GU617KS	label	#9333ea	normal
+GU618KS	range	#d97706	Staphylococcus aureus
+GU618KS	label	#d97706	normal
+GU619AS	range	#d97706	Staphylococcus aureus
+GU619AS	label	#d97706	normal
+GU620MRSA	range	#059669	Klebsiella pneumoniae
+GU620MRSA	label	#059669	normal
+GU622KS	range	#0891b2	Klebsiella quasipneumoniae
+GU622KS	label	#0891b2	normal
+GU623PA	range	#0891b2	Klebsiella quasipneumoniae
+GU623PA	label	#0891b2	normal
+GU624KS	range	#059669	Klebsiella pneumoniae
+GU624KS	label	#059669	normal
+GU625EC	range	#4f46e5	Salmonella enterica
+GU625EC	label	#4f46e5	normal
+GU626PS	range	#059669	Klebsiella pneumoniae
+GU626PS	label	#059669	normal
+GU628SE	range	#059669	Klebsiella pneumoniae
+GU628SE	label	#059669	normal
+GU629PA	range	#7c3aed	Acinetobacter baumannii
+GU629PA	label	#7c3aed	normal
+GU630ENC	range	#059669	Klebsiella pneumoniae
+GU630ENC	label	#059669	normal
+GU631PA	range	#2563eb	Escherichia coli
+GU631PA	label	#2563eb	normal
+GU632MRSA	range	#059669	Klebsiella pneumoniae
+GU632MRSA	label	#059669	normal
+GU633MRSA	range	#7c3aed	Acinetobacter baumannii
+GU633MRSA	label	#7c3aed	normal
+GU634KS	range	#7c3aed	Acinetobacter baumannii
+GU634KS	label	#7c3aed	normal
+GU639KS	range	#dc2626	Pseudomonas aeruginosa
+GU639KS	label	#dc2626	normal
+GU668EF	range	#dc2626	Pseudomonas aeruginosa
+GU668EF	label	#dc2626	normal
+GU669KS	range	#059669	Klebsiella pneumoniae
+GU669KS	label	#059669	normal
+GU675EC	range	#2563eb	Escherichia coli
+GU675EC	label	#2563eb	normal
+GU676PA	range	#dc2626	Pseudomonas aeruginosa
+GU676PA	label	#dc2626	normal
+GU677ST	range	#4f46e5	Salmonella enterica
+GU677ST	label	#4f46e5	normal
+GU678EC	range	#ea580c	Enterobacter cloacae
+GU678EC	label	#ea580c	normal
+GU679KS	range	#059669	Klebsiella pneumoniae
+GU679KS	label	#059669	normal
+GU681PA	range	#2563eb	Escherichia coli
+GU681PA	label	#2563eb	normal
+GU682ES	range	#b45309	Enterococcus faecium
+GU682ES	label	#b45309	normal
+GU683BC	range	#94a3b8	Burkholderia reimsis
+GU683BC	label	#94a3b8	normal
+GU684AS	range	#7c3aed	Acinetobacter baumannii
+GU684AS	label	#7c3aed	normal
+GU687EC	range	#2563eb	Escherichia coli
+GU687EC	label	#2563eb	normal
+GU688KP	range	#7c3aed	Acinetobacter baumannii
+GU688KP	label	#7c3aed	normal
+GU689EC	range	#7c3aed	Acinetobacter baumannii
+GU689EC	label	#7c3aed	normal
+GU690EC	range	#2563eb	Escherichia coli
+GU690EC	label	#2563eb	normal
+GU691EC	range	#2563eb	Escherichia coli
+GU691EC	label	#2563eb	normal
+GU692KP	range	#2563eb	Escherichia coli
+GU692KP	label	#2563eb	normal
+GU693EC	range	#2563eb	Escherichia coli
+GU693EC	label	#2563eb	normal
+GU694MRSA	range	#d97706	Staphylococcus aureus
+GU694MRSA	label	#d97706	normal
+GU695EC	range	#2563eb	Escherichia coli
+GU695EC	label	#2563eb	normal
+GU698EC	range	#2563eb	Escherichia coli
+GU698EC	label	#2563eb	normal
+GU699KS	range	#db2777	Alcaligenes pakistanensis
+GU699KS	label	#db2777	normal
+GU700EC	range	#db2777	Alcaligenes pakistanensis
+GU700EC	label	#db2777	normal
+GU702EC	range	#94a3b8	Lysinibacillus capsici
+GU702EC	label	#94a3b8	normal
+GU705EC	range	#2563eb	Escherichia coli
+GU705EC	label	#2563eb	normal
+GU707EC	range	#7c3aed	Acinetobacter baumannii
+GU707EC	label	#7c3aed	normal
+GU711KP	range	#94a3b8	Providencia manganoxydans
+GU711KP	label	#94a3b8	normal
+GU713PS	range	#1d4ed8	Providencia huashanensis
+GU713PS	label	#1d4ed8	normal
+GU714EC	range	#1d4ed8	Providencia huashanensis
+GU714EC	label	#1d4ed8	normal
+GU715AS	range	#94a3b8	Acinetobacter schindleri
+GU715AS	label	#94a3b8	normal
+GU716EC	range	#059669	Klebsiella pneumoniae
+GU716EC	label	#059669	normal
+GU742KS	range	#be123c	Serratia nematodiphila
+GU742KS	label	#be123c	normal
+GU743EC	range	#94a3b8	Enterobacter hormaechei
+GU743EC	label	#94a3b8	normal
+GU746ES	range	#059669	Klebsiella pneumoniae
+GU746ES	label	#059669	normal
+GU747KS	range	#2563eb	Escherichia coli
+GU747KS	label	#2563eb	normal
+GU748EC	range	#94a3b8	Citrobacter freundii
+GU748EC	label	#94a3b8	normal
+GU749ENC	range	#be123c	Serratia nematodiphila
+GU749ENC	label	#be123c	normal
+GU750KS	range	#059669	Klebsiella pneumoniae
+GU750KS	label	#059669	normal
+GU751PA	range	#dc2626	Pseudomonas aeruginosa
+GU751PA	label	#dc2626	normal
+GU752EC	range	#94a3b8	Agrobacterium tumefaciens
+GU752EC	label	#94a3b8	normal
+GU753EC	range	#2563eb	Escherichia coli
+GU753EC	label	#2563eb	normal
+GU754EC	range	#2563eb	Escherichia coli
+GU754EC	label	#2563eb	normal
+GU755KS	range	#059669	Klebsiella pneumoniae
+GU755KS	label	#059669	normal
+GU756SA	range	#059669	Klebsiella pneumoniae
+GU756SA	label	#059669	normal
+GU757PA	range	#dc2626	Pseudomonas aeruginosa
+GU757PA	label	#dc2626	normal
+GU758KS	range	#059669	Klebsiella pneumoniae
+GU758KS	label	#059669	normal
+GU759EC	range	#dc2626	Pseudomonas aeruginosa
+GU759EC	label	#dc2626	normal
+GU763PA	range	#dc2626	Pseudomonas aeruginosa
+GU763PA	label	#dc2626	normal
+GU764EC	range	#2563eb	Escherichia coli
+GU764EC	label	#2563eb	normal
+GU766ES	range	#b45309	Enterococcus faecium
+GU766ES	label	#b45309	normal
+GU767KS	range	#059669	Klebsiella pneumoniae
+GU767KS	label	#059669	normal
+GU768KS	range	#059669	Klebsiella pneumoniae
+GU768KS	label	#059669	normal
+GU769KS	range	#059669	Klebsiella pneumoniae
+GU769KS	label	#059669	normal
+GU770VC	range	#2563eb	Escherichia coli
+GU770VC	label	#2563eb	normal
+GU771VC	range	#2563eb	Escherichia coli
+GU771VC	label	#2563eb	normal
+GU772VC	range	#dc2626	Pseudomonas aeruginosa
+GU772VC	label	#dc2626	normal
+GU773EC	range	#2563eb	Escherichia coli
+GU773EC	label	#2563eb	normal
+GU774EC	range	#dc2626	Pseudomonas aeruginosa
+GU774EC	label	#dc2626	normal
+GU775KP	range	#2563eb	Escherichia coli
+GU775KP	label	#2563eb	normal
+GU776EC	range	#7c3aed	Acinetobacter baumannii
+GU776EC	label	#7c3aed	normal
+GU777EC	range	#2563eb	Escherichia coli
+GU777EC	label	#2563eb	normal
+GU778KP	range	#2563eb	Escherichia coli
+GU778KP	label	#2563eb	normal
+GU780PA	range	#dc2626	Pseudomonas aeruginosa
+GU780PA	label	#dc2626	normal
+GU781EC	range	#dc2626	Pseudomonas aeruginosa
+GU781EC	label	#dc2626	normal
+GU782SA	range	#d97706	Staphylococcus aureus
+GU782SA	label	#d97706	normal
+GU783PA	range	#dc2626	Pseudomonas aeruginosa
+GU783PA	label	#dc2626	normal
+GU848SG	range	#94a3b8	Streptococcus gordonii
+GU848SG	label	#94a3b8	normal
+GU849MRSA	range	#d97706	Staphylococcus aureus
+GU849MRSA	label	#d97706	normal
+GU850KP	range	#059669	Klebsiella pneumoniae
+GU850KP	label	#059669	normal
+GU851PA	range	#dc2626	Pseudomonas aeruginosa
+GU851PA	label	#dc2626	normal
+GU852KS	range	#059669	Klebsiella pneumoniae
+GU852KS	label	#059669	normal
+GU854KS	range	#0891b2	Klebsiella quasipneumoniae
+GU854KS	label	#0891b2	normal
+GU855EC	range	#2563eb	Escherichia coli
+GU855EC	label	#2563eb	normal
+GU856KS	range	#059669	Klebsiella pneumoniae
+GU856KS	label	#059669	normal
+GU857ST	range	#4f46e5	Salmonella enterica
+GU857ST	label	#4f46e5	normal
+GU858KS	range	#0891b2	Klebsiella quasipneumoniae
+GU858KS	label	#0891b2	normal
+GU859SA	range	#d97706	Staphylococcus aureus
+GU859SA	label	#d97706	normal
+GU860EC	range	#2563eb	Escherichia coli
+GU860EC	label	#2563eb	normal
+GU861PM	range	#65a30d	Proteus mirabilis
+GU861PM	label	#65a30d	normal
+GU862EC	range	#2563eb	Escherichia coli
+GU862EC	label	#2563eb	normal
+GU863KS	range	#059669	Klebsiella pneumoniae
+GU863KS	label	#059669	normal
+GU864EC	range	#2563eb	Escherichia coli
+GU864EC	label	#2563eb	normal
+GU886KP	range	#059669	Klebsiella pneumoniae
+GU886KP	label	#059669	normal
+GU887EC	range	#2563eb	Escherichia coli
+GU887EC	label	#2563eb	normal
+GU888EC	range	#2563eb	Escherichia coli
+GU888EC	label	#2563eb	normal
+GU889EC	range	#2563eb	Escherichia coli
+GU889EC	label	#2563eb	normal
+GU890ES	range	#0d9488	Enterococcus faecalis
+GU890ES	label	#0d9488	normal
+GU892CNS	range	#94a3b8	Staphylococcus warneri
+GU892CNS	label	#94a3b8	normal
+GU895KS	range	#059669	Klebsiella pneumoniae
+GU895KS	label	#059669	normal
+GU896AS	range	#7c3aed	Acinetobacter baumannii
+GU896AS	label	#7c3aed	normal
+GU897MRSA	range	#d97706	Staphylococcus aureus
+GU897MRSA	label	#d97706	normal
+GU898AS	range	#dc2626	Pseudomonas aeruginosa
+GU898AS	label	#dc2626	normal
+GU900SM	range	#dc2626	Pseudomonas aeruginosa
+GU900SM	label	#dc2626	normal
+GU902MRSA	range	#d97706	Staphylococcus aureus
+GU902MRSA	label	#d97706	normal
+GU903KS	range	#15803d	Staphylococcus haemolyticus
+GU903KS	label	#15803d	normal
+GU905CNS	range	#15803d	Staphylococcus haemolyticus
+GU905CNS	label	#15803d	normal
+GU906AS	range	#7c3aed	Acinetobacter baumannii
+GU906AS	label	#7c3aed	normal
+GU907MRSA	range	#d97706	Staphylococcus aureus
+GU907MRSA	label	#d97706	normal

@@ -1,0 +1,94 @@
+group,method,whonet_field,category,resistant_cutoff,CLSI_BIT_table,CLSI_BIT_row
+acinetobacter,mic,AMK_NM,Aminoglycosides,32,MIC BP Table,15
+acinetobacter,mic,FEP_NM,Extended-spectrum cephalosporins,32,MIC BP Table,17
+acinetobacter,mic,CTX_NM,Extended-spectrum cephalosporins,64,MIC BP Table,19
+acinetobacter,mic,CAZ_NM,Extended-spectrum cephalosporins,32,MIC BP Table,20
+acinetobacter,mic,CRO_NM,Extended-spectrum cephalosporins,64,MIC BP Table,21
+acinetobacter,mic,CIP_NM,Fluoroquinolones,4,MIC BP Table,22
+acinetobacter,mic,GEN_NM,Aminoglycosides,8,MIC BP Table,26
+acinetobacter,mic,IPM_NM,Carbapenems,8,MIC BP Table,27
+acinetobacter,mic,LVX_NM,Fluoroquinolones,8,MIC BP Table,28
+acinetobacter,mic,MEM_NM,Carbapenems,8,MIC BP Table,29
+acinetobacter,mic,MNO_NM,Tetracyclines,4,MIC BP Table,30
+acinetobacter,mic,TZP_NM,Antipseudomonal penicillins with beta-lactamase inhibitors,128,MIC BP Table,33
+acinetobacter,mic,TOB_NM,Aminoglycosides,8,MIC BP Table,38
+enteric,mic,AMK_NM,Aminoglycosides,16,MIC BP Table,192
+enteric,mic,ATM_NM,Monobactams,16,MIC BP Table,196
+enteric,mic,FEP_NM,Extended-spectrum cephalosporins,16,MIC BP Table,201
+enteric,mic,CTX_NM,Extended-spectrum cephalosporins,4,MIC BP Table,209
+enteric,mic,CAZ_NM,Extended-spectrum cephalosporins,16,MIC BP Table,215
+enteric,mic,CRO_NM,Extended-spectrum cephalosporins,4,MIC BP Table,221
+enteric,mic,ETP_NM,Carbapenems,2,MIC BP Table,230
+enteric,mic,GEN_NM,Aminoglycosides,8,MIC BP Table,233
+enteric,mic,MEM_NM,Carbapenems,4,MIC BP Table,240
+enteric,mic,TZP_NM,Antipseudomonal penicillins with beta-lactamase inhibitors,32,MIC BP Table,251
+enteric,mic,TOB_NM,Aminoglycosides,8,MIC BP Table,261
+enteric,mic,CIP_NM,Fluoroquinolones,1,MIC BP Table,264
+enterococcus,mic,AMP_NM,Penicillins,16,MIC BP Table,286
+enterococcus,mic,LNZ_NM,Oxazolidinones,8,MIC BP Table,293
+enterococcus,mic,MNO_NM,Tetracyclines,16,MIC BP Table,294
+enterococcus,mic,VAN_NM,Glycopeptides,32,MIC BP Table,301
+pseudomonas,mic,ATM_NM,Monobactams,32,MIC BP Table,547
+pseudomonas,mic,FEP_NM,Extended-spectrum cephalosporins,32,MIC BP Table,548
+pseudomonas,mic,CAZ_NM,Extended-spectrum cephalosporins,32,MIC BP Table,551
+pseudomonas,mic,CIP_NM,Fluoroquinolones,2,MIC BP Table,554
+pseudomonas,mic,IPM_NM,Carbapenems,8,MIC BP Table,559
+pseudomonas,mic,LVX_NM,Fluoroquinolones,4,MIC BP Table,561
+pseudomonas,mic,MEM_NM,Carbapenems,8,MIC BP Table,563
+pseudomonas,mic,TZP_NM,Antipseudomonal penicillins with beta-lactamase inhibitors,64,MIC BP Table,568
+pseudomonas,mic,TOB_NM,Aminoglycosides,4,MIC BP Table,571
+staph,mic,CIP_NM,Fluoroquinolones,4,MIC BP Table,591
+staph,mic,CLI_NM,Lincosamides,4,MIC BP Table,593
+staph,mic,ERY_NM,Macrolides,8,MIC BP Table,599
+staph,mic,GEN_NM,Aminoglycosides,16,MIC BP Table,602
+staph,mic,LNZ_NM,Oxazolidinones,8,MIC BP Table,605
+staph,mic,MNO_NM,Tetracyclines,16,MIC BP Table,607
+staph,mic,RIF_NM,Ansamycins,4,MIC BP Table,614
+staph,mic,TCY_NM,Tetracyclines,16,MIC BP Table,618
+staph,mic,OXA_NM,Methicillin surrogate,4,MIC BP Table,623
+acinetobacter,disk,AMK_ND30,Aminoglycosides,16,DD BP Table,2
+acinetobacter,disk,FEP_ND30,Extended-spectrum cephalosporins,14,DD BP Table,4
+acinetobacter,disk,CTX_ND30,Extended-spectrum cephalosporins,14,DD BP Table,6
+acinetobacter,disk,CAZ_ND30,Extended-spectrum cephalosporins,14,DD BP Table,7
+acinetobacter,disk,CRO_ND30,Extended-spectrum cephalosporins,13,DD BP Table,8
+acinetobacter,disk,CIP_ND5,Fluoroquinolones,15,DD BP Table,9
+acinetobacter,disk,GEN_ND10,Aminoglycosides,13,DD BP Table,12
+acinetobacter,disk,IPM_ND10,Carbapenems,18,DD BP Table,13
+acinetobacter,disk,LVX_ND5,Fluoroquinolones,13,DD BP Table,14
+acinetobacter,disk,MEM_ND10,Carbapenems,14,DD BP Table,15
+acinetobacter,disk,MNO_ND30,Tetracyclines,17,DD BP Table,16
+acinetobacter,disk,TZP_ND100,Antipseudomonal penicillins with beta-lactamase inhibitors,17,DD BP Table,18
+acinetobacter,disk,TOB_ND10,Aminoglycosides,12,DD BP Table,21
+enteric,disk,AMK_ND30,Aminoglycosides,16,DD BP Table,72
+enteric,disk,ATM_ND30,Monobactams,17,DD BP Table,76
+enteric,disk,FEP_ND30,Extended-spectrum cephalosporins,18,DD BP Table,81
+enteric,disk,CTX_ND30,Extended-spectrum cephalosporins,22,DD BP Table,89
+enteric,disk,CAZ_ND30,Extended-spectrum cephalosporins,17,DD BP Table,95
+enteric,disk,CRO_ND30,Extended-spectrum cephalosporins,19,DD BP Table,101
+enteric,disk,CIP_ND5,Fluoroquinolones,21,DD BP Table,106
+enteric,disk,ETP_ND10,Carbapenems,18,DD BP Table,110
+enteric,disk,GEN_ND10,Aminoglycosides,14,DD BP Table,114
+enteric,disk,MEM_ND10,Carbapenems,19,DD BP Table,123
+enteric,disk,TZP_ND100,Antipseudomonal penicillins with beta-lactamase inhibitors,20,DD BP Table,133
+enteric,disk,TOB_ND10,Aminoglycosides,12,DD BP Table,141
+enterococcus,disk,AMP_ND10,Penicillins,16,DD BP Table,160
+enterococcus,disk,LNZ_ND30,Oxazolidinones,20,DD BP Table,167
+enterococcus,disk,MNO_ND30,Tetracyclines,14,DD BP Table,168
+enterococcus,disk,VAN_ND30,Glycopeptides,14,DD BP Table,175
+pseudomonas,disk,ATM_ND30,Monobactams,15,DD BP Table,263
+pseudomonas,disk,FEP_ND30,Extended-spectrum cephalosporins,14,DD BP Table,264
+pseudomonas,disk,CAZ_ND30,Extended-spectrum cephalosporins,14,DD BP Table,267
+pseudomonas,disk,CIP_ND5,Fluoroquinolones,18,DD BP Table,270
+pseudomonas,disk,IPM_ND10,Carbapenems,15,DD BP Table,274
+pseudomonas,disk,LVX_ND5,Fluoroquinolones,14,DD BP Table,276
+pseudomonas,disk,MEM_ND10,Carbapenems,15,DD BP Table,278
+pseudomonas,disk,TZP_ND100,Antipseudomonal penicillins with beta-lactamase inhibitors,17,DD BP Table,283
+pseudomonas,disk,TOB_ND10,Aminoglycosides,12,DD BP Table,285
+staph,disk,CIP_ND5,Fluoroquinolones,15,DD BP Table,304
+staph,disk,CLI_ND2,Lincosamides,14,DD BP Table,306
+staph,disk,ERY_ND15,Macrolides,13,DD BP Table,310
+staph,disk,GEN_ND10,Aminoglycosides,12,DD BP Table,313
+staph,disk,LNZ_ND30,Oxazolidinones,22,DD BP Table,316
+staph,disk,MNO_ND30,Tetracyclines,14,DD BP Table,318
+staph,disk,TCY_ND30,Tetracyclines,14,DD BP Table,327
+staph,disk,FOX_ND30,Methicillin surrogate,21,DD BP Table,331

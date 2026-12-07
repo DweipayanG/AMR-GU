@@ -1,0 +1,1077 @@
+﻿whonet_source,whonet_row,normalized_key,whonet_code,lab_organism,link_status,linked_wgs_sample,candidate_wgs_samples,rows_sharing_full_lab_key
+Disk,1,GU1KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,2,GU101EC,eco,Escherichia coli,No linked genome,,,1
+Disk,3,GU102EC,eco,Escherichia coli,No linked genome,,,1
+Disk,4,GU112EC,eco,Escherichia coli,No linked genome,,,1
+Disk,5,GU113PA,pae,Pseudomonas aeruginosa,Exact identifier,GU113PA,,1
+Disk,6,GU114EC,eco,Escherichia coli,Exact identifier,GU114EC,,1
+Disk,7,GU115SA,sau,Staphylococcus aureus,Exact identifier,GU115SA,,1
+Disk,8,GU116EC,eco,Escherichia coli,Exact identifier,GU116EC,,1
+Disk,9,GU117EC,eco,Escherichia coli,Exact identifier,GU117EC,,1
+Disk,10,GU123EC,eco,Escherichia coli,No linked genome,,,1
+Disk,11,GU124KP,kpn,Klebsiella pneumoniae,Exact identifier,GU124KP,,1
+Disk,12,GU125EC,eco,Escherichia coli,Exact identifier,GU125EC,,1
+Disk,13,GU126EC,eco,Escherichia coli,Exact identifier,GU126EC,,1
+Disk,14,GU127KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,15,GU128EC,eco,Escherichia coli,Exact identifier,GU128EC,,1
+Disk,16,GU129EC,eco,Escherichia coli,No linked genome,,,1
+Disk,17,GU130PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,18,GU131AC,ac-,Acinetobacter spp.,Exact identifier,GU131AC,,1
+Disk,19,GU132KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,20,GU133EC,eco,Escherichia coli,No linked genome,,,1
+Disk,21,GU134ABC,aba,Acinetobacter baumannii,Exact identifier,GU134ABC,,1
+Disk,22,GU146EC,eco,Escherichia coli,No linked genome,,,1
+Disk,23,GU147EC,eco,Escherichia coli,No linked genome,,,1
+Disk,24,GU148PS,ps-,Pseudomonas spp.,No linked genome,,,1
+Disk,25,GU149PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,26,GU150KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,27,GU151PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,28,GU152EC,eco,Escherichia coli,No linked genome,,,1
+Disk,29,GU153KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,30,GU154EC,eco,Escherichia coli,No linked genome,,,1
+Disk,31,GU155PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,32,GU156MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,33,GU157PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,34,GU158EC,eco,Escherichia coli,No linked genome,,,1
+Disk,35,GU159SA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,36,,ppm,Burkholderia pseudomallei,No usable GU key,,,
+Disk,37,,pgi,Porphyromonas gingivalis,No usable GU key,,,
+Disk,38,GU169KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,39,GU170PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,40,GU171EC,eco,Escherichia coli,No linked genome,,,1
+Disk,41,GU172KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,42,GU180PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,43,GU181CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+Disk,44,GU182EC,eco,Escherichia coli,No linked genome,,,1
+Disk,45,GU183EC,eco,Escherichia coli,No linked genome,,,1
+Disk,46,GU184EC,eco,Escherichia coli,No linked genome,,,1
+Disk,47,GU185KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,48,GU186KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,49,GU187EC,eco,Escherichia coli,No linked genome,,,1
+Disk,50,GU188KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,51,GU189PS,ps-,Pseudomonas spp.,No linked genome,,,1
+Disk,52,GU190PS,ps-,Pseudomonas spp.,No linked genome,,,1
+Disk,53,GU209KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,54,GU210PS,ps-,Pseudomonas spp.,Exact identifier,GU210PS,,1
+Disk,55,GU211EC,eco,Escherichia coli,No linked genome,,,1
+Disk,56,GU212PS,ps-,Pseudomonas spp.,Exact identifier,GU212PS,,1
+Disk,57,GU213PS,ps-,Pseudomonas spp.,No linked genome,,,1
+Disk,58,GU214MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,59,GU215EC,eco,Escherichia coli,No linked genome,,,1
+Disk,60,GU216EC,eco,Escherichia coli,No linked genome,,,1
+Disk,61,GU217MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,62,GU218PS,ps-,Pseudomonas spp.,Exact identifier,GU218PS,,1
+Disk,63,GU219EC,eco,Escherichia coli,Exact identifier,GU219EC,,1
+Disk,64,GU220MRSA,sau,Staphylococcus aureus,Exact identifier,GU220MRSA,,1
+Disk,65,GU221MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,67,GU236KS,kl-,Klebsiella spp.,Exact identifier,GU236KS,,1
+Disk,68,GU237KS,kl-,Klebsiella spp.,Exact identifier,GU237KS,,1
+Disk,69,GU238EC,eco,Escherichia coli,Exact identifier,GU238EC,,1
+Disk,70,GU239MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,71,GU240EC,eco,Escherichia coli,No linked genome,,,1
+Disk,72,GU241EC,eco,Escherichia coli,No linked genome,,,1
+Disk,74,GU265EC,eco,Escherichia coli,No linked genome,,,1
+Disk,75,GU266CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+Disk,76,GU267PS,ps-,Pseudomonas spp.,No linked genome,,,1
+Disk,77,GU268EC,eco,Escherichia coli,No linked genome,,,1
+Disk,78,GU269KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,79,GU270EC,eco,Escherichia coli,No linked genome,,,1
+Disk,80,GU271PS,ps-,Pseudomonas spp.,No linked genome,,,1
+Disk,81,GU277EC,eco,Escherichia coli,No linked genome,,,1
+Disk,82,GU278EC,eco,Escherichia coli,No linked genome,,,1
+Disk,83,GU279PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,84,GU280SA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,85,GU281SA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,86,GU282EC,eco,Escherichia coli,No linked genome,,,1
+Disk,87,GU283KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,88,GU284KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,89,GU303UNKNOWN,unk,Unknown,No linked genome,,,1
+Disk,90,GU304KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,91,GU305KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,92,GU306KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,93,GU307EC,eco,Escherichia coli,No linked genome,,,1
+Disk,94,GU319EC,eco,Escherichia coli,No linked genome,,,1
+Disk,95,GU320EC,eco,Escherichia coli,No linked genome,,,1
+Disk,96,GU321EC,eco,Escherichia coli,No linked genome,,,1
+Disk,97,GU322EC,eco,Escherichia coli,No linked genome,,,1
+Disk,98,GU323EC,eco,Escherichia coli,No linked genome,,,1
+Disk,99,GU338MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,100,GU339KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,101,GU340SA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,102,GU341EC,eco,Escherichia coli,No linked genome,,,1
+Disk,103,GU342KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,104,GU343EC,eco,Escherichia coli,No linked genome,,,1
+Disk,105,GU346EC,eco,Escherichia coli,No linked genome,,,1
+Disk,106,GU347EC,eco,Escherichia coli,No linked genome,,,1
+Disk,107,GU348KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,108,GU349KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,109,GU355KP,kpn,Klebsiella pneumoniae,Exact identifier,GU355KP,,1
+Disk,110,GU356EC,eco,Escherichia coli,No linked genome,,,1
+Disk,111,GU357KP,kpn,Klebsiella pneumoniae,Exact identifier,GU357KP,,1
+Disk,112,GU358EC,eco,Escherichia coli,Exact identifier,GU358EC,,1
+Disk,113,GU390SA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,114,GU391KP,kpn,Klebsiella pneumoniae,Exact identifier,GU391KP,,1
+Disk,115,GU392EC,eco,Escherichia coli,Exact identifier,GU392EC,,1
+Disk,116,GU393EC,eco,Escherichia coli,Exact identifier,GU393EC,,1
+Disk,117,GU394KP,kpn,Klebsiella pneumoniae,Exact identifier,GU394KP,,1
+Disk,118,GU395EC,eco,Escherichia coli,No linked genome,,,1
+Disk,119,GU486KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,120,GU487EC,eco,Escherichia coli,No linked genome,,,1
+Disk,121,GU488EC,eco,Escherichia coli,No linked genome,,,1
+Disk,122,GU489EC,eco,Escherichia coli,No linked genome,,,1
+Disk,123,GU490UN,unk,Unknown,No linked genome,,,1
+Disk,124,GU491EC,eco,Escherichia coli,No linked genome,,,1
+Disk,125,GU529PA,pae,Pseudomonas aeruginosa,Exact identifier,GU529PA,,1
+Disk,126,GU530EC,eco,Escherichia coli,Exact identifier,GU530EC,,1
+Disk,127,GU531PA,pae,Pseudomonas aeruginosa,Exact identifier,GU531PA,,1
+Disk,128,GU532PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,129,GU533KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,130,GU534PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,131,GU535EC,eco,Escherichia coli,Exact identifier,GU535EC,,1
+Disk,132,GU538PS,ps-,Pseudomonas spp.,No linked genome,,,1
+Disk,133,GU539KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,134,GU540KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,135,GU541KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,136,GU542EC,eco,Escherichia coli,No linked genome,,,1
+Disk,137,GU579KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,138,GU580EC,eco,Escherichia coli,No linked genome,,,1
+Disk,139,GU581EC,eco,Escherichia coli,No linked genome,,,1
+Disk,140,GU582EC,eco,Escherichia coli,No linked genome,,,1
+Disk,141,GU583PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,142,GU584PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+Disk,143,GU585KS,kl-,Klebsiella spp.,No linked genome,,,1
+Disk,144,GU586KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,145,GU587KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,146,GU588MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+Disk,147,GU589KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+Disk,148,GU688KP,kpn,Klebsiella pneumoniae,Exact identifier,GU688KP,,1
+Disk,149,GU689EC,eco,Escherichia coli,Exact identifier,GU689EC,,1
+Disk,150,GU690EC,eco,Escherichia coli,Exact identifier,GU690EC,,1
+Disk,151,GU691EC,eco,Escherichia coli,Exact identifier,GU691EC,,1
+Disk,152,GU692KP,kpn,Klebsiella pneumoniae,Exact identifier,GU692KP,,1
+Disk,153,GU693EC,eco,Escherichia coli,Exact identifier,GU693EC,,1
+Disk,154,,vic,Vibrio cholerae,No usable GU key,,,
+Disk,155,,vo1,Vibrio cholerae O1,No usable GU key,,,
+Disk,156,,139,Vibrio cholerae O139,No usable GU key,,,
+Disk,157,GU770VC,vic,Vibrio cholerae,Exact identifier,GU770VC,,1
+Disk,158,GU771VC,vic,Vibrio cholerae,Exact identifier,GU771VC,,1
+Disk,159,GU772VC,vic,Vibrio cholerae,Exact identifier,GU772VC,,1
+Disk,160,GU773EC,eco,Escherichia coli,Exact identifier,GU773EC,,1
+Disk,161,GU774EC,eco,Escherichia coli,Exact identifier,GU774EC,,1
+Disk,162,GU775KP,kpn,Klebsiella pneumoniae,Exact identifier,GU775KP,,1
+Disk,163,GU776EC,eco,Escherichia coli,Exact identifier,GU776EC,,1
+Disk,164,GU777EC,eco,Escherichia coli,Exact identifier,GU777EC,,1
+Disk,165,GU778KP,kpn,Klebsiella pneumoniae,Exact identifier,GU778KP,,1
+Disk,166,GU779EC,eco,Escherichia coli,No linked genome,,,1
+Disk,167,GU780PA,pae,Pseudomonas aeruginosa,Exact identifier,GU780PA,,1
+Disk,168,GU781EC,eco,Escherichia coli,Exact identifier,GU781EC,,1
+Disk,169,GU782SA,sau,Staphylococcus aureus,Exact identifier,GU782SA,,1
+Disk,170,GU783PA,pae,Pseudomonas aeruginosa,Exact identifier,GU783PA,,1
+Disk,171,GU886KP,kpn,Klebsiella pneumoniae,Exact identifier,GU886KP,,1
+Disk,172,GU887EC,eco,Escherichia coli,Exact identifier,GU887EC,,1
+Disk,173,GU888EC,eco,Escherichia coli,Exact identifier,GU888EC,,1
+Disk,174,GU889EC,eco,Escherichia coli,Exact identifier,GU889EC,,1
+Disk,175,,lcs,Lactobacillus casei,No usable GU key,,,
+VITEK,1,GU3PM,pmi,Proteus mirabilis,Candidate only,,GU03KS,1
+VITEK,2,GU4KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,3,GU5KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,4,GU6KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,5,GU7EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,6,GU8EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,7,GU9EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,8,GU10EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,9,GU11SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,10,GU12KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,11,GU13KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,12,GU14KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,13,GU15EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,14,GU16KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,15,GU17EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,16,GU18SM,sma,Serratia marcescens,No linked genome,,,1
+VITEK,17,GU19ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,18,GU20EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,19,GU21PM,pmi,Proteus mirabilis,No linked genome,,,1
+VITEK,20,GU22SM,sma,Serratia marcescens,No linked genome,,,1
+VITEK,21,GU23ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,22,GU24SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,23,GU25ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,24,GU26PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,25,GU27PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,26,GU28EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,27,GU29SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,28,GU30PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,29,GU31EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,30,GU32PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,31,GU33AB,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,32,GU34AL,alw,Acinetobacter lwoffii,No linked genome,,,1
+VITEK,33,GU35ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,34,GU36AD,ade,Achromobacter denitrificans,No linked genome,,,1
+VITEK,35,GU37KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,36,GU38SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,37,GU39EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,38,GU40SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,39,GU41EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,40,GU42KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,41,GU43KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,42,GU44EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,43,GU45KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,44,GU46SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,45,GU47EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,46,GU48EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,47,GU49EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,48,GU50KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,49,GU51EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,50,GU52KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,51,GU53SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,52,GU54EF,efa,Enterococcus faecalis,No linked genome,,,1
+VITEK,53,GU55KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,54,GU56SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,55,GU57KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,56,GU58PM,pmi,Proteus mirabilis,No linked genome,,,1
+VITEK,57,GU59KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,58,GU60EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,59,GU61EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,60,GU62SE,sep,Staphylococcus epidermidis,No linked genome,,,1
+VITEK,61,GU63EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,62,GU64SHS,shi,Shigella spp.,No linked genome,,,1
+VITEK,63,GU85RI,ppi,Ralstonia pickettii,No linked genome,,,1
+VITEK,64,GU86KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,65,GU87KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,66,GU88EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,67,GU89SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,68,GU90SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,69,GU91PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,70,GU92SP,ssv,Sphingobacterium spiritivorum,No linked genome,,,1
+VITEK,71,GU93EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,72,GU94EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,73,GU95PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,74,GU96SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,75,GU97CS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,76,GU98SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,77,GU99ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,78,GU100ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,79,GU103ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,80,GU104CS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,81,GU105EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,82,GU106KP,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,83,GU107EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,84,GU108SPT,saa,Salmonella enterica serovar Paratyphi A,No linked genome,,,1
+VITEK,85,GU109SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,86,GU110PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,87,GU111ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,88,GU118CS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,89,GU119EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,90,GU120SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,91,GU121EG,ega,Enterococcus gallinarum,No linked genome,,,1
+VITEK,92,GU122KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,93,GU125KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,94,GU136PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,95,GU137KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,96,GU138PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,97,GU139PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,98,GU140AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,99,GU141PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,100,GU142PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,101,GU143CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,102,GU144KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,103,GU145PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,104,GU160EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,105,GU161KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,106,GU162PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,107,GU163ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,108,GU164ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,109,GU165EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,110,GU166CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,111,GU167AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,112,GU168MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,113,GU173ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,114,GU174KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,115,GU175EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,116,GU176AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,117,GU177AF,efm,Enterococcus faecium,No linked genome,,,1
+VITEK,118,GU178EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,119,GU179MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,120,GU191PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,121,GU192AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,122,GU193BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,123,GU194AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,124,GU195KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,125,GU196PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,126,GU197PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,127,GU198RP,ppi,Ralstonia pickettii,No linked genome,,,1
+VITEK,128,GU199EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,129,GU200BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,130,GU201ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,131,GU202CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,132,GU203ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,133,GU204KS,kl-,Klebsiella spp.,Exact identifier,GU204KS,,1
+VITEK,134,GU205PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,135,GU206PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,136,GU207KS,kl-,Klebsiella spp.,Exact identifier,GU207KS,,1
+VITEK,137,GU208MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,138,GU222KP,kpn,Klebsiella pneumoniae,Exact identifier,GU222KP,,1
+VITEK,139,GU223EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,140,GU224EF,efa,Enterococcus faecalis,No linked genome,,,1
+VITEK,141,GU225PS,ps-,Pseudomonas spp.,No linked genome,,,1
+VITEK,142,GU226ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,143,GU227PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,144,GU228SE,sep,Staphylococcus epidermidis,No linked genome,,,1
+VITEK,145,GU229MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,146,GU230PP,ppu,Pseudomonas putida,No linked genome,,,1
+VITEK,147,GU231MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,148,GU232KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,149,GU233AB,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,150,GU234EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,151,GU235EC,shl,Staphylococcus haemolyticus,No linked genome,,,1
+VITEK,152,GU242STA,sgc,Streptococcus agalactiae,No linked genome,,,1
+VITEK,153,GU243EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,154,GU244KS,kl-,Klebsiella spp.,Exact identifier,GU244KS,,1
+VITEK,155,GU245AB,aba,Acinetobacter baumannii,Exact identifier,GU245AB,,1
+VITEK,156,GU246KS,kl-,Klebsiella spp.,Exact identifier,GU246KS,,1
+VITEK,157,GU247SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,158,GU248KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,159,GU249CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,160,GU250MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,161,GU251SE,sep,Staphylococcus epidermidis,No linked genome,,,1
+VITEK,162,GU252AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,163,GU253EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,164,GU254PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,165,GU255RP,ppi,Ralstonia pickettii,No linked genome,,,1
+VITEK,166,GU256PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,167,GU257EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,168,GU258KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,169,GU259MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,170,GU260AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,171,GU261CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,172,GU262PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,173,GU263AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,174,GU264KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,175,GU272KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,176,GU273AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,177,GU274KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,178,GU275MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,179,GU276EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,180,GU285CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,181,GU286KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,182,GU287SP,spn,Streptococcus pneumoniae,No linked genome,,,1
+VITEK,183,GU288KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,184,GU289ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,185,GU290ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,186,GU291KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,187,GU292EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,188,GU293ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,189,GU294SP,spn,Streptococcus pneumoniae,No linked genome,,,1
+VITEK,190,GU295EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,191,GU296ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,192,GU297SP,spn,Streptococcus pneumoniae,No linked genome,,,1
+VITEK,193,GU298PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,194,GU299PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,195,GU300PM,pmi,Proteus mirabilis,No linked genome,,,1
+VITEK,196,GU301KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,197,GU302SM,sma,Serratia marcescens,No linked genome,,,1
+VITEK,198,GU308EB,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,199,GU309SE,sep,Staphylococcus epidermidis,No linked genome,,,1
+VITEK,200,GU310MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,201,GU311EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,202,GU312KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,203,GU313ENC,ecx,Enterobacter cloacae complex,No linked genome,,,1
+VITEK,204,GU314EA,eae,Klebsiella aerogenes,No linked genome,,,1
+VITEK,205,GU315KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,206,GU316MARA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,207,GU317EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,208,GU318EM,fme,Elizabethkingia meningoseptica,No linked genome,,,1
+VITEK,209,GU324SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,210,GU325SP,spn,Streptococcus pneumoniae,No linked genome,,,1
+VITEK,211,GU326PV,pvu,Proteus vulgaris,No linked genome,,,1
+VITEK,212,GU327PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,213,GU328EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,214,GU329EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,215,GU330S,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,216,GU331EG,ega,Enterococcus gallinarum,No linked genome,,,1
+VITEK,217,GU332PA,pae,Pseudomonas aeruginosa,Exact identifier,GU332PA,,1
+VITEK,218,GU333PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,219,GU334EM,fme,Elizabethkingia meningoseptica,No linked genome,,,1
+VITEK,220,GU335KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,221,GU336PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,222,GU337KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,223,GU344EF,efa,Enterococcus faecalis,No linked genome,,,1
+VITEK,224,GU345PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,225,GU350KS,kl-,Klebsiella spp.,Exact identifier,GU350KS,,1
+VITEK,226,GU351ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,227,GU352PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,228,GU353SP,spy,Streptococcus pyogenes,No linked genome,,,1
+VITEK,229,GU354MARS,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,230,GU359SM,smu,Streptococcus mutans,No linked genome,,,1
+VITEK,231,GU360MRSA,sau,Staphylococcus aureus,Exact identifier,GU360MRSA,,1
+VITEK,232,GU361KS,kl-,Klebsiella spp.,Exact identifier,GU361KS,,1
+VITEK,233,GU362AS,ac-,Acinetobacter spp.,Exact identifier,GU362AS,,1
+VITEK,234,GU363BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,235,GU364BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,236,GU365SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,237,GU366MRSA,sau,Staphylococcus aureus,Exact identifier,GU366MRSA,,1
+VITEK,238,GU367SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,239,GU368MRSA,sau,Staphylococcus aureus,Exact identifier,GU368MRSA,,1
+VITEK,240,GU369SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,241,GU370EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,242,GU371EM,fme,Elizabethkingia meningoseptica,No linked genome,,,1
+VITEK,243,GU372EC,eco,Escherichia coli,Exact identifier,GU372EC,,1
+VITEK,244,GU373KS,kl-,Klebsiella spp.,Exact identifier,GU373KS,,1
+VITEK,245,GU374PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,246,GU375EC,eco,Escherichia coli,Exact identifier,GU375EC,,1
+VITEK,247,GU376AS,ac-,Acinetobacter spp.,Exact identifier,GU376AS,,1
+VITEK,248,GU377EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,249,GU378PM,pmi,Proteus mirabilis,Exact identifier,GU378PM,,1
+VITEK,250,GU379KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,251,GU380KS,kl-,Klebsiella spp.,Exact identifier,GU380KS,,1
+VITEK,252,GU381EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,253,GU382ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,254,GU383EC,eco,Escherichia coli,Exact identifier,GU383EC,,1
+VITEK,255,GU384KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,256,GU385PM,pmi,Proteus mirabilis,No linked genome,,,1
+VITEK,257,GU386EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,258,GU387PA,pae,Pseudomonas aeruginosa,Exact identifier,GU387PA,,1
+VITEK,259,GU388PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,260,GU389KS,kl-,Klebsiella spp.,Exact identifier,GU389KS,,1
+VITEK,261,GU396ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,262,GU397MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,263,GU398ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,264,GU399CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,265,GU400SH,shl,Staphylococcus haemolyticus,No linked genome,,,1
+VITEK,266,GU401SM,sma,Serratia marcescens,Exact identifier,GU401SM,,1
+VITEK,267,GU402ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,268,GU403EC,eco,Escherichia coli,Exact identifier,GU403EC,,1
+VITEK,269,GU404EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,270,GU405SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,271,GU406PM,pmi,Proteus mirabilis,No linked genome,,,1
+VITEK,272,GU407CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,273,GU408PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,274,GU409ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,275,GU410ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,276,GU411SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,277,GU412ABC,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,278,GU413MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,279,GU414SA,sau,Staphylococcus aureus,Exact identifier,GU414SA,,1
+VITEK,280,GU415MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,281,GU416KS,kl-,Klebsiella spp.,Exact identifier,GU416KS,,1
+VITEK,282,GU417PA,pae,Pseudomonas aeruginosa,Exact identifier,GU417PA,,1
+VITEK,283,GU418KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,284,GU419BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,285,GU420CNC,scn,Coagulase-negative staphylococci,Candidate only,,GU420CNS,1
+VITEK,286,GU421KS,kl-,Klebsiella spp.,Exact identifier,GU421KS,,1
+VITEK,287,GU422EC,eco,Escherichia coli,Exact identifier,GU422EC,,1
+VITEK,288,GU423PA,pae,Pseudomonas aeruginosa,Exact identifier,GU423PA,,1
+VITEK,289,GU424EC,eco,Escherichia coli,Exact identifier,GU424EC,,1
+VITEK,290,GU425EC,eco,Escherichia coli,Exact identifier,GU425EC,,1
+VITEK,291,GU426EA,eae,Klebsiella aerogenes,Exact identifier,GU426EA,,1
+VITEK,292,GU427KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,293,GU428KS,kl-,Klebsiella spp.,Exact identifier,GU428KS,,1
+VITEK,294,GU429AS,ac-,Acinetobacter spp.,Exact identifier,GU429AS,,1
+VITEK,295,GU430SH,shl,Staphylococcus haemolyticus,No linked genome,,,1
+VITEK,296,GU431PA,pae,Pseudomonas aeruginosa,Exact identifier,GU431PA,,1
+VITEK,297,GU432BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,298,GU433KS,kl-,Klebsiella spp.,Exact identifier,GU433KS,,1
+VITEK,299,GU434EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,300,GU435AS,ac-,Acinetobacter spp.,Exact identifier,GU435AS,,1
+VITEK,301,GU436EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,302,GU437KS,kl-,Klebsiella spp.,Exact identifier,GU437KS,,1
+VITEK,303,GU438SA,sau,Staphylococcus aureus,Exact identifier,GU438SA,,1
+VITEK,304,GU439EC,eco,Escherichia coli,Exact identifier,GU439EC,,1
+VITEK,305,GU440EC,eco,Escherichia coli,Exact identifier,GU440EC,,1
+VITEK,306,GU441ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,307,GU442PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,308,GU443EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,309,GU444SA,sau,Staphylococcus aureus,Exact identifier,GU444SA,,1
+VITEK,310,GU445PV,pvu,Proteus vulgaris,Exact identifier,GU445PV,,1
+VITEK,311,GU446BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,312,GU447EC,eco,Escherichia coli,Exact identifier,GU447EC,,1
+VITEK,313,GU448EF,efa,Enterococcus faecalis,No linked genome,,,1
+VITEK,314,GU449SM,smu,Streptococcus mutans,No linked genome,,,1
+VITEK,315,GU450PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,316,GU451KS,kl-,Klebsiella spp.,Exact identifier,GU451KS,,1
+VITEK,317,GU452EC,eco,Escherichia coli,Exact identifier,GU452EC,,1
+VITEK,318,GU453ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,319,GU454AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,320,GU455SL,slu,Staphylococcus lugdunensis,No linked genome,,,1
+VITEK,321,GU456KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,322,GU461ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,323,GU462STA,ssn,Streptococcus sanguinis,No linked genome,,,1
+VITEK,324,GU463STM,smt,Streptococcus mitis,No linked genome,,,1
+VITEK,325,GU464ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,326,GU465CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,327,GU466EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,328,GU467KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,329,GU468BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,330,GU469MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,331,GU470EM,fme,Elizabethkingia meningoseptica,No linked genome,,,1
+VITEK,332,GU471SP,saa,Salmonella enterica serovar Paratyphi A,No linked genome,,,1
+VITEK,333,GU472CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,334,GU473PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,335,GU474EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,336,GU475PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,337,GU476EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,338,GU477ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,339,GU478CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,340,GU479ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,341,GU480EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,342,GU481PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,343,GU482KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,344,GU483EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,345,GU484ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,346,GU485PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,347,GU492PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,348,GU493ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,349,GU494CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,350,GU495ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,351,GU497EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,352,GU498AB,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,353,GU499BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,354,GU500KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,355,GU501ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,356,GU502CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,357,GU503AB,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,358,GU504CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,359,GU505KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,360,GU506ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,361,GU507MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,362,GU508SA,sau,Staphylococcus aureus,Exact identifier,GU508SA,,1
+VITEK,363,GU509SA,sau,Staphylococcus aureus,Exact identifier,GU509SA,,1
+VITEK,364,GU510SPT,saa,Salmonella enterica serovar Paratyphi A,No linked genome,,,1
+VITEK,365,GU511KS,kl-,Klebsiella spp.,Exact identifier,GU511KS,,1
+VITEK,366,GU512MRSA,sau,Staphylococcus aureus,Exact identifier,GU512MRSA,,1
+VITEK,367,GU513EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,368,GU514EC,eco,Escherichia coli,Exact identifier,GU514EC,,1
+VITEK,369,GU515KS,kl-,Klebsiella spp.,Exact identifier,GU515KS,,1
+VITEK,370,GU516EC,eco,Escherichia coli,Exact identifier,GU516EC,,1
+VITEK,371,GU517SM,sem,Serratia entomophila,No linked genome,,,1
+VITEK,372,GU518AS,ac-,Acinetobacter spp.,Exact identifier,GU518AS,,1
+VITEK,373,GU519ES,ent,Enterococcus spp.,Exact identifier,GU519ES,,1
+VITEK,374,GU520KS,kl-,Klebsiella spp.,Exact identifier,GU520KS,,1
+VITEK,375,GU521KS,kl-,Klebsiella spp.,Exact identifier,GU521KS,,1
+VITEK,376,GU522EC,eco,Escherichia coli,Exact identifier,GU522EC,,1
+VITEK,377,GU523ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,378,GU524KS,kl-,Klebsiella spp.,Exact identifier,GU524KS,,1
+VITEK,379,GU525EC,eco,Escherichia coli,Exact identifier,GU525EC,,1
+VITEK,380,GU526CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,381,GU527KS,kl-,Klebsiella spp.,Exact identifier,GU527KS,,1
+VITEK,382,GU528KS,kl-,Klebsiella spp.,Exact identifier,GU528KS,,1
+VITEK,383,GU534KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,384,GU535PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,385,GU536EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,386,GU537EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,387,GU543MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,388,GU544KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,389,GU545CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,390,GU546SPT,saa,Salmonella enterica serovar Paratyphi A,No linked genome,,,1
+VITEK,391,GU547CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,392,GU548MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,393,GU549EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,394,GU550CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,395,GU551ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,396,GU552KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,397,GU553EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,398,GU554BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,399,GU555ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,400,GU556EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,401,GU557PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,402,GU558KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,403,GU559MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,404,GU560EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,405,GU561CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,406,GU562EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,407,GU563SS,shi,Shigella spp.,No linked genome,,,1
+VITEK,408,GU564KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,409,GU565PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,410,GU566KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,411,GU567ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,412,GU568KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,413,GU569SI,sia,Streptococcus infantarius,No linked genome,,,1
+VITEK,414,GU570EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,415,GU571KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,416,GU572AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,417,GU573KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,418,GU574AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,419,GU575SP,spy,Streptococcus pyogenes,No linked genome,,,1
+VITEK,420,GU576PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,421,GU577ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,422,GU578PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,423,GU591PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,424,GU592AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,425,GU593KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,426,GU594KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,427,GU595EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,428,GU596EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,429,GU597KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,430,GU598AJ,aju,Acinetobacter junii,No linked genome,,,1
+VITEK,431,GU599KS,kl-,Klebsiella spp.,Exact identifier,GU599KS,,1
+VITEK,432,GU600EC,eco,Escherichia coli,Exact identifier,GU600EC,,1
+VITEK,433,GU601ST,sat,Salmonella enterica serovar Typhi,Exact identifier,GU601ST,,1
+VITEK,434,GU602KS,kl-,Klebsiella spp.,Exact identifier,GU602KS,,1
+VITEK,435,GU603EC,eco,Escherichia coli,Exact identifier,GU603EC,,1
+VITEK,436,GU604PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,437,GU605PS,ps-,Pseudomonas spp.,Exact identifier,GU605PS,,1
+VITEK,438,GU606ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,439,GU607EC,eco,Escherichia coli,Exact identifier,GU607EC,,1
+VITEK,440,GU608AB,aba,Acinetobacter baumannii,Exact identifier,GU608AB,,1
+VITEK,441,GU609EF,efm,Enterococcus faecium,Exact identifier,GU609EF,,1
+VITEK,442,GU610AB,aba,Acinetobacter baumannii,Exact identifier,GU610AB,,1
+VITEK,443,GU611AB,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,444,GU612PS,ps-,Pseudomonas spp.,Exact identifier,GU612PS,,1
+VITEK,445,GU613PS,ps-,Pseudomonas spp.,No linked genome,,,1
+VITEK,446,GU614SS,ssn,Streptococcus sanguinis,Exact identifier,GU614SS,,1
+VITEK,447,GU615MRSA,sau,Staphylococcus aureus,Exact identifier,GU615MRSA,,1
+VITEK,448,GU616EC,eco,Escherichia coli,Exact identifier,GU616EC,,1
+VITEK,449,GU617KS,kl-,Klebsiella spp.,Exact identifier,GU617KS,,1
+VITEK,450,GU618KS,kl-,Klebsiella spp.,Exact identifier,GU618KS,,1
+VITEK,451,GU619AS,ac-,Acinetobacter spp.,Exact identifier,GU619AS,,1
+VITEK,452,GU620MRSA,sau,Staphylococcus aureus,Exact identifier,GU620MRSA,,1
+VITEK,453,GU621EA,eae,Klebsiella aerogenes,No linked genome,,,1
+VITEK,454,GU622KS,kl-,Klebsiella spp.,Exact identifier,GU622KS,,1
+VITEK,455,GU623PA,pae,Pseudomonas aeruginosa,Exact identifier,GU623PA,,1
+VITEK,456,GU624KS,kl-,Klebsiella spp.,Exact identifier,GU624KS,,1
+VITEK,457,GU625EC,eco,Escherichia coli,Exact identifier,GU625EC,,1
+VITEK,458,GU626PS,ps-,Pseudomonas spp.,Exact identifier,GU626PS,,1
+VITEK,459,GU627KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,460,GU628SE,sfo,Serratia fonticola,Exact identifier,GU628SE,,1
+VITEK,461,GU629PA,pae,Pseudomonas aeruginosa,Exact identifier,GU629PA,,1
+VITEK,462,GU630ENC,ecl,Enterobacter cloacae,Exact identifier,GU630ENC,,1
+VITEK,463,GU631PA,pae,Pseudomonas aeruginosa,Exact identifier,GU631PA,,1
+VITEK,464,GU632MRSA,sau,Staphylococcus aureus,Exact identifier,GU632MRSA,,1
+VITEK,465,GU633MRSA,sau,Staphylococcus aureus,Exact identifier,GU633MRSA,,1
+VITEK,466,GU634KS,kl-,Klebsiella spp.,Exact identifier,GU634KS,,1
+VITEK,467,GU635STA,sgc,Streptococcus agalactiae,No linked genome,,,1
+VITEK,468,GU636EA,eae,Klebsiella aerogenes,No linked genome,,,1
+VITEK,469,GU637MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,470,GU638SGN,spu,Streptococcus gallolyticus,No linked genome,,,1
+VITEK,471,GU639KS,kl-,Klebsiella spp.,Exact identifier,GU639KS,,1
+VITEK,472,GU640KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,473,GU641KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,474,GU642KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,475,GU643KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,476,GU644PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,477,GU645KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,478,GU646KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,479,GU647AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,480,GU648KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,481,GU649KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,482,GU650EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,483,GU651KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,484,GU652ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,485,GU653AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,486,GU654PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,487,GU655EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,488,GU656PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,489,GU657EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,490,GU658KS,kl-,Klebsiella spp.,No linked genome,,,2
+VITEK,491,GU658KS,kl-,Klebsiella spp.,No linked genome,,,2
+VITEK,492,GU659AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,493,GU660AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,494,GU661ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,495,GU662MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,496,GU663KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,497,GU664AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,498,GU665KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,499,GU666KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,500,GU667KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,501,GU668EF,efm,Enterococcus faecium,Exact identifier,GU668EF,,1
+VITEK,502,GU669KS,kl-,Klebsiella spp.,Exact identifier,GU669KS,,1
+VITEK,503,GU670EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,504,GU671KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,505,GU672SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,506,GU673KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,507,GU674KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,508,GU675EC,eco,Escherichia coli,Exact identifier,GU675EC,,1
+VITEK,509,GU676PA,pae,Pseudomonas aeruginosa,Exact identifier,GU676PA,,1
+VITEK,510,GU677ST,sat,Salmonella enterica serovar Typhi,Exact identifier,GU677ST,,1
+VITEK,511,GU678EC,eco,Escherichia coli,Exact identifier,GU678EC,,1
+VITEK,512,GU679KS,kl-,Klebsiella spp.,Exact identifier,GU679KS,,1
+VITEK,513,GU680EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,514,GU681PA,pae,Pseudomonas aeruginosa,Exact identifier,GU681PA,,1
+VITEK,515,GU682ES,ent,Enterococcus spp.,Exact identifier,GU682ES,,1
+VITEK,516,GU683BC,pce,Burkholderia cepacia,Exact identifier,GU683BC,,1
+VITEK,517,GU684AS,ac-,Acinetobacter spp.,Exact identifier,GU684AS,,1
+VITEK,518,GU685SM,sma,Serratia marcescens,No linked genome,,,1
+VITEK,519,GU686EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,520,GU687EC,eco,Escherichia coli,Exact identifier,GU687EC,,1
+VITEK,521,GU694MRSA,sau,Staphylococcus aureus,Exact identifier,GU694MRSA,,1
+VITEK,522,GU695EC,eco,Escherichia coli,Exact identifier,GU695EC,,1
+VITEK,523,GU696PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,524,GU697EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,525,GU698EC,eco,Escherichia coli,Exact identifier,GU698EC,,1
+VITEK,526,GU699KS,kl-,Klebsiella spp.,Exact identifier,GU699KS,,1
+VITEK,527,GU700EC,eco,Escherichia coli,Exact identifier,GU700EC,,1
+VITEK,528,GU701EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,529,GU702EC,eco,Escherichia coli,Exact identifier,GU702EC,,1
+VITEK,530,GU703EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,531,GU704SM,sma,Serratia marcescens,No linked genome,,,1
+VITEK,532,GU705EC,eco,Escherichia coli,Exact identifier,GU705EC,,1
+VITEK,533,GU706ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,534,GU707EC,eco,Escherichia coli,Exact identifier,GU707EC,,1
+VITEK,535,GU708AL,alw,Acinetobacter lwoffii,No linked genome,,,1
+VITEK,536,GU709EF,efa,Enterococcus faecalis,No linked genome,,,1
+VITEK,537,GU710MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,538,GU711KP,kpn,Klebsiella pneumoniae,Exact identifier,GU711KP,,1
+VITEK,539,GU712PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,540,GU713PS,ps-,Pseudomonas spp.,Exact identifier,GU713PS,,1
+VITEK,541,GU714EC,eco,Escherichia coli,Exact identifier,GU714EC,,1
+VITEK,542,GU715AS,ac-,Acinetobacter spp.,Exact identifier,GU715AS,,1
+VITEK,543,GU716EC,eco,Escherichia coli,Exact identifier,GU716EC,,1
+VITEK,544,GU717KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,545,GU718CI,fin,Chryseobacterium indologenes,No linked genome,,,1
+VITEK,546,GU719KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,547,GU720KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,548,GU721PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,549,GU722KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,550,GU723ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,551,GU724KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,552,GU725KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,553,GU726MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,554,GU727KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,555,GU728ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,556,GU729ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,557,GU730EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,558,GU731AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,559,GU732SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,560,GU733PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,561,GU734KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,562,GU735EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,563,GU736EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,564,GU737EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,565,GU738ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,566,GU739PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,567,GU740BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,568,GU741AB,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,569,GU742KS,kl-,Klebsiella spp.,Exact identifier,GU742KS,,1
+VITEK,570,GU743EC,eco,Escherichia coli,Exact identifier,GU743EC,,1
+VITEK,571,GU744PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,572,GU745EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,573,GU746ES,ent,Enterococcus spp.,Exact identifier,GU746ES,,1
+VITEK,574,GU747KS,kl-,Klebsiella spp.,Exact identifier,GU747KS,,1
+VITEK,575,GU748EC,eco,Escherichia coli,Exact identifier,GU748EC,,1
+VITEK,576,GU749ENC,ecl,Enterobacter cloacae,Exact identifier,GU749ENC,,1
+VITEK,577,GU750KS,kl-,Klebsiella spp.,Exact identifier,GU750KS,,1
+VITEK,578,GU751PA,pae,Pseudomonas aeruginosa,Exact identifier,GU751PA,,1
+VITEK,579,GU752EC,eco,Escherichia coli,Exact identifier,GU752EC,,1
+VITEK,580,GU753EC,eco,Escherichia coli,Exact identifier,GU753EC,,1
+VITEK,581,GU754EC,eco,Escherichia coli,Exact identifier,GU754EC,,1
+VITEK,582,GU755KS,kl-,Klebsiella spp.,Exact identifier,GU755KS,,1
+VITEK,583,GU756SA,sau,Staphylococcus aureus,Exact identifier,GU756SA,,1
+VITEK,584,GU757PA,pae,Pseudomonas aeruginosa,Exact identifier,GU757PA,,1
+VITEK,585,GU758KS,kl-,Klebsiella spp.,Exact identifier,GU758KS,,1
+VITEK,586,GU759EC,eco,Escherichia coli,Exact identifier,GU759EC,,1
+VITEK,587,GU760BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,588,GU761EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,589,GU762KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,590,GU763PA,pae,Pseudomonas aeruginosa,Exact identifier,GU763PA,,1
+VITEK,591,GU764EC,eco,Escherichia coli,Exact identifier,GU764EC,,1
+VITEK,592,GU765AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,593,GU766ES,ent,Enterococcus spp.,Exact identifier,GU766ES,,1
+VITEK,594,GU767KS,kl-,Klebsiella spp.,Exact identifier,GU767KS,,1
+VITEK,595,GU768KS,kl-,Klebsiella spp.,Exact identifier,GU768KS,,1
+VITEK,596,GU769KS,kl-,Klebsiella spp.,Exact identifier,GU769KS,,1
+VITEK,597,GU784KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,598,GU785KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,599,GU786KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,600,GU787KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,601,GU788PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,602,GU789AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,603,GU790EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,604,GU791RP,ppi,Ralstonia pickettii,No linked genome,,,1
+VITEK,605,GU792SAG,sgc,Streptococcus agalactiae,No linked genome,,,1
+VITEK,606,GU793KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,607,GU794AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,608,GU795KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,609,GU796KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,610,GU797MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,611,GU798EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,612,GU799EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,613,GU800KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,614,GU801EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,615,GU802EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,616,GU803KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,617,GU804KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,618,GU805KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,619,GU806PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,620,GU807SH,shl,Staphylococcus haemolyticus,No linked genome,,,1
+VITEK,621,GU808EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,622,GU809KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,623,GU810EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,624,GU811KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,625,GU812KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,626,GU813EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,627,GU814KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,628,GU815KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,629,GU816KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,630,GU817ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,631,GU818ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,632,GU819AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,633,GU820ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,634,GU821ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,635,GU822AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,636,GU823AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,637,GU824SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,638,GU825ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,639,GU826KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,640,GU827SM,sma,Serratia marcescens,No linked genome,,,1
+VITEK,641,GU828EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,642,GU829ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,643,GU830EM,fme,Elizabethkingia meningoseptica,No linked genome,,,1
+VITEK,644,GU831EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,645,GU832KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,646,GU833ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,647,GU834MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,648,GU835PS,ps-,Pseudomonas spp.,No linked genome,,,1
+VITEK,649,GU836SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,650,GU837BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,651,GU838EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,652,GU839ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,653,GU840PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,654,GU841AB,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,655,GU842EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,656,GU843KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,657,GU844EF,efm,Enterococcus faecium,No linked genome,,,1
+VITEK,658,GU845PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,659,GU846EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,660,GU847PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,661,GU848SG,sgo,Streptococcus gordonii,Exact identifier,GU848SG,,1
+VITEK,662,GU849MRSA,sau,Staphylococcus aureus,Exact identifier,GU849MRSA,,1
+VITEK,663,GU850KP,kpn,Klebsiella pneumoniae,Exact identifier,GU850KP,,1
+VITEK,664,GU851PA,pae,Pseudomonas aeruginosa,Exact identifier,GU851PA,,1
+VITEK,665,GU852KS,kl-,Klebsiella spp.,Exact identifier,GU852KS,,1
+VITEK,666,GU853CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,667,GU854KS,kl-,Klebsiella spp.,Exact identifier,GU854KS,,1
+VITEK,668,GU855EC,eco,Escherichia coli,Exact identifier,GU855EC,,1
+VITEK,669,GU856KS,kl-,Klebsiella spp.,Exact identifier,GU856KS,,1
+VITEK,670,GU857ST,sat,Salmonella enterica serovar Typhi,Exact identifier,GU857ST,,1
+VITEK,671,GU858KS,kl-,Klebsiella spp.,Exact identifier,GU858KS,,1
+VITEK,672,GU859SA,sau,Staphylococcus aureus,Exact identifier,GU859SA,,1
+VITEK,673,GU860EC,eco,Escherichia coli,Exact identifier,GU860EC,,1
+VITEK,674,GU861PM,pmi,Proteus mirabilis,Exact identifier,GU861PM,,1
+VITEK,675,GU862EC,eco,Escherichia coli,Exact identifier,GU862EC,,1
+VITEK,676,GU863KS,kl-,Klebsiella spp.,Exact identifier,GU863KS,,1
+VITEK,677,GU864EC,eco,Escherichia coli,Exact identifier,GU864EC,,1
+VITEK,678,GU865MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,679,GU866ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,680,GU867KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,681,GU868KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,682,GU869AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,683,GU870CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,684,GU871KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,685,GU872ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,686,GU873CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,687,GU874PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,688,GU875SP,spy,Streptococcus pyogenes,No linked genome,,,1
+VITEK,689,GU876KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,690,GU877ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,691,GU878ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,692,GU879CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,693,GU880KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,694,GU881PS,ps-,Pseudomonas spp.,No linked genome,,,1
+VITEK,695,GU882CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,696,GU883ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,697,GU884EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,698,GU885MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,699,GU890ES,ent,Enterococcus spp.,Exact identifier,GU890ES,,1
+VITEK,700,GU891KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,701,GU892CNS,scn,Coagulase-negative staphylococci,Exact identifier,GU892CNS,,1
+VITEK,702,GU893CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,703,GU894AS,ac-,Acinetobacter spp.,Exact identifier,GU894AS,,1
+VITEK,704,GU895KS,kl-,Klebsiella spp.,Exact identifier,GU895KS,,1
+VITEK,705,GU896AS,ac-,Acinetobacter spp.,Exact identifier,GU896AS,,1
+VITEK,706,GU897MRSA,sau,Staphylococcus aureus,Exact identifier,GU897MRSA,,1
+VITEK,707,GU898AS,ac-,Acinetobacter spp.,Exact identifier,GU898AS,,1
+VITEK,708,GU899ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,709,GU900SM,smt,Streptococcus mitis,Exact identifier,GU900SM,,1
+VITEK,710,GU901EC,eco,Escherichia coli,Exact identifier,GU901EC,,1
+VITEK,711,GU902MRSA,sau,Staphylococcus aureus,Exact identifier,GU902MRSA,,1
+VITEK,712,GU903KS,kl-,Klebsiella spp.,Exact identifier,GU903KS,,1
+VITEK,713,GU904EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,714,GU905CNS,scn,Coagulase-negative staphylococci,Exact identifier,GU905CNS,,1
+VITEK,715,GU906AS,ac-,Acinetobacter spp.,Exact identifier,GU906AS,,1
+VITEK,716,GU907MRSA,sau,Staphylococcus aureus,Exact identifier,GU907MRSA,,1
+VITEK,717,GU908BC,pce,Burkholderia cepacia,No linked genome,,,1
+VITEK,718,GU909PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,719,GU910EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,720,GU911KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,721,GU912MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,722,GU913KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,723,GU914PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,724,GU915CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,725,GU916PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,726,GU917PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,727,GU918PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,728,GU919PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,729,GU920MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,730,GU921EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,731,GU922ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,732,GU923PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,733,GU924PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,734,GU925AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,735,GU926SP,saa,Salmonella enterica serovar Paratyphi A,No linked genome,,,1
+VITEK,736,GU927ECC,ecx,Enterobacter cloacae complex,No linked genome,,,1
+VITEK,737,GU928CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,738,GU929EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,739,GU930ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,740,GU931KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,741,GU932PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,742,GU933ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,743,GU934EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,744,GU935PRA,pal,Providencia alcalifaciens,No linked genome,,,1
+VITEK,745,GU936ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,746,GU937PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,747,GU938KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,748,GU939ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,749,GU940SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,750,GU941KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,751,GU942EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,752,GU943ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,753,GU944EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,754,GU945EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,755,GU946EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,756,GU947EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,757,GU948KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,758,GU949SM,pmi,Proteus mirabilis,No linked genome,,,1
+VITEK,759,GU950ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,760,GU951MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,761,GU952SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,762,GU953EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,763,GU954KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,764,GU955PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,765,GU956SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,766,GU957EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,767,GU958ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,768,GU959CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,769,GU960CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,770,GU961CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,771,GU962MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,772,GU963EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,773,GU964CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,774,GU965EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,775,GU966EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,776,GU967KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,777,GU968KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,778,GU969ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,779,GU970EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,780,GU971KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,781,GU972ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,782,GU973KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,783,GU974KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,784,GU975EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,785,GU976ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,786,GU977EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,787,GU978KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,788,GU979ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,789,GU980ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,790,GU981SS,ssn,Streptococcus sanguinis,No linked genome,,,1
+VITEK,791,GU982ABC,aba,Acinetobacter baumannii,No linked genome,,,1
+VITEK,792,GU983ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,793,GU984KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,794,GU985KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,795,GU986PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,796,GU987CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,797,GU988ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,798,GU989PV,pvu,Proteus vulgaris,No linked genome,,,1
+VITEK,799,GU990ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,800,GU991KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,801,GU992ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,802,GU993ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,803,GU994KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,804,GU995KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,805,GU996EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,806,GU997EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,807,GU998EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,808,GU999ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,809,GU1000KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,810,GU1001KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,811,GU1002EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,812,GU1003EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,813,GU1004KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,814,GU1005SM,smt,Streptococcus mitis,No linked genome,,,1
+VITEK,815,GU1006EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,816,GU1007KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,817,GU1008EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,818,GU1009KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,819,GU1010PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,820,GU1011KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,821,GU1012PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,822,GU1013EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,823,GU1014PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,824,GU1015MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,825,GU1016KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,826,GU1017KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,827,GU1018EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,828,GU1019EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,829,GU1020PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,830,GU1021EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,831,GU1022CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,832,GU1023CNS,scn,Coagulase-negative staphylococci,No linked genome,,,1
+VITEK,833,GU1024PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,834,GU1025EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,835,GU1026ENC,ecl,Enterobacter cloacae,No linked genome,,,1
+VITEK,836,GU1027EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,837,GU1028KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,838,GU1029ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,839,GU1030AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,840,GU1031KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,841,GU1032SP,spy,Streptococcus pyogenes,No linked genome,,,1
+VITEK,842,GU1033SP,spy,Streptococcus pyogenes,No linked genome,,,1
+VITEK,843,GU1034EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,844,GU1035ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,845,GU1036ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,846,GU1037KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,847,GU1038EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,848,GU1039AX,axy,Achromobacter xylosoxidans,No linked genome,,,1
+VITEK,849,GU1040PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,850,GU1041PS,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,851,GU1042KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,852,GU1043AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,853,GU1044KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,854,GU1045ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,855,GU1046EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,856,GU1047ECC,ecx,Enterobacter cloacae complex,No linked genome,,,1
+VITEK,857,GU1048SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,858,GU1049KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,859,GU1050KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,860,GU1051KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,861,GU1052EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,862,GU1053KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,863,GU1054EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,864,GU1055KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,865,GU1056EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,866,GU1057KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,867,GU1058KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,868,GU1059ES,ent,Enterococcus spp.,No linked genome,,,1
+VITEK,869,GU1060EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,870,GU1061PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,871,GU1062EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,872,GU1063PA,pae,Pseudomonas aeruginosa,No linked genome,,,1
+VITEK,873,GU1064KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,874,GU1065MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,875,GU1066SPA,saa,Salmonella enterica serovar Paratyphi A,No linked genome,,,1
+VITEK,876,GU1067KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,877,GU1068KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,878,GU1069SPA,saa,Salmonella enterica serovar Paratyphi A,No linked genome,,,1
+VITEK,879,GU1070AS,ac-,Acinetobacter spp.,No linked genome,,,1
+VITEK,880,GU1071EM,fme,Elizabethkingia meningoseptica,No linked genome,,,1
+VITEK,881,GU1072ST,sat,Salmonella enterica serovar Typhi,No linked genome,,,1
+VITEK,882,GU1073MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,883,GU1074KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,884,GU1075KP,kpn,Klebsiella pneumoniae,No linked genome,,,1
+VITEK,885,GU1076SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,886,GU1077SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,887,GU1078SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,888,GU1079KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,889,GU1080MRSA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,890,GU1081KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,891,GU1082EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,892,GU1083EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,893,GU1084KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,894,GU1085KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,895,GU1086EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,896,GU1087EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,897,GU1088KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,898,GU1089EC,eco,Escherichia coli,No linked genome,,,1
+VITEK,899,GU1090KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,900,GU1091SA,sau,Staphylococcus aureus,No linked genome,,,1
+VITEK,901,GU1092KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,902,GU1093KS,kl-,Klebsiella spp.,No linked genome,,,1
+VITEK,903,GU1094AS,ac-,Acinetobacter spp.,No linked genome,,,1

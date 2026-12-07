@@ -1,0 +1,585 @@
+sample	consensus_species	type	contig	start	end	strand	partial	aln_len	pident	accession	top_16s_species
+GU02KP	Escherichia coli	16S_rRNA	101	1	1269	+	full	1269	99.92	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU03KS	Escherichia coli	16S_rRNA	92	15	1556	-	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU113PA	Escherichia coli	16S_rRNA	117	1	908	+	full	908	99.78	NR_104901.1	Shigella boydii
+GU113PA	Escherichia coli	16S_rRNA	156	1	504	+	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU114EC	Escherichia coli	16S_rRNA	57	45	1586	-	full	1542	0.0		
+GU114EC	Escherichia coli	16S_rRNA	57	45	1586	+	full_contig	1542	99.81	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU116EC	Escherichia coli	16S_rRNA	74	11	1279	-	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU116EC	Escherichia coli	16S_rRNA	94	147	395	+	full	246	99.19	NR_180451.1	Enterobacter quasihormaechei
+GU117EC	Escherichia coli	16S_rRNA	66	21	1425	-	full	1404	99.93	NR_104826.1	Shigella sonnei
+GU124KP	Escherichia coli	16S_rRNA	53	147	1688	+	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU125EC	Pseudomonas aeruginosa	16S_rRNA	92	1539	3074	-	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU126EC	Escherichia coli	16S_rRNA	44	8	1339	-	full	1332	99.92	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU128EC	Escherichia coli	16S_rRNA	120	73	1073	+	full	1001	99.6	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU128EC	Escherichia coli	16S_rRNA	133	11	514	-	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU131AC	Escherichia coli	16S_rRNA	92	21	1562	-	full	1543	99.22	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU134ABC	Escherichia coli	16S_rRNA	92	15	1463	-	full	1448	99.93	NR_104826.1	Shigella sonnei
+GU204KS	Klebsiella pneumoniae	16S_rRNA	77	1	515	-	full	515	100.0	NR_117686.1	Klebsiella pneumoniae
+GU204KS	Klebsiella pneumoniae	16S_rRNA	83	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU204KS	Klebsiella pneumoniae	16S_rRNA	87	147	326	+	full	180	0.0		
+GU207KS	Klebsiella pneumoniae	16S_rRNA	100	1	180	-	full	180	0.0		
+GU207KS	Klebsiella pneumoniae	16S_rRNA	85	1	515	-	full	515	100.0	NR_117686.1	Klebsiella pneumoniae
+GU207KS	Klebsiella pneumoniae	16S_rRNA	91	40	444	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU210PS	Escherichia coli	16S_rRNA	64	147	1688	+	full	1542	99.81	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU218PS	Escherichia coli	16S_rRNA	130	147	1688	+	full	1543	99.22	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU219EC	Alcaligenes pakistanensis	16S_rRNA	11	3837	4898	-	full	1057	99.62	NR_180910.1	Alcaligenes ammonioxydans
+GU219EC	Alcaligenes pakistanensis	16S_rRNA	14	224	697	+	full	463	98.92	NR_180910.1	Alcaligenes ammonioxydans
+GU220MRSA	Staphylococcus aureus	16S_rRNA	30	2015	2789	-	full	774	98.97	NR_117679.1	Enterobacter cloacae
+GU220MRSA	Staphylococcus aureus	16S_rRNA	38	8	1559	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU222KP	Klebsiella pneumoniae	16S_rRNA	103	147	600	+	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU222KP	Klebsiella pneumoniae	16S_rRNA	107	21	542	-	full	521	100.0	NR_036794.1	Klebsiella pneumoniae
+GU222KP	Klebsiella pneumoniae	16S_rRNA	119	1	388	-	full	388	100.0	NR_180233.1	Klebsiella africana
+GU236KS	Alcaligenes faecalis,Escherichia coli	16S_rRNA	100	1	1064	+	full	1057	99.72	NR_180910.1	Alcaligenes ammonioxydans
+GU236KS	Alcaligenes faecalis,Escherichia coli	16S_rRNA	107	147	1688	+	full	1543	99.29	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU236KS	Alcaligenes faecalis,Escherichia coli	16S_rRNA	145	1	458	-	full	449	99.56	NR_180910.1	Alcaligenes ammonioxydans
+GU237KS	Klebsiella pneumoniae	16S_rRNA	51	1	661	+	full	661	100.0	NR_117686.1	Klebsiella pneumoniae
+GU237KS	Klebsiella pneumoniae	16S_rRNA	59	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU237KS	Klebsiella pneumoniae	16S_rRNA	64	1	180	-	full	180	0.0		
+GU238EC	Klebsiella quasipneumoniae	16S_rRNA	63	1	1006	-	full	996	99.9	NR_117683.1	Klebsiella pneumoniae
+GU238EC	Klebsiella quasipneumoniae	16S_rRNA	77	1	522	+	full	521	100.0	NR_036794.1	Klebsiella pneumoniae
+GU244KS	Klebsiella pneumoniae	16S_rRNA	120	1	660	-	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU244KS	Klebsiella pneumoniae	16S_rRNA	130	34	487	+	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU244KS	Klebsiella pneumoniae	16S_rRNA	134	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU245AB	Acinetobacter baumannii	16S_rRNA	43	12	1548	+	full	1529	99.94	NR_117620.1	Acinetobacter baumannii
+GU246KS	Citrobacter sedlakii	16S_rRNA	16	26	1095	-	full	1056	99.72	NR_028686.1	Citrobacter sedlakii
+GU246KS	Citrobacter sedlakii	16S_rRNA	30	1	378	-	full	378	100.0	NR_028685.1	Citrobacter rodentium
+GU332PA	Pseudomonas aeruginosa	16S_rRNA	34	335	1870	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU355KP	Escherichia coli	16S_rRNA	74	1	1143	+	full	1142	98.77	NR_117678.1	Pseudomonas aeruginosa
+GU355KP	Escherichia coli	16S_rRNA	91	15	1283	-	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU357KP	Escherichia coli	16S_rRNA	55	15	1277	-	full	1264	99.45	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU358EC	Escherichia coli	16S_rRNA	63	1	908	-	full	908	99.78	NR_104901.1	Shigella boydii
+GU358EC	Escherichia coli	16S_rRNA	69	21	524	-	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU360MRSA	Pseudomonas aeruginosa	16S_rRNA	212	354	1889	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU360MRSA	Pseudomonas aeruginosa	16S_rRNA	241	4	1545	-	full	1543	99.29	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU360MRSA	Pseudomonas aeruginosa	16S_rRNA	242	49	1600	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU361KS	Klebsiella pneumoniae	16S_rRNA	77	1	660	-	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU361KS	Klebsiella pneumoniae	16S_rRNA	86	21	426	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU361KS	Klebsiella pneumoniae	16S_rRNA	92	147	326	+	full	180	0.0		
+GU372EC	Escherichia coli	16S_rRNA	66	21	1562	-	full	1542	99.81	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU373KS	Pseudomonas aeruginosa	16S_rRNA	129	294	1829	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU373KS	Pseudomonas aeruginosa	16S_rRNA	192	1	660	-	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU373KS	Pseudomonas aeruginosa	16S_rRNA	207	1	406	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU375EC	Citrobacter portucalensis	16S_rRNA	53	148	601	+	full	447	99.78	NR_041697.1	Citrobacter gillenii
+GU375EC	Citrobacter portucalensis	16S_rRNA	56	1	558	+	full	558	100.0	NR_170426.1	Citrobacter cronae
+GU375EC	Citrobacter portucalensis	16S_rRNA	57	13	518	-	full	506	100.0	NR_156052.1	Citrobacter europaeus
+GU376AS	Acinetobacter baumannii	16S_rRNA	42	291	1826	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU376AS	Acinetobacter baumannii	16S_rRNA	58	449	1897	-	full	1448	100.0	NR_117677.1	Acinetobacter baumannii
+GU378PM	Proteus mirabilis	16S_rRNA	66	1	1136	-	full	1123	99.91	NR_114419.1	Proteus mirabilis
+GU378PM	Proteus mirabilis	16S_rRNA	84	23	428	-	full	401	99.5	NR_102822.1	Xenorhabdus nematophila
+GU380KS	Klebsiella pneumoniae	16S_rRNA	108	145	598	+	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU380KS	Klebsiella pneumoniae	16S_rRNA	110	1	533	+	full	533	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU380KS	Klebsiella pneumoniae	16S_rRNA	118	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU380KS	Klebsiella pneumoniae	16S_rRNA	66	3618	5153	-	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU383EC	Escherichia coli	16S_rRNA	82	1	1269	+	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU387PA	Pseudomonas aeruginosa	16S_rRNA	18	1	372	-	full	364	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU387PA	Pseudomonas aeruginosa	16S_rRNA	2	1	780	+	full	779	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU389KS	Klebsiella pneumoniae	16S_rRNA	104	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU389KS	Klebsiella pneumoniae	16S_rRNA	116	147	326	+	full	180	0.0		
+GU389KS	Klebsiella pneumoniae	16S_rRNA	86	1	661	+	full	661	100.0	NR_117686.1	Klebsiella pneumoniae
+GU391KP	Pseudomonas aeruginosa	16S_rRNA	191	2324	2901	-	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU391KP	Pseudomonas aeruginosa	16S_rRNA	339	1	597	-	full	597	100.0	NR_114079.1	Escherichia fergusonii
+GU391KP	Pseudomonas aeruginosa	16S_rRNA	340	1	578	+	full	578	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU391KP	Pseudomonas aeruginosa	16S_rRNA	44	58279	59142	+	full	856	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU393EC	Escherichia coli	16S_rRNA	69	1	1449	+	full	1448	99.93	NR_104826.1	Shigella sonnei
+GU401SM	Serratia sarumanii	16S_rRNA	44	13	1462	-	full	1446	99.86	NR_036886.1	Serratia marcescens
+GU401SM	Serratia sarumanii	16S_rRNA	8	238599	238675	+	full	77	0.0		
+GU403EC	Escherichia coli	16S_rRNA	64	147	1688	+	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU414SA	Klebsiella pneumoniae	16S_rRNA	417	1	425	+	full	425	100.0	NR_181984.1	Staphylococcus argenteus
+GU414SA	Klebsiella pneumoniae	16S_rRNA	423	147	453	+	full	307	99.35	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU414SA	Klebsiella pneumoniae	16S_rRNA	425	1	425	+	full	424	99.76	NR_036794.1	Klebsiella pneumoniae
+GU414SA	Klebsiella pneumoniae	16S_rRNA	434	1	420	-	full	420	100.0	NR_181985.1	Staphylococcus schweitzeri
+GU414SA	Klebsiella pneumoniae	16S_rRNA	455	2	317	+	full	316	100.0	NR_037007.2	Staphylococcus aureus
+GU416KS	Klebsiella pneumoniae	16S_rRNA	54	21	1379	-	full	1358	99.93	NR_117683.1	Klebsiella pneumoniae
+GU416KS	Klebsiella pneumoniae	16S_rRNA	74	147	326	+	full	180	0.0		
+GU417PA	Pseudomonas aeruginosa	16S_rRNA	175	294	1829	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU420CNS	Staphylococcus epidermidis	16S_rRNA	40	3	1553	+	full	1551	98.65	NR_181843.1	Staphylococcus taiwanensis
+GU421KS	Klebsiella pneumoniae	16S_rRNA	101	21	426	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU421KS	Klebsiella pneumoniae	16S_rRNA	93	1	660	+	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU422EC	Acinetobacter baumannii	16S_rRNA	39	163	1699	+	full	1529	100.0	NR_117620.1	Acinetobacter baumannii
+GU423PA	Pseudomonas aeruginosa	16S_rRNA	253	3574	4627	-	full	1053	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU423PA	Pseudomonas aeruginosa	16S_rRNA	376	1	481	-	full	473	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU424EC	Escherichia coli	16S_rRNA	118	1	504	+	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU424EC	Escherichia coli	16S_rRNA	93	1	862	+	full	862	100.0	NR_104826.1	Shigella sonnei
+GU425EC	Escherichia coli	16S_rRNA	88	45	1586	-	full	1542	99.81	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU426EA	Pseudomonas aeruginosa	16S_rRNA	109	1249	2790	+	full	1538	99.42	NR_180451.1	Enterobacter quasihormaechei
+GU426EA	Pseudomonas aeruginosa	16S_rRNA	151	179	1714	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU428KS	Klebsiella pneumoniae	16S_rRNA	52	147	1686	+	full	1529	99.67	NR_117683.1	Klebsiella pneumoniae
+GU429AS	Acinetobacter baumannii	16S_rRNA	206	3809	5345	-	full	1529	99.94	NR_117620.1	Acinetobacter baumannii
+GU429AS	Acinetobacter baumannii	16S_rRNA	350	1	224	+	full	224	100.0	NR_181222.1	Sodalis ligni
+GU431PA	Pseudomonas aeruginosa	16S_rRNA	406	1	578	+	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU431PA	Pseudomonas aeruginosa	16S_rRNA	439	1	870	-	full	870	99.31	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU431PA	Pseudomonas aeruginosa	16S_rRNA	608	1	864	-	full	856	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU431PA	Pseudomonas aeruginosa	16S_rRNA	653	11	588	-	full	578	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU433KS	Klebsiella pneumoniae	16S_rRNA	187	1	660	-	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU433KS	Klebsiella pneumoniae	16S_rRNA	196	21	426	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU435AS	Acinetobacter baumannii	16S_rRNA	80	4146	5687	-	full	1542	99.68	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU435AS	Acinetobacter baumannii	16S_rRNA	99	2326	3774	-	full	1448	100.0	NR_117677.1	Acinetobacter baumannii
+GU437KS	Klebsiella pneumoniae	16S_rRNA	68	1	660	+	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU437KS	Klebsiella pneumoniae	16S_rRNA	74	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU438SA	Staphylococcus aureus	16S_rRNA	25	23	1574	+	full	1552	99.81	NR_037007.2	Staphylococcus aureus
+GU439EC	Escherichia coli	16S_rRNA	138	15	1283	-	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU440EC	Escherichia coli	16S_rRNA	123	11	1552	-	full	1543	99.29	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU444SA	Klebsiella pneumoniae,Staphylococcus aureus	16S_rRNA	127	34	1585	-	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU444SA	Klebsiella pneumoniae,Staphylococcus aureus	16S_rRNA	130	1	377	-	full	365	99.73	NR_043997.1	Proteus mirabilis
+GU444SA	Klebsiella pneumoniae,Staphylococcus aureus	16S_rRNA	145	1	922	+	full	921	99.89	NR_036794.1	Klebsiella pneumoniae
+GU444SA	Klebsiella pneumoniae,Staphylococcus aureus	16S_rRNA	169	147	521	+	full	375	99.47	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU445PV	Proteus mirabilis	16S_rRNA	45	107	1649	+	full	1495	99.93	NR_114419.1	Proteus mirabilis
+GU447EC	Klebsiella pneumoniae	16S_rRNA	62	1	1359	+	full	1358	99.7	NR_117683.1	Klebsiella pneumoniae
+GU447EC	Klebsiella pneumoniae	16S_rRNA	87	147	326	+	full	180	0.0		
+GU451KS	Klebsiella pneumoniae	16S_rRNA	56	1	1359	+	full	1358	99.93	NR_117683.1	Klebsiella pneumoniae
+GU451KS	Klebsiella pneumoniae	16S_rRNA	82	147	326	+	full	180	0.0		
+GU452EC	Escherichia coli	16S_rRNA	59	1	1269	+	full	1270	99.45	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU452EC	Escherichia coli	16S_rRNA	82	147	395	+	full	249	99.2	NR_180316.1	Pseudocitrobacter vendiensis
+GU508SA	Staphylococcus aureus	16S_rRNA	22	49	1600	-	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU509SA	Staphylococcus aureus	16S_rRNA	38	76	1627	-	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU511KS	Klebsiella pneumoniae	16S_rRNA	42	1	515	-	full	515	100.0	NR_117686.1	Klebsiella pneumoniae
+GU511KS	Klebsiella pneumoniae	16S_rRNA	43	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU511KS	Klebsiella pneumoniae	16S_rRNA	44	147	401	+	full	255	100.0	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU512MRSA	Staphylococcus aureus	16S_rRNA	24	49	1600	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU514EC	Escherichia coli	16S_rRNA	79	1	1269	+	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU515KS	Klebsiella pneumoniae	16S_rRNA	53	21	1087	-	full	1067	99.91	NR_036794.1	Klebsiella pneumoniae
+GU515KS	Klebsiella pneumoniae	16S_rRNA	63	147	326	+	full	180	0.0		
+GU516EC	Escherichia coli	16S_rRNA	57	15	1556	-	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU518AS	Stenotrophomonas	16S_rRNA	301	197	1271	-	full	1075	99.91	NR_181111.1	Stenotrophomonas nematodicola
+GU518AS	Stenotrophomonas	16S_rRNA	309	21	1087	-	full	1067	99.91	NR_036794.1	Klebsiella pneumoniae
+GU518AS	Stenotrophomonas	16S_rRNA	335	1	162	+	full	162	0.0		
+GU518AS	Stenotrophomonas	16S_rRNA	359	1	378	+	full	378	99.73	NR_121739.1	Stenotrophomonas rhizophila
+GU518AS	Stenotrophomonas	16S_rRNA	363	1	349	-	full	349	100.0	NR_113346.1	Acinetobacter lwoffii
+GU518AS	Stenotrophomonas	16S_rRNA	364	1	348	+	full	348	100.0	NR_117677.1	Acinetobacter baumannii
+GU518AS	Stenotrophomonas	16S_rRNA	365	1	343	+	full	343	100.0	NR_113346.1	Acinetobacter lwoffii
+GU518AS	Stenotrophomonas	16S_rRNA	366	1	343	-	full	343	100.0	NR_117677.1	Acinetobacter baumannii
+GU518AS	Stenotrophomonas	16S_rRNA	369	1	327	-	full	327	100.0	NR_117677.1	Acinetobacter baumannii
+GU518AS	Stenotrophomonas	16S_rRNA	371	147	326	+	full	180	0.0		
+GU519ES	Klebsiella pneumoniae	16S_rRNA	39	96	1655	+	full	1555	99.61	NR_075022.1	Enterococcus hirae ATCC 9790
+GU519ES	Klebsiella pneumoniae	16S_rRNA	68	21	1087	-	full	1067	99.91	NR_036794.1	Klebsiella pneumoniae
+GU519ES	Klebsiella pneumoniae	16S_rRNA	87	1	180	-	full	180	0.0		
+GU520KS	Klebsiella pneumoniae	16S_rRNA	100	14	467	+	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU520KS	Klebsiella pneumoniae	16S_rRNA	102	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU520KS	Klebsiella pneumoniae	16S_rRNA	99	1	533	-	full	533	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU521KS	Klebsiella quasipneumoniae	16S_rRNA	65	1	534	-	full	534	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU521KS	Klebsiella quasipneumoniae	16S_rRNA	68	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU522EC	Escherichia coli	16S_rRNA	246	1	1269	+	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU524KS	Klebsiella pneumoniae	16S_rRNA	115	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU524KS	Klebsiella pneumoniae	16S_rRNA	116	1	402	-	full	402	100.0	NR_114079.1	Escherichia fergusonii
+GU524KS	Klebsiella pneumoniae	16S_rRNA	121	1	334	-	full	334	100.0	NR_181901.1	Klebsiella quasivariicola
+GU525EC	Escherichia coli	16S_rRNA	122	1	249	-	full	246	100.0	NR_180451.1	Enterobacter quasihormaechei
+GU525EC	Escherichia coli	16S_rRNA	91	15	1283	-	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU527KS	Klebsiella pneumoniae	16S_rRNA	69	1	660	+	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU527KS	Klebsiella pneumoniae	16S_rRNA	78	21	426	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU528KS	Klebsiella pneumoniae	16S_rRNA	77	1	661	-	full	661	100.0	NR_117686.1	Klebsiella pneumoniae
+GU528KS	Klebsiella pneumoniae	16S_rRNA	81	21	426	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU528KS	Klebsiella pneumoniae	16S_rRNA	83	1	180	-	full	180	0.0		
+GU529PA	Pseudomonas aeruginosa	16S_rRNA	45	98	1633	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU530EC	Escherichia coli	16S_rRNA	103	147	619	+	full	473	99.15	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU530EC	Escherichia coli	16S_rRNA	90	45	1112	-	full	1069	99.34	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU531PA	Enterococcus faecalis	16S_rRNA	103	155	628	+	full	467	99.79	NR_114782.1	Enterococcus faecalis
+GU531PA	Enterococcus faecalis	16S_rRNA	104	1	68	-	full	68	0.0		
+GU531PA	Enterococcus faecalis	16S_rRNA	109	68	474	-	full	407	99.51	NR_114782.1	Enterococcus faecalis
+GU531PA	Enterococcus faecalis	16S_rRNA	71	1	1315	+	full	1293	99.69	NR_026039.1	Brucella intermedia LMG 3301
+GU531PA	Enterococcus faecalis	16S_rRNA	90	1	406	+	full	388	99.74	NR_025689.1	Vagococcus carniphilus
+GU535EC	Escherichia coli	16S_rRNA	80	147	1407	+	full	1261	99.68	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU599KS	Escherichia coli	16S_rRNA	107	11	1279	-	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU599KS	Escherichia coli	16S_rRNA	174	1	249	-	full	246	99.19	NR_180451.1	Enterobacter quasihormaechei
+GU600EC	Escherichia coli	16S_rRNA	64	1	913	+	full	913	99.89	NR_026332.1	Shigella dysenteriae
+GU600EC	Escherichia coli	16S_rRNA	68	1	520	+	full	519	99.81	NR_169476.1	Kosakonia quasisacchari
+GU601ST	Klebsiella pneumoniae	16S_rRNA	37	21	1560	-	full	1529	99.74	NR_117683.1	Klebsiella pneumoniae
+GU602KS	Pseudomonas aeruginosa	16S_rRNA	63	3647	5182	-	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU603EC	Acinetobacter baumannii	16S_rRNA	47	3224	4765	-	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU603EC	Acinetobacter baumannii	16S_rRNA	52	2326	3862	-	full	1529	99.94	NR_117620.1	Acinetobacter baumannii
+GU605PS	Pseudomonas paraeruginosa	16S_rRNA	168	177	1040	+	full	856	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU605PS	Pseudomonas paraeruginosa	16S_rRNA	170	1	870	-	full	870	99.66	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU605PS	Pseudomonas paraeruginosa	16S_rRNA	178	1	578	+	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU605PS	Pseudomonas paraeruginosa	16S_rRNA	198	1	578	+	full	578	99.65	NR_102794.2	Enterobacter cloacae
+GU607EC	Klebsiella pneumoniae	16S_rRNA	74	1	660	+	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU607EC	Klebsiella pneumoniae	16S_rRNA	82	21	426	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU608AB	Pseudomonas aeruginosa	16S_rRNA	46	1	1054	+	full	1053	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU608AB	Pseudomonas aeruginosa	16S_rRNA	77	371	851	+	full	473	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU609EF	Enterobacter cloacae	16S_rRNA	54	11	1080	-	full	1069	99.72	NR_117679.1	Enterobacter cloacae
+GU610AB	Escherichia coli	16S_rRNA	61	16	1557	+	full	1542	99.87	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU612PS	Achromobacter xylosoxidans	16S_rRNA	22	121	1651	-	full	1523	99.28	NR_042021.1	Achromobacter denitrificans
+GU614SS	Klebsiella pneumoniae	16S_rRNA	61	1	660	+	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU614SS	Klebsiella pneumoniae	16S_rRNA	72	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU614SS	Klebsiella pneumoniae	16S_rRNA	78	147	326	+	full	180	0.0		
+GU615MRSA	Pseudomonas aeruginosa	16S_rRNA	37	3437	4972	-	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU616EC	Enterobacter cloacae	16S_rRNA	46	1	482	-	full	482	100.0	NR_117686.1	Klebsiella pneumoniae
+GU616EC	Enterobacter cloacae	16S_rRNA	47	1	405	+	full	405	100.0	NR_102794.2	Enterobacter cloacae
+GU617KS	Pseudomonas paraeruginosa	16S_rRNA	33	776	2315	+	full	1540	0.0		
+GU617KS	Pseudomonas paraeruginosa	16S_rRNA	47	171	1706	+	full	1536	0.0		
+GU617KS	Pseudomonas paraeruginosa	16S_rRNA	33	776	2315	+	full_contig	1543	99.48	NR_102794.2	Enterobacter cloacae
+GU617KS	Pseudomonas paraeruginosa	16S_rRNA	47	180	1705	+	full_contig	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU618KS	Staphylococcus aureus	16S_rRNA	42	76	1627	-	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU619AS	Staphylococcus aureus	16S_rRNA	234	64	1615	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU619AS	Staphylococcus aureus	16S_rRNA	241	21	1562	-	full	1542	99.87	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU620MRSA	Klebsiella pneumoniae	16S_rRNA	39	1	744	+	full	744	99.87	NR_117686.1	Klebsiella pneumoniae
+GU620MRSA	Klebsiella pneumoniae	16S_rRNA	46	1	366	-	full	366	100.0	NR_117686.1	Klebsiella pneumoniae
+GU620MRSA	Klebsiella pneumoniae	16S_rRNA	49	135	314	+	full	180	0.0		
+GU622KS	Klebsiella quasipneumoniae	16S_rRNA	85	21	1128	-	full	1107	99.55	NR_117683.1	Klebsiella pneumoniae
+GU623PA	Klebsiella quasipneumoniae	16S_rRNA	44	1	539	-	full	539	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU623PA	Klebsiella quasipneumoniae	16S_rRNA	47	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU624KS	Klebsiella pneumoniae	16S_rRNA	118	147	326	+	full	180	0.0		
+GU624KS	Klebsiella pneumoniae	16S_rRNA	73	21	1379	-	full	1358	99.93	NR_117683.1	Klebsiella pneumoniae
+GU625EC	Salmonella enterica	16S_rRNA	78	1	723	+	full	723	100.0	NR_116126.1	Salmonella enterica subsp. enterica serovar Typhimurium
+GU625EC	Salmonella enterica	16S_rRNA	87	1	402	+	full	402	100.0	NR_074910.1	Salmonella enterica subsp. enterica serovar Typhimurium
+GU626PS	Klebsiella pneumoniae	16S_rRNA	48	150	1689	+	full	1529	99.61	NR_117683.1	Klebsiella pneumoniae
+GU628SE	Klebsiella pneumoniae	16S_rRNA	81	1	660	-	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU628SE	Klebsiella pneumoniae	16S_rRNA	82	147	600	+	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU628SE	Klebsiella pneumoniae	16S_rRNA	87	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU629PA	Acinetobacter baumannii	16S_rRNA	73	3524	5060	-	full	1529	100.0	NR_117620.1	Acinetobacter baumannii
+GU630ENC	Klebsiella pneumoniae	16S_rRNA	104	147	600	+	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU630ENC	Klebsiella pneumoniae	16S_rRNA	83	21	1087	-	full	1067	99.72	NR_036794.1	Klebsiella pneumoniae
+GU631PA	Escherichia coli	16S_rRNA	142	1	504	+	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU631PA	Escherichia coli	16S_rRNA	145	1	467	+	full	467	100.0	NR_114079.1	Escherichia fergusonii
+GU631PA	Escherichia coli	16S_rRNA	146	1	467	+	full	466	99.78	NR_041750.1	Klebsiella pneumoniae subsp. ozaenae
+GU631PA	Escherichia coli	16S_rRNA	158	147	371	+	full	225	99.11	NR_180316.1	Pseudocitrobacter vendiensis
+GU632MRSA	Klebsiella pneumoniae	16S_rRNA	65	1	1359	+	full	1358	99.93	NR_117683.1	Klebsiella pneumoniae
+GU632MRSA	Klebsiella pneumoniae	16S_rRNA	94	1	180	-	full	180	0.0		
+GU633MRSA	Acinetobacter baumannii	16S_rRNA	249	1	868	-	full	860	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU633MRSA	Acinetobacter baumannii	16S_rRNA	453	128	1674	+	full	1539	99.28	NR_116443.1	Lactococcus cremoris subsp. tructae
+GU633MRSA	Acinetobacter baumannii	16S_rRNA	520	2331	2908	-	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU633MRSA	Acinetobacter baumannii	16S_rRNA	609	822	1399	-	full	577	99.65	NR_036794.1	Klebsiella pneumoniae
+GU633MRSA	Acinetobacter baumannii	16S_rRNA	684	1	771	-	full	770	99.87	NR_041750.1	Klebsiella pneumoniae subsp. ozaenae
+GU633MRSA	Acinetobacter baumannii	16S_rRNA	719	1	353	-	full	353	100.0	NR_181117.1	Acinetobacter stercoris
+GU634KS	Acinetobacter baumannii	16S_rRNA	79	174	1710	+	full	1529	100.0	NR_117620.1	Acinetobacter baumannii
+GU639KS	Pseudomonas aeruginosa	16S_rRNA	25	303	1838	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	1398	2465	3995	-	full	1523	99.08	NR_042021.1	Achromobacter denitrificans
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	1862	2990	3567	-	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	2668	1	1278	+	full	1277	100.0	NR_117677.1	Acinetobacter baumannii
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	4004	911	1131	+	full	214	99.53	NR_117620.1	Acinetobacter baumannii
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	4239	1	861	+	full	861	99.88	NR_104826.1	Shigella sonnei
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	4297	1	175	+	full	175	0.0		
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	753	1816	3375	+	full	1555	99.61	NR_075022.1	Enterococcus hirae ATCC 9790
+GU668EF	Pseudomonas aeruginosa	16S_rRNA	86	21912	23447	-	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU669KS	Klebsiella pneumoniae	16S_rRNA	68	1	660	-	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU669KS	Klebsiella pneumoniae	16S_rRNA	82	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU669KS	Klebsiella pneumoniae	16S_rRNA	91	147	326	+	full	180	0.0		
+GU675EC	Escherichia coli	16S_rRNA	16	1	93	-	full	93	0.0		
+GU675EC	Escherichia coli	16S_rRNA	70	1	1449	+	full	1449	99.45	NR_104826.1	Shigella sonnei
+GU676PA	Pseudomonas aeruginosa	16S_rRNA	41	20	1555	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU677ST	Salmonella enterica	16S_rRNA	49	1	1266	-	full	1256	99.68	NR_074910.1	Salmonella enterica subsp. enterica serovar Typhimurium
+GU678EC	Enterobacter cloacae	16S_rRNA	100	1	469	-	full	469	99.79	NR_102794.2	Enterobacter cloacae
+GU678EC	Enterobacter cloacae	16S_rRNA	104	1	405	+	full	405	100.0	NR_102794.2	Enterobacter cloacae
+GU678EC	Enterobacter cloacae	16S_rRNA	95	1	663	-	full	663	100.0	NR_117679.1	Enterobacter cloacae
+GU679KS	Klebsiella pneumoniae	16S_rRNA	138	1	180	-	full	180	0.0		
+GU679KS	Klebsiella pneumoniae	16S_rRNA	75	1	1359	+	full	1358	99.93	NR_117683.1	Klebsiella pneumoniae
+GU681PA	Escherichia coli	16S_rRNA	70	21	1298	-	full	1278	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU682ES	Enterococcus faecium	16S_rRNA	336	925	2455	+	full	1523	99.08	NR_042021.1	Achromobacter denitrificans
+GU682ES	Enterococcus faecium	16S_rRNA	545	1	1043	-	full	1043	100.0	NR_115764.1	Enterococcus faecium
+GU682ES	Enterococcus faecium	16S_rRNA	597	69	353	-	full	284	100.0	NR_029337.1	Enterococcus asini
+GU682ES	Enterococcus faecium	16S_rRNA	601	1	196	-	full	196	0.0		
+GU683BC	Burkholderia reimsis	16S_rRNA	142	1	457	-	full	450	100.0	NR_102890.1	Burkholderia lata
+GU683BC	Burkholderia reimsis	16S_rRNA	145	1	519	+	full	519	100.0	NR_118872.1	Burkholderia vietnamiensis
+GU683BC	Burkholderia reimsis	16S_rRNA	149	1	471	-	full	471	100.0	NR_152632.1	Burkholderia singularis
+GU684AS	Acinetobacter baumannii	16S_rRNA	46	313	1849	-	full	1529	99.94	NR_117620.1	Acinetobacter baumannii
+GU687EC	Escherichia coli	16S_rRNA	88	11	1459	-	full	1450	99.31	NR_104901.1	Shigella boydii
+GU688KP	Acinetobacter baumannii	16S_rRNA	47	3795	5325	-	full	1523	99.08	NR_042021.1	Achromobacter denitrificans
+GU688KP	Acinetobacter baumannii	16S_rRNA	61	313	1761	-	full	1448	100.0	NR_117677.1	Acinetobacter baumannii
+GU689EC	Acinetobacter baumannii	16S_rRNA	186	914	2444	+	full	1523	99.08	NR_042021.1	Achromobacter denitrificans
+GU689EC	Acinetobacter baumannii	16S_rRNA	260	147	1688	+	full	1543	99.22	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU689EC	Acinetobacter baumannii	16S_rRNA	288	296	1364	-	full	1068	100.0	NR_117677.1	Acinetobacter baumannii
+GU689EC	Acinetobacter baumannii	16S_rRNA	410	1	364	+	full	364	100.0	NR_117677.1	Acinetobacter baumannii
+GU690EC	Escherichia coli	16S_rRNA	70	21	1352	-	full	1332	99.92	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU691EC	Escherichia coli	16S_rRNA	73	21	1562	-	full	1542	99.81	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU692KP	Escherichia coli	16S_rRNA	70	88	1629	+	full	1542	99.81	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU693EC	Escherichia coli	16S_rRNA	116	1	908	-	full	908	100.0	NR_104826.1	Shigella sonnei
+GU693EC	Escherichia coli	16S_rRNA	155	15	518	-	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU694MRSA	Staphylococcus aureus	16S_rRNA	1293	357	1896	+	full	1544	98.96	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU694MRSA	Staphylococcus aureus	16S_rRNA	1423	64	1615	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU694MRSA	Staphylococcus aureus	16S_rRNA	2290	1	372	+	full	372	99.73	NR_117644.1	Achromobacter pulmonis
+GU694MRSA	Staphylococcus aureus	16S_rRNA	650	2650	3233	+	full	577	99.13	NR_042021.1	Achromobacter denitrificans
+GU695EC	Escherichia coli	16S_rRNA	101	15	1283	-	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU698EC	Escherichia coli	16S_rRNA	237	692	2250	+	full	1518	99.67	NR_145904.1	Paenibacillus ripae
+GU698EC	Escherichia coli	16S_rRNA	257	1	425	+	full	425	99.29	NR_203272.1	Pseudochrobactrum mosebachae
+GU698EC	Escherichia coli	16S_rRNA	307	1	421	+	full	416	99.76	NR_180910.1	Alcaligenes ammonioxydans
+GU698EC	Escherichia coli	16S_rRNA	347	158	1675	-	full	1443	99.24	NR_112976.1	Myroides odoratus DSM 2801
+GU698EC	Escherichia coli	16S_rRNA	381	671	1786	+	full	1109	99.01	NR_180910.1	Alcaligenes ammonioxydans
+GU698EC	Escherichia coli	16S_rRNA	391	147	1688	+	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU699KS	Alcaligenes pakistanensis	16S_rRNA	556	1	705	+	full	705	99.01	NR_112976.1	Myroides odoratus DSM 2801
+GU699KS	Alcaligenes pakistanensis	16S_rRNA	564	371	637	+	full	260	99.23	NR_180910.1	Alcaligenes ammonioxydans
+GU699KS	Alcaligenes pakistanensis	16S_rRNA	602	1	358	-	full	358	100.0	NR_116722.1	Brevundimonas naejangsanensis
+GU700EC	Alcaligenes pakistanensis	16S_rRNA	47	1	1062	+	full	1057	99.62	NR_180910.1	Alcaligenes ammonioxydans
+GU700EC	Alcaligenes pakistanensis	16S_rRNA	56	287	1823	-	full	1537	100.0	NR_181427.1	Pseudomonas palmensis
+GU700EC	Alcaligenes pakistanensis	16S_rRNA	67	1	474	-	full	463	98.92	NR_180910.1	Alcaligenes ammonioxydans
+GU702EC	Lysinibacillus capsici	16S_rRNA	222	884	1403	-	full	519	100.0	NR_115064.1	Peribacillus frigoritolerans
+GU702EC	Lysinibacillus capsici	16S_rRNA	241	1	912	+	full	910	99.89	NR_113166.1	Lysinibacillus pakistanensis
+GU702EC	Lysinibacillus capsici	16S_rRNA	249	1	415	-	full	415	100.0	NR_074540.1	Bacillus cereus ATCC 14579
+GU702EC	Lysinibacillus capsici	16S_rRNA	253	9	369	-	full	360	99.72	NR_175531.1	Lysinibacillus cavernae
+GU702EC	Lysinibacillus capsici	16S_rRNA	258	1	317	-	full	317	100.0	NR_180213.1	Bacillus clarus
+GU702EC	Lysinibacillus capsici	16S_rRNA	259	1	302	+	full	302	100.0	NR_157734.1	Bacillus paramycoides
+GU702EC	Lysinibacillus capsici	16S_rRNA	260	1	301	+	full	301	100.0	NR_149779.1	Peribacillus loiseleuriae
+GU705EC	Escherichia coli	16S_rRNA	153	93	1630	+	full	1534	97.98	NR_117624.1	Acinetobacter johnsonii
+GU705EC	Escherichia coli	16S_rRNA	256	11	678	-	full	668	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU705EC	Escherichia coli	16S_rRNA	277	1	452	+	full	452	100.0	NR_157734.1	Bacillus paramycoides
+GU705EC	Escherichia coli	16S_rRNA	280	16	422	+	full	407	99.75	NR_180316.1	Pseudocitrobacter vendiensis
+GU707EC	Acinetobacter baumannii	16S_rRNA	252	3386	4922	-	full	1537	100.0	NR_181427.1	Pseudomonas palmensis
+GU707EC	Acinetobacter baumannii	16S_rRNA	384	312	1373	-	full	1057	99.62	NR_180910.1	Alcaligenes ammonioxydans
+GU707EC	Acinetobacter baumannii	16S_rRNA	385	296	1364	-	full	1068	100.0	NR_117677.1	Acinetobacter baumannii
+GU707EC	Acinetobacter baumannii	16S_rRNA	397	1	474	-	full	463	98.92	NR_180910.1	Alcaligenes ammonioxydans
+GU707EC	Acinetobacter baumannii	16S_rRNA	423	1	364	+	full	364	100.0	NR_117677.1	Acinetobacter baumannii
+GU711KP	Providencia manganoxydans	16S_rRNA	1005	1	1363	-	full	1363	100.0	NR_181427.1	Pseudomonas palmensis
+GU711KP	Providencia manganoxydans	16S_rRNA	1020	1	550	+	full	545	99.45	NR_180910.1	Alcaligenes ammonioxydans
+GU711KP	Providencia manganoxydans	16S_rRNA	1023	1	550	+	full	550	97.82	NR_181955.1	Paenalcaligenes niemegkensis
+GU711KP	Providencia manganoxydans	16S_rRNA	1052	1	1289	-	full	1280	99.84	NR_043533.1	Halopseudomonas xiamenensis DSM 22326
+GU711KP	Providencia manganoxydans	16S_rRNA	1081	1	1365	-	full	1358	99.26	NR_174258.1	Providencia huaxiensis
+GU711KP	Providencia manganoxydans	16S_rRNA	1186	997	1089	-	full	93	0.0		
+GU711KP	Providencia manganoxydans	16S_rRNA	1239	634	852	+	full	212	100.0	NR_044435.1	Myroides profundi
+GU711KP	Providencia manganoxydans	16S_rRNA	1267	1	566	-	full	566	100.0	NR_145932.1	Alcaligenes pakistanensis
+GU711KP	Providencia manganoxydans	16S_rRNA	1277	1	505	-	full	504	96.83	NR_145877.1	Sphingobacterium suaedae
+GU711KP	Providencia manganoxydans	16S_rRNA	1304	152	370	+	full	219	97.26	NR_044698.1	Myroides odoratus DSM 2801
+GU711KP	Providencia manganoxydans	16S_rRNA	1307	1	207	+	full	205	98.05	NR_180385.1	Flavobacterium restrictum
+GU711KP	Providencia manganoxydans	16S_rRNA	1326	1	338	-	full	338	98.82	NR_112976.1	Myroides odoratus DSM 2801
+GU711KP	Providencia manganoxydans	16S_rRNA	1329	1	326	+	full	326	99.69	NR_112976.1	Myroides odoratus DSM 2801
+GU711KP	Providencia manganoxydans	16S_rRNA	506	448	1910	+	full	1418	100.0	NR_116722.1	Brevundimonas naejangsanensis
+GU711KP	Providencia manganoxydans	16S_rRNA	595	1	1348	-	full	1341	98.66	NR_159136.1	Sphingobacterium tabacisoli
+GU711KP	Providencia manganoxydans	16S_rRNA	761	1957	2794	+	full	831	99.64	NR_025404.1	Bordetella trematum
+GU711KP	Providencia manganoxydans	16S_rRNA	789	1	1035	-	full	1035	99.81	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU711KP	Providencia manganoxydans	16S_rRNA	849	1	136	-	full	136	0.0		
+GU711KP	Providencia manganoxydans	16S_rRNA	904	1166	2009	+	full	839	93.33	NR_148325.2	Sphingobacterium rhinocerotis
+GU713PS	Providencia huashanensis	16S_rRNA	338	5928	6260	+	full	306	100.0	NR_116722.1	Brevundimonas naejangsanensis
+GU713PS	Providencia huashanensis	16S_rRNA	477	1	378	+	full	376	98.4	NR_157692.1	Vagococcus teuberi
+GU713PS	Providencia huashanensis	16S_rRNA	487	1549	2533	-	full	983	96.13	NR_108297.1	Sphingobacterium psychroaquaticum
+GU713PS	Providencia huashanensis	16S_rRNA	490	1498	2480	-	full	935	99.57	NR_112976.1	Myroides odoratus DSM 2801
+GU713PS	Providencia huashanensis	16S_rRNA	597	1	535	-	full	535	97.2	NR_044698.1	Myroides odoratus DSM 2801
+GU713PS	Providencia huashanensis	16S_rRNA	610	1	866	-	full	866	100.0	NR_181427.1	Pseudomonas palmensis
+GU713PS	Providencia huashanensis	16S_rRNA	621	1	679	-	full	679	96.17	NR_156991.1	Paracandidimonas soli
+GU713PS	Providencia huashanensis	16S_rRNA	637	1	511	-	full	511	100.0	NR_042415.1	Providencia vermicola
+GU713PS	Providencia huashanensis	16S_rRNA	647	1	404	+	full	404	100.0	NR_174258.1	Providencia huaxiensis
+GU713PS	Providencia huashanensis	16S_rRNA	649	1	326	+	full	326	100.0	NR_181571.1	Pseudomonas baltica
+GU714EC	Providencia huashanensis	16S_rRNA	124	1	1122	+	full	1117	99.91	NR_174258.1	Providencia huaxiensis
+GU714EC	Providencia huashanensis	16S_rRNA	160	1	327	-	full	327	100.0	NR_042415.1	Providencia vermicola
+GU714EC	Providencia huashanensis	16S_rRNA	83	2386	3915	-	full	1527	94.63	NR_108297.1	Sphingobacterium psychroaquaticum
+GU715AS	Acinetobacter schindleri	16S_rRNA	370	11	1552	-	full	1542	99.68	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU715AS	Acinetobacter schindleri	16S_rRNA	398	1	1263	-	full	1263	100.0	NR_180510.1	Niallia alba
+GU715AS	Acinetobacter schindleri	16S_rRNA	417	1	1046	-	full	1045	98.47	NR_025412.1	Acinetobacter schindleri
+GU715AS	Acinetobacter schindleri	16S_rRNA	428	825	913	-	full	89	0.0		
+GU715AS	Acinetobacter schindleri	16S_rRNA	436	383	786	-	full	400	98.75	NR_148643.1	Acinetobacter equi
+GU716EC	Klebsiella pneumoniae	16S_rRNA	83	1	660	+	full	660	100.0	NR_117686.1	Klebsiella pneumoniae
+GU716EC	Klebsiella pneumoniae	16S_rRNA	87	147	600	+	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU716EC	Klebsiella pneumoniae	16S_rRNA	95	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU742KS	Serratia nematodiphila	16S_rRNA	31	47	1588	-	full	1531	99.8	NR_036886.1	Serratia marcescens
+GU743EC	Enterobacter hormaechei	16S_rRNA	42	3	1010	+	full	1005	99.2	NR_180451.1	Enterobacter quasihormaechei
+GU743EC	Enterobacter hormaechei	16S_rRNA	50	1	405	+	full	404	100.0	NR_180451.1	Enterobacter quasihormaechei
+GU746ES	Klebsiella pneumoniae	16S_rRNA	102	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU746ES	Klebsiella pneumoniae	16S_rRNA	97	1	533	-	full	533	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU747KS	Escherichia coli	16S_rRNA	39	1	1001	-	full	1001	99.6	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU747KS	Escherichia coli	16S_rRNA	53	21	524	-	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU748EC	Citrobacter freundii	16S_rRNA	17	1	656	+	full	656	100.0	NR_170426.1	Citrobacter cronae
+GU748EC	Citrobacter freundii	16S_rRNA	18	103	556	+	full	447	99.78	NR_041697.1	Citrobacter gillenii
+GU748EC	Citrobacter freundii	16S_rRNA	21	11	412	-	full	402	100.0	NR_180640.1	Klebsiella pasteurii
+GU749ENC	Serratia nematodiphila	16S_rRNA	27	47	1588	-	full	1531	99.8	NR_036886.1	Serratia marcescens
+GU750KS	Klebsiella pneumoniae	16S_rRNA	118	1	744	+	full	744	99.87	NR_117686.1	Klebsiella pneumoniae
+GU750KS	Klebsiella pneumoniae	16S_rRNA	138	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU750KS	Klebsiella pneumoniae	16S_rRNA	151	1	180	-	full	180	0.0		
+GU751PA	Pseudomonas aeruginosa	16S_rRNA	1798	1	1423	-	full	1424	99.09	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU751PA	Pseudomonas aeruginosa	16S_rRNA	2005	1	115	+	full	115	0.0		
+GU752EC	Agrobacterium tumefaciens	16S_rRNA	364	593	2077	+	full	1472	99.52	NR_115516.1	Agrobacterium tumefaciens
+GU752EC	Agrobacterium tumefaciens	16S_rRNA	7	4721	6262	-	full	1543	99.29	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU753EC	Escherichia coli	16S_rRNA	136	1	114	+	full	114	0.0		
+GU753EC	Escherichia coli	16S_rRNA	181	1	405	+	full	405	99.75	NR_197682.1	Pseudomonas fortuita
+GU753EC	Escherichia coli	16S_rRNA	182	1	404	+	full	404	100.0	NR_114079.1	Escherichia fergusonii
+GU753EC	Escherichia coli	16S_rRNA	184	1	389	+	full	389	100.0	NR_180457.1	Pseudomonas juntendi
+GU753EC	Escherichia coli	16S_rRNA	185	1	389	-	full	389	100.0	NR_114079.1	Escherichia fergusonii
+GU754EC	Escherichia coli	16S_rRNA	91	21	1562	-	full	1542	99.87	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU755KS	Klebsiella pneumoniae	16S_rRNA	48	1	660	+	full	660	100.0	NR_037084.1	Klebsiella pneumoniae subsp. rhinoscleromatis
+GU755KS	Klebsiella pneumoniae	16S_rRNA	51	1	454	-	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU755KS	Klebsiella pneumoniae	16S_rRNA	55	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU756SA	Klebsiella pneumoniae	16S_rRNA	1665	567	2118	+	full	1552	99.81	NR_037007.2	Staphylococcus aureus
+GU756SA	Klebsiella pneumoniae	16S_rRNA	3824	1	870	-	full	866	99.77	NR_181196.1	Pseudomonas ceruminis
+GU756SA	Klebsiella pneumoniae	16S_rRNA	3964	499	673	-	full	175	0.0		
+GU756SA	Klebsiella pneumoniae	16S_rRNA	3973	1	103	-	full	103	0.0		
+GU756SA	Klebsiella pneumoniae	16S_rRNA	3981	1	304	-	full	304	100.0	NR_180233.1	Klebsiella africana
+GU756SA	Klebsiella pneumoniae	16S_rRNA	3982	1	303	-	full	303	100.0	NR_181265.1	Pseudomonas pratensis
+GU757PA	Pseudomonas aeruginosa	16S_rRNA	8	349	1884	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU758KS	Klebsiella pneumoniae	16S_rRNA	370	2370	3906	-	full	1533	99.74	NR_181196.1	Pseudomonas ceruminis
+GU758KS	Klebsiella pneumoniae	16S_rRNA	833	84	1476	-	full	1392	99.71	NR_117686.1	Klebsiella pneumoniae
+GU759EC	Pseudomonas aeruginosa	16S_rRNA	228	9305	9419	-	full	115	0.0		
+GU759EC	Pseudomonas aeruginosa	16S_rRNA	2752	69	1012	+	full	937	100.0	NR_148786.1	Bacillus zhangzhouensis
+GU759EC	Pseudomonas aeruginosa	16S_rRNA	2815	13	617	-	full	595	99.33	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU759EC	Pseudomonas aeruginosa	16S_rRNA	2870	1	425	+	full	425	99.77	NR_104940.1	Atlantibacter hermannii
+GU759EC	Pseudomonas aeruginosa	16S_rRNA	2874	1	389	-	full	389	100.0	NR_114079.1	Escherichia fergusonii
+GU763PA	Pseudomonas aeruginosa	16S_rRNA	2579	315	1860	-	full	1531	99.54	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU763PA	Pseudomonas aeruginosa	16S_rRNA	3595	1	578	+	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU763PA	Pseudomonas aeruginosa	16S_rRNA	4550	1	601	+	full	601	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU763PA	Pseudomonas aeruginosa	16S_rRNA	4649	11	514	-	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU763PA	Pseudomonas aeruginosa	16S_rRNA	4683	1	407	-	full	404	100.0	NR_180451.1	Enterobacter quasihormaechei
+GU763PA	Pseudomonas aeruginosa	16S_rRNA	4800	1	73	-	full	73	0.0		
+GU764EC	Escherichia coli	16S_rRNA	135	1	786	-	full	779	100.0	NR_148786.1	Bacillus zhangzhouensis
+GU764EC	Escherichia coli	16S_rRNA	135	4987	5749	-	full	753	99.6	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU764EC	Escherichia coli	16S_rRNA	202	2171	2312	-	full	142	0.0		
+GU764EC	Escherichia coli	16S_rRNA	240	1	870	-	full	866	99.89	NR_181196.1	Pseudomonas ceruminis
+GU764EC	Escherichia coli	16S_rRNA	338	1	787	-	full	787	99.87	NR_037007.2	Staphylococcus aureus
+GU764EC	Escherichia coli	16S_rRNA	383	21	686	-	full	666	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU764EC	Escherichia coli	16S_rRNA	409	1	612	-	full	612	100.0	NR_114079.1	Escherichia fergusonii
+GU766ES	Enterococcus faecium	16S_rRNA	1486	1	1017	-	full	1017	0.0		
+GU766ES	Enterococcus faecium	16S_rRNA	1514	1	226	-	full	226	0.0		
+GU766ES	Enterococcus faecium	16S_rRNA	1515	1	224	-	full	224	0.0		
+GU766ES	Enterococcus faecium	16S_rRNA	600	3269	3443	-	full	175	0.0		
+GU766ES	Enterococcus faecium	16S_rRNA	1486	1	1017	+	fallback	1018	99.31	NR_112558.1	Escherichia coli
+GU766ES	Enterococcus faecium	16S_rRNA	1514	1	223	+	fallback	223	100.0	NR_180451.1	Enterobacter quasihormaechei
+GU766ES	Enterococcus faecium	16S_rRNA	1515	1	224	+	fallback	224	100.0	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU767KS	Klebsiella pneumoniae	16S_rRNA	813	1	114	+	full	114	0.0		
+GU767KS	Klebsiella pneumoniae	16S_rRNA	816	1	114	+	full	114	0.0		
+GU767KS	Klebsiella pneumoniae	16S_rRNA	825	1	454	-	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU767KS	Klebsiella pneumoniae	16S_rRNA	837	1	533	+	full	533	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU767KS	Klebsiella pneumoniae	16S_rRNA	845	1	406	+	full	406	100.0	NR_180233.1	Klebsiella africana
+GU768KS	Klebsiella pneumoniae	16S_rRNA	109	5469	7020	-	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU768KS	Klebsiella pneumoniae	16S_rRNA	130	3789	5325	-	full	1529	99.94	NR_117620.1	Acinetobacter baumannii
+GU768KS	Klebsiella pneumoniae	16S_rRNA	132	286	1822	+	full	1533	99.8	NR_181196.1	Pseudomonas ceruminis
+GU768KS	Klebsiella pneumoniae	16S_rRNA	197	1	1284	+	full	1283	99.61	NR_117683.1	Klebsiella pneumoniae
+GU768KS	Klebsiella pneumoniae	16S_rRNA	290	147	403	+	full	257	99.22	NR_180316.1	Pseudocitrobacter vendiensis
+GU768KS	Klebsiella pneumoniae	16S_rRNA	291	147	401	+	full	255	100.0	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU769KS	Klebsiella pneumoniae	16S_rRNA	622	1	668	+	full	668	99.7	NR_102794.2	Enterobacter cloacae
+GU769KS	Klebsiella pneumoniae	16S_rRNA	819	147	370	+	full	224	100.0	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU769KS	Klebsiella pneumoniae	16S_rRNA	821	1	363	+	full	363	100.0	NR_114042.1	Escherichia coli
+GU769KS	Klebsiella pneumoniae	16S_rRNA	826	100	325	+	full	226	99.11	NR_180316.1	Pseudocitrobacter vendiensis
+GU770VC	Escherichia coli	16S_rRNA	106	1	1068	+	full	1069	99.34	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU770VC	Escherichia coli	16S_rRNA	219	1	349	+	full	349	100.0	NR_180451.1	Enterobacter quasihormaechei
+GU770VC	Escherichia coli	16S_rRNA	70	2287	3387	-	full	1102	99.73	NR_044853.1	Vibrio cholerae
+GU771VC	Escherichia coli	16S_rRNA	61	147	1688	+	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU772VC	Pseudomonas aeruginosa	16S_rRNA	1083	2087	2201	-	full	115	0.0		
+GU772VC	Pseudomonas aeruginosa	16S_rRNA	1807	1	946	+	full	942	100.0	NR_148786.1	Bacillus zhangzhouensis
+GU772VC	Pseudomonas aeruginosa	16S_rRNA	1859	1	557	+	full	547	99.45	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU772VC	Pseudomonas aeruginosa	16S_rRNA	1933	1	424	+	full	424	99.76	NR_117679.1	Enterobacter cloacae
+GU772VC	Pseudomonas aeruginosa	16S_rRNA	1936	1	389	-	full	389	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU772VC	Pseudomonas aeruginosa	16S_rRNA	1937	1	389	+	full	389	100.0	NR_114079.1	Escherichia fergusonii
+GU772VC	Pseudomonas aeruginosa	16S_rRNA	1938	1	381	+	full	381	100.0	NR_179771.1	Metapseudomonas lalkuanensis
+GU773EC	Escherichia coli	16S_rRNA	1002	1	1278	+	full	1278	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU773EC	Escherichia coli	16S_rRNA	437	305	1840	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU773EC	Escherichia coli	16S_rRNA	508	1	650	+	full	650	99.85	NR_181984.1	Staphylococcus argenteus
+GU773EC	Escherichia coli	16S_rRNA	544	1	648	+	full	638	99.53	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU773EC	Escherichia coli	16S_rRNA	549	1	901	-	full	894	100.0	NR_148786.1	Bacillus zhangzhouensis
+GU774EC	Pseudomonas aeruginosa	16S_rRNA	2202	1	115	+	full	115	0.0		
+GU774EC	Pseudomonas aeruginosa	16S_rRNA	2243	1	908	+	full	908	100.0	NR_104826.1	Shigella sonnei
+GU774EC	Pseudomonas aeruginosa	16S_rRNA	2522	1	389	+	full	389	100.0	NR_179034.1	Phytobacter palmae
+GU774EC	Pseudomonas aeruginosa	16S_rRNA	507	3646	5194	+	full	1531	99.54	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU775KP	Escherichia coli	16S_rRNA	85	1	1405	+	full	1404	99.93	NR_104826.1	Shigella sonnei
+GU776EC	Acinetobacter baumannii	16S_rRNA	1031	1506	2059	-	full	553	99.64	NR_043289.1	Metapseudomonas otitidis
+GU776EC	Acinetobacter baumannii	16S_rRNA	1153	994	1547	-	full	553	100.0	NR_117677.1	Acinetobacter baumannii
+GU776EC	Acinetobacter baumannii	16S_rRNA	1476	1	899	-	full	892	99.89	NR_117620.1	Acinetobacter baumannii
+GU776EC	Acinetobacter baumannii	16S_rRNA	1848	1	640	-	full	640	100.0	NR_114079.1	Escherichia fergusonii
+GU776EC	Acinetobacter baumannii	16S_rRNA	1873	1	553	+	full	553	99.64	NR_042054.1	Enterococcus faecium
+GU776EC	Acinetobacter baumannii	16S_rRNA	1880	21	524	-	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU776EC	Acinetobacter baumannii	16S_rRNA	1939	1	263	-	full	263	100.0	NR_180316.1	Pseudocitrobacter vendiensis
+GU776EC	Acinetobacter baumannii	16S_rRNA	655	3440	4447	+	full	1003	99.7	NR_075022.1	Enterococcus hirae ATCC 9790
+GU777EC	Escherichia coli	16S_rRNA	259	2493	3046	-	full	553	100.0	NR_117677.1	Acinetobacter baumannii
+GU777EC	Escherichia coli	16S_rRNA	326	376	1274	+	full	892	99.89	NR_117620.1	Acinetobacter baumannii
+GU777EC	Escherichia coli	16S_rRNA	337	1	904	-	full	904	99.45	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU777EC	Escherichia coli	16S_rRNA	389	1	520	+	full	519	99.81	NR_169476.1	Kosakonia quasisacchari
+GU778KP	Escherichia coli	16S_rRNA	1637	1	404	-	full	404	99.75	NR_104940.1	Atlantibacter hermannii
+GU778KP	Escherichia coli	16S_rRNA	1642	1	394	+	full	394	100.0	NR_180457.1	Pseudomonas juntendi
+GU780PA	Pseudomonas aeruginosa	16S_rRNA	1001	1	1262	-	full	1258	99.92	NR_148786.1	Bacillus zhangzhouensis
+GU780PA	Pseudomonas aeruginosa	16S_rRNA	1025	1	864	-	full	856	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU780PA	Pseudomonas aeruginosa	16S_rRNA	1175	88	676	+	full	589	99.49	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU780PA	Pseudomonas aeruginosa	16S_rRNA	1187	15	592	-	full	578	99.65	NR_102794.2	Enterobacter cloacae
+GU780PA	Pseudomonas aeruginosa	16S_rRNA	1223	88	370	-	full	273	99.27	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU780PA	Pseudomonas aeruginosa	16S_rRNA	701	1	578	+	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	1539	2386	3035	-	full	650	99.85	NR_181984.1	Staphylococcus argenteus
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	1569	394	1949	+	full	1506	99.34	NR_040882.1	Paenibacillus lautus
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	2188	1662	1924	+	full	263	99.24	NR_181857.1	Pseudomonas arcuscaelestis
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	2247	173	1732	+	full	1555	99.68	NR_075022.1	Enterococcus hirae ATCC 9790
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	2397	1	1273	+	full	1272	99.06	NR_117678.1	Pseudomonas aeruginosa
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	2688	1	224	-	full	224	100.0	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	2722	736	1383	-	full	638	99.53	NR_042336.1	Bacillus stratosphericus;Bacillus aerophilus
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	3451	1	898	-	full	894	100.0	NR_148786.1	Bacillus zhangzhouensis
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	3469	15	680	-	full	666	99.7	NR_102794.2	Enterobacter cloacae
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	3476	1	263	-	full	255	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	3518	1	363	-	full	363	100.0	NR_114042.1	Escherichia coli
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	648	452	1988	-	full	1533	99.35	NR_181196.1	Pseudomonas ceruminis
+GU781EC	Pseudomonas aeruginosa	16S_rRNA	783	4210	5746	-	full	1529	99.94	NR_117620.1	Acinetobacter baumannii
+GU782SA	Staphylococcus aureus	16S_rRNA	1085	994	2530	-	full	1529	99.94	NR_117620.1	Acinetobacter baumannii
+GU782SA	Staphylococcus aureus	16S_rRNA	1935	1603	2205	-	full	602	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU782SA	Staphylococcus aureus	16S_rRNA	3600	18	887	+	full	867	98.04	NR_135703.1	Pseudomonas guariconensis
+GU782SA	Staphylococcus aureus	16S_rRNA	3662	1	787	-	full	787	100.0	NR_037007.2	Staphylococcus aureus
+GU782SA	Staphylococcus aureus	16S_rRNA	3957	1	603	+	full	603	99.67	NR_102794.2	Enterobacter cloacae
+GU782SA	Staphylococcus aureus	16S_rRNA	3987	1	491	+	full	487	100.0	NR_148786.1	Bacillus zhangzhouensis
+GU782SA	Staphylococcus aureus	16S_rRNA	4014	1	399	+	full	399	100.0	NR_114079.1	Escherichia fergusonii
+GU782SA	Staphylococcus aureus	16S_rRNA	4015	1	398	+	full	398	100.0	NR_181984.1	Staphylococcus argenteus
+GU782SA	Staphylococcus aureus	16S_rRNA	4016	1	398	-	full	397	99.75	NR_148787.1	Bacillus australimaris
+GU782SA	Staphylococcus aureus	16S_rRNA	4035	1	361	-	full	361	100.0	NR_180451.1	Enterobacter quasihormaechei
+GU782SA	Staphylococcus aureus	16S_rRNA	943	4025	4530	+	full	501	99.8	NR_075022.1	Enterococcus hirae ATCC 9790
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	1284	1094	1898	+	full	805	100.0	NR_037007.2	Staphylococcus aureus
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	1290	1312	1889	-	full	577	100.0	NR_117678.1	Pseudomonas aeruginosa
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	1465	1	864	-	full	856	100.0	NR_114471.1	Pseudomonas aeruginosa
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	1526	1	274	+	full	273	100.0	NR_117677.1	Acinetobacter baumannii
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	1794	16	885	+	full	870	99.77	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	2137	1	504	+	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	2162	1	399	-	full	399	100.0	NR_114742.1	Enterococcus faecium
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	495	1	107	-	full	107	0.0		
+GU783PA	Pseudomonas aeruginosa	16S_rRNA	921	3010	3503	+	full	487	100.0	NR_148786.1	Bacillus zhangzhouensis
+GU848SG	Streptococcus gordonii	16S_rRNA	8	7181	8737	-	full	1510	99.87	NR_028666.1	Streptococcus gordonii
+GU849MRSA	Staphylococcus aureus	16S_rRNA	38	46	1597	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU850KP	Klebsiella pneumoniae	16S_rRNA	115	21	942	-	full	921	99.89	NR_036794.1	Klebsiella pneumoniae
+GU851PA	Pseudomonas aeruginosa	16S_rRNA	9	1266	2770	+	full	1451	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU852KS	Klebsiella pneumoniae	16S_rRNA	222	147	1686	+	full	1529	99.67	NR_117683.1	Klebsiella pneumoniae
+GU854KS	Klebsiella quasipneumoniae	16S_rRNA	106	1	658	+	full	658	99.7	NR_117686.1	Klebsiella pneumoniae
+GU854KS	Klebsiella quasipneumoniae	16S_rRNA	126	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU855EC	Escherichia coli	16S_rRNA	62	15	1556	-	full	1543	99.35	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU856KS	Klebsiella pneumoniae	16S_rRNA	73	1	454	-	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU856KS	Klebsiella pneumoniae	16S_rRNA	75	1	533	+	full	533	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU856KS	Klebsiella pneumoniae	16S_rRNA	79	40	444	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU857ST	Salmonella enterica	16S_rRNA	49	1	1187	+	full	1187	99.66	NR_074910.1	Salmonella enterica subsp. enterica serovar Typhimurium
+GU858KS	Klebsiella quasipneumoniae	16S_rRNA	113	1	658	-	full	658	99.7	NR_117686.1	Klebsiella pneumoniae
+GU858KS	Klebsiella quasipneumoniae	16S_rRNA	135	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU859SA	Staphylococcus aureus	16S_rRNA	233	1909	3460	-	full	1552	99.81	NR_037007.2	Staphylococcus aureus
+GU860EC	Escherichia coli	16S_rRNA	316	16	1557	+	full	1542	99.87	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU861PM	Proteus mirabilis	16S_rRNA	24	59	1127	-	full	1034	100.0	NR_114419.1	Proteus mirabilis
+GU861PM	Proteus mirabilis	16S_rRNA	28	106	578	+	full	461	99.78	NR_043997.1	Proteus mirabilis
+GU862EC	Escherichia coli	16S_rRNA	102	1	504	+	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU862EC	Escherichia coli	16S_rRNA	92	1	925	-	full	924	99.89	NR_027549.1	Escherichia fergusonii ATCC 35469
+GU863KS	Klebsiella pneumoniae	16S_rRNA	191	1	454	-	full	447	99.55	NR_036794.1	Klebsiella pneumoniae
+GU863KS	Klebsiella pneumoniae	16S_rRNA	192	1	533	+	full	533	100.0	NR_134063.1	Klebsiella quasipneumoniae subsp. similipneumoniae
+GU863KS	Klebsiella pneumoniae	16S_rRNA	193	1	405	+	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU864EC	Escherichia coli	16S_rRNA	80	15	1283	-	full	1269	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU886KP	Klebsiella pneumoniae	16S_rRNA	409	3978	4305	-	full	329	97.57	NR_037007.2	Staphylococcus aureus
+GU886KP	Klebsiella pneumoniae	16S_rRNA	449	923	2474	-	full	1556	92.67	NR_074999.2	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292
+GU886KP	Klebsiella pneumoniae	16S_rRNA	587	1	899	-	full	893	98.66	NR_117622.1	Acinetobacter haemolyticus
+GU886KP	Klebsiella pneumoniae	16S_rRNA	671	1	638	+	full	637	100.0	NR_036794.1	Klebsiella pneumoniae
+GU886KP	Klebsiella pneumoniae	16S_rRNA	722	1	721	-	full	721	100.0	NR_134062.1	Klebsiella quasipneumoniae subsp. quasipneumoniae
+GU887EC	Escherichia coli	16S_rRNA	911	749	2290	-	full	1543	99.29	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU888EC	Escherichia coli	16S_rRNA	1002	1	263	-	full	263	99.24	NR_180316.1	Pseudocitrobacter vendiensis
+GU888EC	Escherichia coli	16S_rRNA	150	294	1832	+	full	1535	97.59	NR_117623.1	Acinetobacter junii
+GU888EC	Escherichia coli	16S_rRNA	320	3254	4815	-	full	1552	99.48	NR_043478.1	Exiguobacterium aurantiacum
+GU888EC	Escherichia coli	16S_rRNA	589	583	1860	-	full	1279	99.45	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU889EC	Escherichia coli	16S_rRNA	155	1	280	+	full	280	100.0	NR_104901.1	Shigella boydii
+GU889EC	Escherichia coli	16S_rRNA	27	1	76	-	full	76	0.0		
+GU889EC	Escherichia coli	16S_rRNA	62	256	1793	+	full	1531	99.48	NR_117622.1	Acinetobacter haemolyticus
+GU889EC	Escherichia coli	16S_rRNA	93	1	1168	-	full	1168	99.91	NR_027549.1	Escherichia fergusonii ATCC 35469
+GU890ES	Enterococcus faecalis	16S_rRNA	35	18	1578	+	full	1554	99.68	NR_114782.1	Enterococcus faecalis
+GU892CNS	Staphylococcus warneri	16S_rRNA	10	126900	127403	-	full	504	100.0	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU892CNS	Staphylococcus warneri	16S_rRNA	102	147	1147	+	full	1001	99.7	NR_074902.1	Escherichia fergusonii ATCC 35469
+GU892CNS	Staphylococcus warneri	16S_rRNA	104	1	1014	-	full	987	100.0	NR_025922.1	Staphylococcus warneri
+GU892CNS	Staphylococcus warneri	16S_rRNA	111	698	786	-	full	89	0.0		
+GU892CNS	Staphylococcus warneri	16S_rRNA	118	1	431	-	full	431	100.0	NR_024669.1	Staphylococcus pasteuri
+GU895KS	Klebsiella pneumoniae	16S_rRNA	152	178	1715	+	full	1531	99.48	NR_117622.1	Acinetobacter haemolyticus
+GU895KS	Klebsiella pneumoniae	16S_rRNA	229	1	898	+	full	898	99.89	NR_181843.1	Staphylococcus taiwanensis
+GU895KS	Klebsiella pneumoniae	16S_rRNA	238	1	652	-	full	652	99.85	NR_181843.1	Staphylococcus taiwanensis
+GU895KS	Klebsiella pneumoniae	16S_rRNA	249	1	515	+	full	515	100.0	NR_117686.1	Klebsiella pneumoniae
+GU895KS	Klebsiella pneumoniae	16S_rRNA	258	21	425	-	full	404	100.0	NR_036794.1	Klebsiella pneumoniae
+GU895KS	Klebsiella pneumoniae	16S_rRNA	270	1	180	-	full	180	0.0		
+GU896AS	Acinetobacter baumannii	16S_rRNA	160	175	1711	+	full	1529	99.87	NR_117620.1	Acinetobacter baumannii
+GU896AS	Acinetobacter baumannii	16S_rRNA	164	64	1615	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU896AS	Acinetobacter baumannii	16S_rRNA	168	3134	4673	-	full	1529	99.8	NR_117683.1	Klebsiella pneumoniae
+GU897MRSA	Staphylococcus aureus	16S_rRNA	35	1	1030	-	full	1030	100.0	NR_037007.2	Staphylococcus aureus
+GU897MRSA	Staphylococcus aureus	16S_rRNA	42	76	587	-	full	512	100.0	NR_181984.1	Staphylococcus argenteus
+GU898AS	Pseudomonas aeruginosa	16S_rRNA	15	284	1819	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	2447	987	1247	+	full	261	99.62	NR_102493.2	Klebsiella aerogenes KCTC 2190
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	3105	1	599	-	full	599	100.0	NR_104708.1	Aerococcus viridans
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	3125	1	467	+	full	467	100.0	NR_114079.1	Escherichia fergusonii
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	3144	1	406	+	full	406	97.04	NR_036793.2	Trichococcus pasteurii
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	3158	1	387	-	full	387	100.0	NR_114079.1	Escherichia fergusonii
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	328	1824	3359	+	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	395	1	870	-	full	870	99.89	NR_181843.1	Staphylococcus taiwanensis
+GU900SM	Pseudomonas aeruginosa	16S_rRNA	395	4534	5089	-	full	556	99.82	NR_181843.1	Staphylococcus taiwanensis
+GU902MRSA	Staphylococcus aureus	16S_rRNA	45	46	1597	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU903KS	Staphylococcus haemolyticus	16S_rRNA	10	931	2468	-	full	1531	99.48	NR_117622.1	Acinetobacter haemolyticus
+GU903KS	Staphylococcus haemolyticus	16S_rRNA	2	824	2363	-	full	1529	99.74	NR_117683.1	Klebsiella pneumoniae
+GU903KS	Staphylococcus haemolyticus	16S_rRNA	303	147	1686	+	full	1539	94.02	NR_169476.1	Kosakonia quasisacchari
+GU903KS	Staphylococcus haemolyticus	16S_rRNA	47	61790	63325	-	full	1526	99.93	NR_117678.1	Pseudomonas aeruginosa
+GU903KS	Staphylococcus haemolyticus	16S_rRNA	651	24	921	-	full	898	99.89	NR_181843.1	Staphylococcus taiwanensis
+GU903KS	Staphylococcus haemolyticus	16S_rRNA	671	49	700	+	full	652	99.85	NR_181843.1	Staphylococcus taiwanensis
+GU905CNS	Staphylococcus haemolyticus	16S_rRNA	482	109	426	+	full	316	100.0	NR_181247.1	Staphylococcus borealis
+GU905CNS	Staphylococcus haemolyticus	16S_rRNA	515	1	314	+	full	314	100.0	NR_181892.1	Staphylococcus ratti
+GU906AS	Acinetobacter baumannii	16S_rRNA	69	1	1552	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus
+GU906AS	Acinetobacter baumannii	16S_rRNA	70	80	1639	+	full	1555	99.61	NR_075022.1	Enterococcus hirae ATCC 9790
+GU906AS	Acinetobacter baumannii	16S_rRNA	93	313	1761	-	full	1448	100.0	NR_117677.1	Acinetobacter baumannii
+GU907MRSA	Staphylococcus aureus	16S_rRNA	40	46	1597	+	full	1552	99.87	NR_037007.2	Staphylococcus aureus

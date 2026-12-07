@@ -1,0 +1,30 @@
+sample	consensus_species	assembly_purity	primary_mlst	parsnp_core_cov_pct
+GU125EC	Pseudomonas aeruginosa	PURE	paeruginosa ST244	5.7
+GU332PA	Pseudomonas aeruginosa	PURE	paeruginosa ST308	5.8
+GU360MRSA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST3243	3.4
+GU373KS	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST357	3.3
+GU387PA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	-	EXCLUDED_FRAGMENT
+GU391KP	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa	4.8
+GU417PA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST357	5.9
+GU423PA	Pseudomonas aeruginosa	PURE	paeruginosa ST773	5.9
+GU426EA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST2685	6.3
+GU431PA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST235	5.6
+GU529PA	Pseudomonas aeruginosa	PURE	paeruginosa ST3953	6.5
+GU602KS	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST357	5.8
+GU608AB	Pseudomonas aeruginosa	PURE	paeruginosa ST773	5.8
+GU615MRSA	Pseudomonas aeruginosa	PURE	paeruginosa ST308	5.9
+GU639KS	Pseudomonas aeruginosa	PURE	paeruginosa ST505	6.3
+GU668EF	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa	1.6
+GU676PA	Pseudomonas aeruginosa	PURE	paeruginosa ST1203	5.8
+GU751PA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa	3.5
+GU757PA	Pseudomonas aeruginosa	LOW_LENGTH_FRAGMENT	-	EXCLUDED_FRAGMENT
+GU759EC	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa	3.0
+GU763PA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST244	1.8
+GU772VC	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST3046	2.5
+GU774EC	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa	3.5
+GU780PA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa ST3046	3.1
+GU781EC	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa	1.5
+GU783PA	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	paeruginosa	3.5
+GU851PA	Pseudomonas aeruginosa	PURE	-	EXCLUDED_FRAGMENT
+GU898AS	Pseudomonas aeruginosa	PURE	paeruginosa	6.3
+GU900SM	Pseudomonas aeruginosa	POLYMICROBIAL_MIXED	ecoli_achtman_4 ST73	3.4

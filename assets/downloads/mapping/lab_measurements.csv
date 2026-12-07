@@ -1,0 +1,1016 @@
+﻿source_file,method,whonet_field,antimicrobial,stored_result,result_type,number_of_records,records_with_field_result
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,<=.06,Limit,52,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,0.12,Exact,17,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,<=.25,Limit,5,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,0.25,Exact,28,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,<=.5,Limit,30,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,0.5,Exact,56,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,<=1,Limit,2,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,1,Exact,43,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,1.4,Exact,1,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,2,Exact,21,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,>2,Limit,3,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,4,Exact,11,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,>4,Limit,453,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,>8,Limit,149,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,>16,Limit,1,872
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,<=.12,Limit,68,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,0.25,Exact,15,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,0.5,Exact,47,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,1,Exact,84,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,2,Exact,17,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,4,Exact,114,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,5,Exact,1,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,8,Exact,1,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,>8,Limit,443,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,>16,Limit,5,795
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,<=.05,Limit,3,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,<=.06,Limit,19,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,<=.12,Limit,185,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,0.12,Exact,1,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,<=.25,Limit,1,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,0.25,Exact,4,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,<=.5,Limit,310,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,0.5,Exact,5,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,1,Exact,67,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,>1,Limit,1,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,2,Exact,44,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,4,Exact,42,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,<=5,Limit,1,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,>8,Limit,83,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,<=12,Limit,2,768
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,0.16,Exact,1,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,<=.5,Limit,63,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,<=1,Limit,276,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,1,Exact,2,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,>1,Limit,1,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,2,Exact,15,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,4,Exact,39,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,>4,Limit,1,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,8,Exact,31,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,>16,Limit,331,760
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,<=.5,Limit,2,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,<=10,Limit,75,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,<=20,Limit,251,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,20,Exact,12,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,40,Exact,13,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,80,Exact,27,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,160,Exact,19,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,>160,Limit,1,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,320,Exact,2,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,>320,Limit,310,712
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,<=.12,Limit,1,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,<=.25,Limit,281,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,<=.5,Limit,1,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,0.5,Exact,18,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,1,Exact,15,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,2,Exact,13,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,4,Exact,12,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,8,Exact,18,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,>16,Limit,308,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,>64,Limit,1,668
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,<=.12,Limit,1,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,<=.125,Limit,1,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,<=.2,Limit,1,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,<=.25,Limit,210,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,<=.5,Limit,14,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,0.5,Exact,19,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,1,Exact,32,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,2,Exact,48,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,4,Exact,19,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,8,Exact,51,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,>16,Limit,261,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,<=25,Limit,3,660
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,<=.12,Limit,94,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,0.25,Exact,1,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,<=.5,Limit,1,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,0.5,Exact,7,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,<=1,Limit,14,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,1,Exact,10,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,2,Exact,41,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,4,Exact,12,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,8,Exact,31,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,<=12,Limit,1,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,16,Exact,58,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,32,Exact,5,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,>32,Limit,336,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,>64,Limit,11,622
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,<=.12,Limit,1,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,<=1,Limit,1,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,<=4,Limit,1,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,<=8,Limit,248,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,16,Exact,27,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,32,Exact,27,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,>64,Limit,314,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,>65,Limit,1,620
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,<=1,Limit,66,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,<=2,Limit,26,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,2,Exact,103,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,<=4,Limit,1,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,4,Exact,103,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,8,Exact,5,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,16,Exact,28,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,32,Exact,135,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,>64,Limit,149,616
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,<=.05,Limit,2,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,<=.25,Limit,1,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,<=.5,Limit,470,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,0.5,Exact,4,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,1,Exact,37,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,2,Exact,39,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,4,Exact,1,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,<=5,Limit,1,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,8,Exact,2,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,>16,Limit,56,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,<=20,Limit,2,615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,<=2,Limit,2,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,<=4,Limit,172,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,<=8,Limit,1,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,8,Exact,32,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,16,Exact,15,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,32,Exact,8,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,<=64,Limit,1,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,64,Exact,10,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,>64,Limit,1,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,>128,Limit,343,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,>320,Limit,1,586
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,<=.12,Limit,45,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,0.16,Exact,1,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,0.25,Exact,9,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,0.5,Exact,7,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,<=1,Limit,9,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,1,Exact,4,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,2,Exact,56,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,4,Exact,17,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,<=8,Limit,1,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,8,Exact,33,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,16,Exact,15,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,32,Exact,38,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,>32,Limit,2,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,>64,Limit,320,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,>128,Limit,1,558
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,<=.25,Limit,2,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,<=.5,Limit,64,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,<=1,Limit,10,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,1,Exact,33,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,2,Exact,107,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,4,Exact,49,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,8,Exact,59,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,16,Exact,85,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,>16,Limit,4,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,>32,Limit,49,462
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,<=.12,Limit,1,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,<=.5,Limit,1,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,<=1,Limit,89,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,1,Exact,1,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,2,Exact,12,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,4,Exact,16,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,8,Exact,1,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,16,Exact,51,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,>16,Limit,1,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,32,Exact,7,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,>64,Limit,218,398
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FOS_NM,Fosfomycin,>8,Limit,4,317
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FOS_NM,Fosfomycin,<=16,Limit,183,317
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FOS_NM,Fosfomycin,32,Exact,41,317
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FOS_NM,Fosfomycin,64,Exact,25,317
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FOS_NM,Fosfomycin,128,Exact,24,317
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FOS_NM,Fosfomycin,>256,Limit,40,317
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,<=.12,Limit,5,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,>.16,Limit,1,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,<=.25,Limit,2,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,<=.5,Limit,1,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,0.5,Exact,2,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,<=1,Limit,118,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,2,Exact,13,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,4,Exact,3,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,>8,Limit,1,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,<=11,Limit,1,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,>16,Limit,84,231
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,<=.12,Limit,4,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,<=.25,Limit,42,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,0.5,Exact,1,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,1,Exact,9,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,2,Exact,13,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,4,Exact,6,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,>4,Limit,1,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,>8,Limit,152,228
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LNZ_NM,Linezolid,<=.5,Limit,1,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LNZ_NM,Linezolid,1,Exact,47,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LNZ_NM,Linezolid,<=2,Limit,20,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LNZ_NM,Linezolid,2,Exact,145,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LNZ_NM,Linezolid,4,Exact,4,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LNZ_NM,Linezolid,>8,Limit,9,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,<=.03,Limit,3,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,>.05,Limit,1,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,<=.06,Limit,9,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,0.06,Exact,3,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,<=.12,Limit,4,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,0.12,Exact,5,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,0.25,Exact,4,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,>.25,Limit,2,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,<=.3,Limit,1,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,0.5,Exact,2,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,>.5,Limit,121,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,1,Exact,6,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,2,Exact,4,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,4,Exact,12,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,8,Exact,16,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,>8,Limit,2,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,16,Exact,2,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,32,Exact,2,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,>64,Limit,27,226
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,<=.12,Limit,6,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,<=.25,Limit,1,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,0.25,Exact,4,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,<=.5,Limit,64,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,0.5,Exact,8,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,<=1,Limit,1,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,1,Exact,86,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,2,Exact,33,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,8,Exact,3,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,>8,Limit,1,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,>32,Limit,8,215
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,<=.25,Limit,3,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,<=.5,Limit,145,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,<=1,Limit,2,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,1,Exact,7,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,2,Exact,16,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,4,Exact,19,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,8,Exact,9,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,>32,Limit,5,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,>320,Limit,1,207
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,<=.12,Limit,12,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,<=.25,Limit,16,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,0.25,Exact,95,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,<=.5,Limit,1,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,0.5,Exact,3,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,>1,Limit,4,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,>4,Limit,25,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,25,Exact,1,157
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DAP_NM,Daptomycin,<=.12,Limit,12,141
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DAP_NM,Daptomycin,0.25,Exact,57,141
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DAP_NM,Daptomycin,0.5,Exact,39,141
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DAP_NM,Daptomycin,1,Exact,24,141
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DAP_NM,Daptomycin,2,Exact,5,141
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DAP_NM,Daptomycin,4,Exact,4,141
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,<=.015,Limit,1,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,<=.03,Limit,119,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,<=.06,Limit,4,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,<=.12,Limit,1,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,0.5,Exact,1,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,1,Exact,1,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,>4,Limit,12,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,<=10,Limit,1,140
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,<=.25,Limit,21,136
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,>.4,Limit,1,136
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,0.5,Exact,16,136
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,1,Exact,1,136
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,2,Exact,2,136
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,>4,Limit,94,136
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,>45,Limit,1,136
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,<=.12,Limit,1,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,8,Exact,1,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,<=16,Limit,86,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,16,Exact,2,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,32,Exact,14,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,64,Exact,9,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,128,Exact,3,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,256,Exact,11,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,>512,Limit,1,128
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,<=.12,Limit,9,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,<=.25,Limit,36,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,0.25,Exact,1,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,0.5,Exact,2,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,<=1,Limit,1,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,1,Exact,5,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,4,Exact,2,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,8,Exact,3,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,>8,Limit,2,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,16,Exact,1,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,32,Exact,2,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,>64,Limit,50,114
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,<=1,Limit,2,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,2,Exact,3,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,4,Exact,19,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,8,Exact,5,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,16,Exact,4,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,32,Exact,4,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,>64,Limit,54,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ETP_NM,Ertapenem,<=.12,Limit,60,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ETP_NM,Ertapenem,<=.25,Limit,3,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ETP_NM,Ertapenem,0.25,Exact,6,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ETP_NM,Ertapenem,0.5,Exact,1,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ETP_NM,Ertapenem,>8,Limit,21,91
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMC_NM,Amoxicillin/clavulanic acid,<=2,Limit,10,62
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMC_NM,Amoxicillin/clavulanic acid,4,Exact,8,62
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMC_NM,Amoxicillin/clavulanic acid,8,Exact,3,62
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMC_NM,Amoxicillin/clavulanic acid,16,Exact,5,62
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMC_NM,Amoxicillin/clavulanic acid,32,Exact,1,62
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMC_NM,Amoxicillin/clavulanic acid,>32,Limit,35,62
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXM_NM,Cefuroxime,<=1,Limit,2,61
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXM_NM,Cefuroxime,2,Exact,3,61
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXM_NM,Cefuroxime,4,Exact,4,61
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXM_NM,Cefuroxime,16,Exact,4,61
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXM_NM,Cefuroxime,32,Exact,2,61
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXM_NM,Cefuroxime,>64,Limit,46,61
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCC_NM,Ticarcillin/clavulanic acid,<=4,Limit,1,28
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCC_NM,Ticarcillin/clavulanic acid,<=8,Limit,11,28
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCC_NM,Ticarcillin/clavulanic acid,16,Exact,2,28
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCC_NM,Ticarcillin/clavulanic acid,64,Exact,2,28
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCC_NM,Ticarcillin/clavulanic acid,>128,Limit,12,28
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DOR_NM,Doripenem,<=.12,Limit,17,26
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DOR_NM,Doripenem,0.25,Exact,2,26
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DOR_NM,Doripenem,4,Exact,1,26
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DOR_NM,Doripenem,>8,Limit,6,26
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CHL_NM,Chloramphenicol,2,Exact,13,23
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CHL_NM,Chloramphenicol,4,Exact,4,23
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CHL_NM,Chloramphenicol,<=8,Limit,1,23
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CHL_NM,Chloramphenicol,8,Exact,1,23
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CHL_NM,Chloramphenicol,>16,Limit,3,23
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CHL_NM,Chloramphenicol,>64,Limit,1,23
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMP_NM,Ampicillin,<=.25,Limit,10,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMP_NM,Ampicillin,2,Exact,2,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMP_NM,Ampicillin,4,Exact,1,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMP_NM,Ampicillin,8,Exact,1,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMP_NM,Ampicillin,>16,Limit,2,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMP_NM,Ampicillin,>32,Limit,3,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CTX_NM,Cefotaxime,<=.12,Limit,10,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CTX_NM,Cefotaxime,0.5,Exact,3,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CTX_NM,Cefotaxime,2,Exact,1,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CTX_NM,Cefotaxime,4,Exact,1,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CTX_NM,Cefotaxime,>4,Limit,1,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CTX_NM,Cefotaxime,>8,Limit,3,19
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NAL_NM,Nalidixic acid,>32,Limit,3,3
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,6,Exact,33,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,7,Exact,2,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,8,Exact,4,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,9,Exact,4,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,10,Exact,11,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,11,Exact,6,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,12,Exact,10,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,13,Exact,2,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,14,Exact,9,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,15,Exact,13,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,16,Exact,23,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,17,Exact,17,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,18,Exact,13,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,19,Exact,6,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,20,Exact,5,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,21,Exact,1,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,22,Exact,2,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,23,Exact,1,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,25,Exact,2,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,26,Exact,1,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,29,Exact,3,168
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,6,Exact,20,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,7,Exact,1,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,8,Exact,8,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,9,Exact,1,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,10,Exact,10,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,11,Exact,2,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,12,Exact,6,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,13,Exact,5,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,14,Exact,6,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,15,Exact,7,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,16,Exact,11,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,17,Exact,14,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,18,Exact,48,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,19,Exact,5,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,20,Exact,14,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,21,Exact,1,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,23,Exact,2,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,25,Exact,1,162
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,6,Exact,48,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,8,Exact,2,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,9,Exact,3,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,10,Exact,9,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,11,Exact,4,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,12,Exact,9,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,13,Exact,4,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,14,Exact,6,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,15,Exact,8,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,16,Exact,7,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,17,Exact,5,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,18,Exact,16,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,19,Exact,4,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,20,Exact,4,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,21,Exact,4,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,22,Exact,1,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,23,Exact,1,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,25,Exact,2,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,26,Exact,13,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,28,Exact,4,154
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,6,Exact,47,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,7,Exact,1,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,8,Exact,4,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,9,Exact,1,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,10,Exact,8,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,11,Exact,8,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,12,Exact,9,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,13,Exact,2,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,14,Exact,12,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,15,Exact,6,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,16,Exact,9,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,17,Exact,5,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,18,Exact,4,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,20,Exact,2,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,21,Exact,5,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,22,Exact,20,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,23,Exact,4,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,24,Exact,3,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,25,Exact,1,151
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,6,Exact,56,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,7,Exact,1,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,8,Exact,1,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,10,Exact,18,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,11,Exact,4,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,12,Exact,3,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,13,Exact,4,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,14,Exact,13,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,15,Exact,7,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,16,Exact,8,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,17,Exact,2,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,18,Exact,3,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,19,Exact,1,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,20,Exact,6,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,21,Exact,6,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,22,Exact,9,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,23,Exact,1,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,24,Exact,4,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,26,Exact,1,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,27,Exact,1,149
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,6,Exact,53,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,7,Exact,1,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,8,Exact,4,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,10,Exact,12,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,11,Exact,3,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,12,Exact,8,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,13,Exact,10,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,14,Exact,6,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,15,Exact,11,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,16,Exact,11,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,17,Exact,5,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,18,Exact,4,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,19,Exact,4,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,20,Exact,3,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,21,Exact,2,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,22,Exact,6,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,23,Exact,2,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,24,Exact,1,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,25,Exact,1,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,26,Exact,1,148
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,6,Exact,53,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,7,Exact,2,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,9,Exact,1,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,10,Exact,6,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,11,Exact,1,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,12,Exact,3,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,13,Exact,2,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,14,Exact,6,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,15,Exact,6,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,16,Exact,12,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,17,Exact,3,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,18,Exact,7,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,19,Exact,10,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,20,Exact,8,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,21,Exact,1,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,22,Exact,2,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,24,Exact,2,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,25,Exact,1,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,26,Exact,9,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,28,Exact,2,137
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,6,Exact,32,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,7,Exact,2,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,8,Exact,7,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,9,Exact,5,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,10,Exact,8,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,11,Exact,11,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,12,Exact,20,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,13,Exact,13,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,14,Exact,7,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,15,Exact,2,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,16,Exact,6,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,17,Exact,1,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,18,Exact,5,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,19,Exact,3,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,20,Exact,3,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,21,Exact,1,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,22,Exact,2,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,23,Exact,2,130
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,6,Exact,46,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,7,Exact,2,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,8,Exact,3,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,10,Exact,19,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,11,Exact,1,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,12,Exact,20,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,13,Exact,5,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,14,Exact,2,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,16,Exact,1,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,17,Exact,1,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,18,Exact,8,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,19,Exact,5,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,20,Exact,5,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,21,Exact,2,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,22,Exact,1,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,26,Exact,2,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,28,Exact,1,124
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,6,Exact,31,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,7,Exact,2,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,8,Exact,11,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,9,Exact,8,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,10,Exact,24,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,11,Exact,2,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,12,Exact,2,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,13,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,15,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,16,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,17,Exact,5,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,18,Exact,6,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,19,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,20,Exact,6,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,21,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,22,Exact,3,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,23,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,24,Exact,4,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,25,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,26,Exact,2,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,27,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,29,Exact,2,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,39,Exact,1,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,40,Exact,2,119
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,6,Exact,37,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,7,Exact,1,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,8,Exact,7,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,9,Exact,2,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,10,Exact,20,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,11,Exact,4,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,12,Exact,12,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,13,Exact,1,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,14,Exact,2,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,15,Exact,3,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,16,Exact,6,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,17,Exact,1,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,18,Exact,9,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,19,Exact,4,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,20,Exact,8,117
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,6,Exact,7,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,8,Exact,3,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,10,Exact,3,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,11,Exact,3,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,12,Exact,1,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,13,Exact,2,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,14,Exact,3,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,15,Exact,4,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,16,Exact,3,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,17,Exact,3,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,18,Exact,5,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,19,Exact,1,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,20,Exact,6,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,21,Exact,3,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,22,Exact,4,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,23,Exact,13,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,24,Exact,33,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,25,Exact,7,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,26,Exact,4,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,28,Exact,1,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,29,Exact,1,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,30,Exact,1,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,32,Exact,2,113
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,6,Exact,27,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,7,Exact,1,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,8,Exact,4,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,10,Exact,9,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,11,Exact,9,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,12,Exact,15,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,13,Exact,4,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,14,Exact,13,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,15,Exact,5,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,16,Exact,1,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,17,Exact,2,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,18,Exact,1,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,21,Exact,3,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,22,Exact,7,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,23,Exact,4,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,24,Exact,3,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,25,Exact,1,109
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,6,Exact,20,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,7,Exact,2,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,8,Exact,7,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,9,Exact,5,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,10,Exact,16,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,11,Exact,6,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,12,Exact,4,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,13,Exact,4,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,14,Exact,2,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,15,Exact,4,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,16,Exact,7,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,17,Exact,4,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,18,Exact,3,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,19,Exact,4,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,20,Exact,7,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,21,Exact,1,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,22,Exact,4,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,23,Exact,2,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,25,Exact,2,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,28,Exact,1,105
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,6,Exact,24,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,7,Exact,1,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,8,Exact,5,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,9,Exact,1,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,10,Exact,12,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,11,Exact,4,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,12,Exact,2,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,13,Exact,2,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,14,Exact,1,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,15,Exact,4,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,16,Exact,10,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,17,Exact,6,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,18,Exact,16,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,19,Exact,5,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,20,Exact,3,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,21,Exact,1,97
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,6,Exact,32,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,7,Exact,2,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,8,Exact,4,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,9,Exact,3,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,10,Exact,9,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,11,Exact,5,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,12,Exact,9,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,13,Exact,9,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,14,Exact,4,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,15,Exact,2,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,16,Exact,1,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,18,Exact,1,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,19,Exact,2,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,20,Exact,6,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,21,Exact,3,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,24,Exact,3,95
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,6,Exact,33,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,7,Exact,1,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,8,Exact,7,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,10,Exact,8,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,11,Exact,5,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,12,Exact,13,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,13,Exact,7,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,14,Exact,2,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,15,Exact,2,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,17,Exact,1,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,18,Exact,2,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,19,Exact,1,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,20,Exact,2,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,21,Exact,1,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,22,Exact,1,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,23,Exact,2,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,24,Exact,1,89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,6,Exact,30,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,8,Exact,1,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,10,Exact,1,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,11,Exact,3,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,12,Exact,5,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,13,Exact,1,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,14,Exact,4,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,15,Exact,3,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,16,Exact,6,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,17,Exact,7,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,18,Exact,7,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,19,Exact,3,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,20,Exact,2,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,23,Exact,4,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,24,Exact,9,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,33,Exact,1,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,40,Exact,1,88
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,6,Exact,32,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,10,Exact,8,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,11,Exact,3,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,12,Exact,4,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,13,Exact,3,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,14,Exact,11,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,15,Exact,5,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,16,Exact,6,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,17,Exact,4,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,18,Exact,1,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,21,Exact,1,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,22,Exact,7,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,23,Exact,1,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,6,Exact,30,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,7,Exact,2,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,8,Exact,5,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,9,Exact,6,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,10,Exact,16,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,11,Exact,6,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,12,Exact,4,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,13,Exact,2,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,15,Exact,1,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,17,Exact,2,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,18,Exact,7,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,19,Exact,4,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,20,Exact,1,86
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,6,Exact,12,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,10,Exact,1,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,11,Exact,1,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,12,Exact,5,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,13,Exact,2,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,14,Exact,2,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,15,Exact,3,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,16,Exact,6,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,17,Exact,1,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,18,Exact,2,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,19,Exact,2,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,20,Exact,3,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,21,Exact,1,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,22,Exact,2,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,23,Exact,13,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,24,Exact,20,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,25,Exact,1,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,26,Exact,7,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,28,Exact,1,85
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,6,Exact,21,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,8,Exact,1,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,10,Exact,10,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,11,Exact,2,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,12,Exact,7,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,13,Exact,10,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,14,Exact,2,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,15,Exact,2,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,19,Exact,1,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,20,Exact,9,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,22,Exact,5,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,23,Exact,3,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,24,Exact,2,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,25,Exact,1,76
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,6,Exact,3,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,7,Exact,1,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,8,Exact,1,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,9,Exact,1,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,10,Exact,7,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,11,Exact,3,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,12,Exact,7,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,13,Exact,6,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,14,Exact,14,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,15,Exact,3,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,16,Exact,6,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,17,Exact,4,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,18,Exact,1,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,20,Exact,1,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,25,Exact,1,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,26,Exact,11,70
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,6,Exact,5,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,7,Exact,3,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,8,Exact,12,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,9,Exact,4,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,10,Exact,16,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,11,Exact,8,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,12,Exact,4,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,15,Exact,1,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,18,Exact,5,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,19,Exact,3,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,20,Exact,5,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,21,Exact,1,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,23,Exact,1,68
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,6,Exact,10,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,7,Exact,1,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,8,Exact,9,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,9,Exact,4,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,10,Exact,11,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,11,Exact,4,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,12,Exact,13,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,13,Exact,4,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,18,Exact,2,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,19,Exact,1,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,6,Exact,4,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,7,Exact,1,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,8,Exact,6,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,9,Exact,2,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,10,Exact,7,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,11,Exact,6,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,12,Exact,14,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,13,Exact,6,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,14,Exact,5,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,15,Exact,1,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,16,Exact,1,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,17,Exact,1,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,18,Exact,2,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,19,Exact,1,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,24,Exact,2,59
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,6,Exact,3,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,7,Exact,1,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,8,Exact,2,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,9,Exact,1,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,10,Exact,11,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,11,Exact,1,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,12,Exact,3,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,15,Exact,4,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,16,Exact,11,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,17,Exact,4,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,18,Exact,11,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,19,Exact,3,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,20,Exact,2,57
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,6,Exact,4,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,7,Exact,1,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,8,Exact,4,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,9,Exact,3,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,10,Exact,20,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,11,Exact,9,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,12,Exact,1,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,13,Exact,1,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,15,Exact,1,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,16,Exact,6,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,17,Exact,2,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,18,Exact,2,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,19,Exact,2,56
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,6,Exact,8,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,7,Exact,2,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,8,Exact,1,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,9,Exact,2,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,10,Exact,12,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,11,Exact,3,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,12,Exact,12,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,13,Exact,7,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,14,Exact,4,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,19,Exact,1,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,20,Exact,1,53
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMP_ND10,Ampicillin,6,Exact,12,52
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMP_ND10,Ampicillin,8,Exact,6,52
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMP_ND10,Ampicillin,10,Exact,13,52
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMP_ND10,Ampicillin,11,Exact,1,52
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMP_ND10,Ampicillin,12,Exact,17,52
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMP_ND10,Ampicillin,13,Exact,3,52
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,6,Exact,2,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,8,Exact,3,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,9,Exact,3,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,10,Exact,8,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,11,Exact,5,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,12,Exact,14,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,13,Exact,7,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,14,Exact,3,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,16,Exact,1,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,17,Exact,2,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,23,Exact,3,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,6,Exact,12,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,7,Exact,6,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,8,Exact,5,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,10,Exact,10,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,11,Exact,1,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,14,Exact,2,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,15,Exact,3,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,16,Exact,6,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,17,Exact,1,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,18,Exact,4,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,19,Exact,1,51
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,6,Exact,1,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,9,Exact,1,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,11,Exact,4,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,12,Exact,2,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,13,Exact,2,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,14,Exact,1,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,15,Exact,2,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,16,Exact,4,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,17,Exact,9,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,18,Exact,4,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,19,Exact,2,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,22,Exact,6,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,23,Exact,8,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,24,Exact,4,50
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,6,Exact,2,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,9,Exact,1,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,10,Exact,2,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,13,Exact,1,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,14,Exact,3,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,17,Exact,4,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,18,Exact,1,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,19,Exact,1,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,20,Exact,1,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,21,Exact,1,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,23,Exact,3,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,24,Exact,13,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,25,Exact,5,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,26,Exact,6,44
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,6,Exact,8,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,8,Exact,2,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,10,Exact,6,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,11,Exact,2,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,12,Exact,7,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,13,Exact,1,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,14,Exact,4,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,15,Exact,1,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,17,Exact,1,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,20,Exact,3,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,22,Exact,1,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,23,Exact,2,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,24,Exact,4,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,27,Exact,1,43
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,10,Exact,3,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,11,Exact,2,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,12,Exact,3,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,14,Exact,3,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,15,Exact,1,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,16,Exact,1,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,17,Exact,2,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,22,Exact,12,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,23,Exact,5,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,24,Exact,6,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,25,Exact,1,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,26,Exact,3,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,6,Exact,2,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,7,Exact,1,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,8,Exact,5,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,9,Exact,2,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,10,Exact,12,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,11,Exact,2,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,12,Exact,8,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,14,Exact,1,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,16,Exact,3,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,18,Exact,6,42
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NAL_ND30,Nalidixic acid,6,Exact,31,35
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NAL_ND30,Nalidixic acid,10,Exact,1,35
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NAL_ND30,Nalidixic acid,12,Exact,1,35
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NAL_ND30,Nalidixic acid,16,Exact,1,35
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NAL_ND30,Nalidixic acid,18,Exact,1,35
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,6,Exact,9,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,7,Exact,1,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,10,Exact,1,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,11,Exact,1,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,12,Exact,2,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,13,Exact,2,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,15,Exact,4,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,16,Exact,5,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,17,Exact,1,26
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,6,Exact,2,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,11,Exact,1,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,13,Exact,1,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,22,Exact,3,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,23,Exact,5,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,24,Exact,5,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,25,Exact,1,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,26,Exact,2,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,30,Exact,1,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,37,Exact,1,22
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,6,Exact,2,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,7,Exact,1,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,8,Exact,1,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,9,Exact,2,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,10,Exact,4,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,11,Exact,1,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,12,Exact,2,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,15,Exact,2,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,20,Exact,2,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,22,Exact,1,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,25,Exact,2,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,26,Exact,1,21
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,9,Exact,1,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,10,Exact,1,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,14,Exact,2,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,15,Exact,2,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,16,Exact,1,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,21,Exact,1,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,22,Exact,6,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,23,Exact,2,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,24,Exact,2,18
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,6,Exact,2,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,8,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,9,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,10,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,11,Exact,3,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,12,Exact,4,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,13,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,20,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,22,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,6,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,12,Exact,6,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,13,Exact,2,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,14,Exact,2,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,15,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,16,Exact,2,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,19,Exact,1,15
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,6,Exact,2,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,10,Exact,1,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,14,Exact,2,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,16,Exact,2,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,17,Exact,2,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,19,Exact,1,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,22,Exact,1,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,24,Exact,1,12
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND5,Cefotaxime,6,Exact,2,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND5,Cefotaxime,15,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND5,Cefotaxime,18,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND5,Cefotaxime,19,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND5,Cefotaxime,20,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND5,Cefotaxime,25,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,VAN_ND30,Vancomycin,12,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,VAN_ND30,Vancomycin,14,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,VAN_ND30,Vancomycin,16,Exact,3,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,VAN_ND30,Vancomycin,18,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,VAN_ND30,Vancomycin,19,Exact,1,7
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CSL_ND30,Cefoperazone/sulbactam,6,Exact,1,5
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CSL_ND30,Cefoperazone/sulbactam,10,Exact,1,5
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CSL_ND30,Cefoperazone/sulbactam,14,Exact,1,5
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CSL_ND30,Cefoperazone/sulbactam,22,Exact,2,5
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TGC_ND15,Tigecycline,12,Exact,1,4
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TGC_ND15,Tigecycline,19,Exact,1,4
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TGC_ND15,Tigecycline,20,Exact,1,4
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TGC_ND15,Tigecycline,S,Category,1,4
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFR_ND30,Cefadroxil,6,Exact,1,1
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FPT_ND,Cefepime/tazobactam,10,Exact,1,1
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LEX_ND30,Cephalexin,6,Exact,1,1
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,PAZ_ND,Pazufloxacin,10,Exact,1,1

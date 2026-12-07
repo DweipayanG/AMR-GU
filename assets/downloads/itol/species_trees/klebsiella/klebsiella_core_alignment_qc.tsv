@@ -1,0 +1,56 @@
+sample	consensus_species	assembly_purity	primary_mlst	parsnp_core_cov_pct
+GU204KS	Klebsiella pneumoniae	PURE	klebsiella ST1777	23.5
+GU207KS	Klebsiella pneumoniae	PURE	klebsiella ST307	23.1
+GU222KP	Klebsiella pneumoniae	PURE	klebsiella ST6260	23.4
+GU237KS	Klebsiella pneumoniae	PURE	klebsiella ST15	24.2
+GU238EC	Klebsiella quasipneumoniae	PURE	klebsiella ST622	24.0
+GU244KS	Klebsiella pneumoniae	PURE	klebsiella ST1303	22.6
+GU361KS	Klebsiella pneumoniae	PURE	klebsiella ST147	24.0
+GU380KS	Klebsiella pneumoniae	TRACE_MIXED	klebsiella ST395	23.2
+GU389KS	Klebsiella pneumoniae	PURE	klebsiella ST15	22.1
+GU414SA	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella	16.0
+GU416KS	Klebsiella pneumoniae	PURE	klebsiella ST231	24.2
+GU421KS	Klebsiella pneumoniae	PURE	klebsiella ST147	23.3
+GU428KS	Klebsiella pneumoniae	PURE	klebsiella ST2096	23.6
+GU433KS	Klebsiella pneumoniae	PURE	klebsiella ST147	22.9
+GU437KS	Klebsiella pneumoniae	PURE	klebsiella ST42	25.0
+GU447EC	Klebsiella pneumoniae	PURE	klebsiella ST2096	24.6
+GU451KS	Klebsiella pneumoniae	PURE	klebsiella ST231	24.9
+GU511KS	Klebsiella pneumoniae	PURE	klebsiella ST29	24.6
+GU515KS	Klebsiella pneumoniae	PURE	klebsiella ST16	23.8
+GU519ES	Klebsiella pneumoniae	TRACE_MIXED	klebsiella ST16	23.3
+GU520KS	Klebsiella pneumoniae	PURE	klebsiella ST395	23.1
+GU521KS	Klebsiella quasipneumoniae	PURE	klebsiella	24.4
+GU524KS	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella ST2497	22.8
+GU527KS	Klebsiella pneumoniae	PURE	klebsiella ST147	22.9
+GU528KS	Klebsiella pneumoniae	PURE	klebsiella ST261	24.4
+GU601ST	Klebsiella pneumoniae	PURE	klebsiella ST3987	24.4
+GU607EC	Klebsiella pneumoniae	PURE	klebsiella ST147	23.5
+GU614SS	Klebsiella pneumoniae	PURE	klebsiella ST20	24.1
+GU620MRSA	Klebsiella pneumoniae	PURE	klebsiella ST420	23.5
+GU622KS	Klebsiella quasipneumoniae	PURE	klebsiella ST2673	25.8
+GU623PA	Klebsiella quasipneumoniae	PURE	klebsiella ST6762	24.4
+GU624KS	Klebsiella pneumoniae	PURE	klebsiella ST231	23.6
+GU626PS	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella	40.0
+GU628SE	Klebsiella pneumoniae	PURE	klebsiella ST290	23.2
+GU630ENC	Klebsiella pneumoniae	PURE	klebsiella ST11	23.5
+GU632MRSA	Klebsiella pneumoniae	PURE	klebsiella ST231	24.5
+GU669KS	Klebsiella pneumoniae	PURE	klebsiella ST15	24.2
+GU679KS	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella ST231	22.7
+GU716EC	Klebsiella pneumoniae	PURE	klebsiella ST11	22.6
+GU746ES	Klebsiella pneumoniae	PURE	klebsiella ST1310	24.1
+GU750KS	Klebsiella pneumoniae	PURE	klebsiella	23.9
+GU755KS	Klebsiella pneumoniae	PURE	klebsiella	24.1
+GU756SA	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella	9.7
+GU758KS	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella	22.2
+GU767KS	Klebsiella pneumoniae	TRACE_MIXED	klebsiella	21.4
+GU768KS	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella ST29	18.3
+GU769KS	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella	12.4
+GU850KP	Klebsiella pneumoniae	PURE	klebsiella ST147	22.3
+GU852KS	Klebsiella pneumoniae	PURE	klebsiella	22.7
+GU854KS	Klebsiella quasipneumoniae	PURE	klebsiella ST334	24.1
+GU856KS	Klebsiella pneumoniae	PURE	klebsiella ST395	23.5
+GU858KS	Klebsiella quasipneumoniae	PURE	klebsiella ST334	24.1
+GU863KS	Klebsiella pneumoniae	PURE	klebsiella ST661	25.0
+GU886KP	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella	12.8
+GU895KS	Klebsiella pneumoniae	POLYMICROBIAL_MIXED	klebsiella ST7272	13.4

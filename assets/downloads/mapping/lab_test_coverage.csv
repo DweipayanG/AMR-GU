@@ -1,0 +1,92 @@
+﻿source_file,method,whonet_field,antimicrobial,source_rows,rows_with_any_result,rows_with_field_result,coverage_percent
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CIP_NM,Ciprofloxacin,903,903,872,96.567
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LVX_NM,Levofloxacin,903,903,795,88.04
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TGC_NM,Tigecycline,903,903,768,85.05
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,GEN_NM,Gentamicin,903,903,760,84.164
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,SXT_NM,Trimethoprim/sulfamethoxazole,903,903,712,78.848
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MEM_NM,Meropenem,903,903,668,73.976
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,IPM_NM,Imipenem,903,903,660,73.09
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FEP_NM,Cefepime,903,903,622,68.882
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CSL_NM,Cefoperazone/sulbactam,903,903,620,68.66
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMK_NM,Amikacin,903,903,616,68.217
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,COL_NM,Colistin,903,903,615,68.106
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TZP_NM,Piperacillin/tazobactam,903,903,586,64.895
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CAZ_NM,Ceftazidime,903,903,558,61.794
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,MNO_NM,Minocycline,903,903,462,51.163
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ATM_NM,Aztreonam,903,903,398,44.075
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,FOS_NM,Fosfomycin,903,903,317,35.105
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCY_NM,Tetracycline,903,903,231,25.581
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ERY_NM,Erythromycin,903,903,228,25.249
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,LNZ_NM,Linezolid,903,903,226,25.028
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,PEN_NM,Penicillin G,903,903,226,25.028
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,VAN_NM,Vancomycin,903,903,215,23.81
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TEC_NM,Teicoplanin,903,903,207,22.924
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CLI_NM,Clindamycin,903,903,157,17.386
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DAP_NM,Daptomycin,903,903,141,15.615
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,RIF_NM,Rifampicin,903,903,140,15.504
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,OXA_NM,Oxacillin,903,903,136,15.061
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NIT_NM,Nitrofurantoin,903,903,128,14.175
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CRO_NM,Ceftriaxone,903,903,114,12.625
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXA_NM,Cefuroxime axetil,903,903,91,10.078
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,ETP_NM,Ertapenem,903,903,91,10.078
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMC_NM,Amoxicillin/clavulanic acid,903,903,62,6.866
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CXM_NM,Cefuroxime,903,903,61,6.755
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,TCC_NM,Ticarcillin/clavulanic acid,903,903,28,3.101
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,DOR_NM,Doripenem,903,903,26,2.879
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CHL_NM,Chloramphenicol,903,903,23,2.547
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,AMP_NM,Ampicillin,903,903,19,2.104
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,CTX_NM,Cefotaxime,903,903,19,2.104
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,NAL_NM,Nalidixic acid,903,903,3,0.332
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,GEN_ND10,Gentamicin,173,172,168,97.11
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMK_ND30,Amikacin,173,172,162,93.642
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CIP_ND5,Ciprofloxacin,173,172,154,89.017
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TZP_ND100,Piperacillin/tazobactam,173,172,151,87.283
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ATM_ND30,Aztreonam,173,172,149,86.127
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CAZ_ND30,Ceftazidime,173,172,148,85.549
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND30,Cefotaxime,173,172,137,79.191
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NIT_ND300,Nitrofurantoin,173,172,130,75.145
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMC_ND20,Amoxicillin/clavulanic acid,173,172,124,71.676
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SXT_ND1_2,Trimethoprim/sulfamethoxazole,173,172,119,68.786
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MNO_ND30,Minocycline,173,172,117,67.63
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,IPM_ND10,Imipenem,173,172,113,65.318
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFP_ND75,Cefoperazone,173,172,109,63.006
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCY_ND30,Tetracycline,173,172,105,60.694
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TOB_ND10,Tobramycin,173,172,97,56.069
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFM_ND5,Cefixime,173,172,95,54.913
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CXM_ND30,Cefuroxime,173,172,89,51.445
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CRO_ND30,Ceftriaxone,173,172,88,50.867
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CPD_ND10,Cefpodoxime,173,172,86,49.711
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NOR_ND10,Norfloxacin,173,172,86,49.711
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MEM_ND10,Meropenem,173,172,85,49.133
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TCC_ND75,Ticarcillin/clavulanic acid,173,172,76,43.931
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FEP_ND30,Cefepime,173,172,70,40.462
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CHL_ND30,Chloramphenicol,173,172,68,39.306
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AZM_ND15,Azithromycin,173,172,59,34.104
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOX_ND30,Cefoxitin,173,172,59,34.104
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NET_ND30,Netilmicin,173,172,57,32.948
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,SAM_ND10,Ampicillin/sulbactam,173,172,56,32.37
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CEC_ND30,Cefaclor,173,172,53,30.636
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,AMP_ND10,Ampicillin,173,172,52,30.058
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZO_ND30,Cefazolin,173,172,51,29.48
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOX_ND30,Doxycycline,173,172,51,29.48
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CZA_ND30,Ceftazidime/avibactam,173,172,50,28.902
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,DOR_ND10,Doripenem,173,172,44,25.434
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LVX_ND5,Levofloxacin,173,172,43,24.855
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ETP_ND10,Ertapenem,173,172,42,24.277
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FOS_ND200,Fosfomycin,173,172,42,24.277
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,NAL_ND30,Nalidixic acid,173,172,35,20.231
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TEC_ND30,Teicoplanin,173,172,26,15.029
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LNZ_ND30,Linezolid,173,172,22,12.717
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,ERY_ND15,Erythromycin,173,172,21,12.139
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLI_ND2,Clindamycin,173,172,18,10.405
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CLR_ND15,Clarithromycin,173,172,15,8.671
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,COL_ND10,Colistin,173,172,15,8.671
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,MFX_ND5,Moxifloxacin,173,172,12,6.936
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CTX_ND5,Cefotaxime,173,172,7,4.046
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,VAN_ND30,Vancomycin,173,172,7,4.046
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CSL_ND30,Cefoperazone/sulbactam,173,172,5,2.89
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,TGC_ND15,Tigecycline,173,172,4,2.312
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,CFR_ND30,Cefadroxil,173,172,1,0.578
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,FPT_ND,Cefepime/tazobactam,173,172,1,0.578
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,LEX_ND30,Cephalexin,173,172,1,0.578
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,PAZ_ND,Pazufloxacin,173,172,1,0.578

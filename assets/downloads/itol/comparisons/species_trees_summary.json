@@ -1,0 +1,62 @@
+[
+  {
+    "key": "ecoli",
+    "title": "Escherichia coli",
+    "taxa": 62,
+    "reference": "GU692KP",
+    "parsnp_clusters": 2840,
+    "parsnp_total_cov": "31.0%",
+    "polymorphic_snps": 92260,
+    "best_model_BIC": "GTR+F+R4",
+    "rooting": "midpoint",
+    "tree_file": "species_trees/ecoli/tree_ecoli_core_snp_ml.nwk"
+  },
+  {
+    "key": "klebsiella",
+    "title": "Klebsiella pneumoniae complex",
+    "taxa": 55,
+    "reference": "GU601ST",
+    "parsnp_clusters": 2347,
+    "parsnp_total_cov": "21.6%",
+    "polymorphic_snps": 96240,
+    "best_model_BIC": "GTR+F+R4",
+    "rooting": "outgroup(6)",
+    "tree_file": "species_trees/klebsiella/tree_klebsiella_core_snp_ml.nwk"
+  },
+  {
+    "key": "paeruginosa",
+    "title": "Pseudomonas aeruginosa",
+    "taxa": 26,
+    "reference": "GU898AS",
+    "parsnp_clusters": 580,
+    "parsnp_total_cov": "3.6%",
+    "polymorphic_snps": 11617,
+    "best_model_BIC": "GTR+F",
+    "rooting": "midpoint",
+    "tree_file": "species_trees/paeruginosa/tree_paeruginosa_core_snp_ml.nwk"
+  },
+  {
+    "key": "abaumannii",
+    "title": "Acinetobacter baumannii",
+    "taxa": 16,
+    "reference": "GU422EC",
+    "parsnp_clusters": 1011,
+    "parsnp_total_cov": "33.2%",
+    "polymorphic_snps": 73852,
+    "best_model_BIC": "GTR",
+    "rooting": "midpoint",
+    "tree_file": "species_trees/abaumannii/tree_abaumannii_core_snp_ml.nwk"
+  },
+  {
+    "key": "saureus",
+    "title": "Staphylococcus aureus",
+    "taxa": 14,
+    "reference": "GU897MRSA",
+    "parsnp_clusters": 1012,
+    "parsnp_total_cov": "40.4%",
+    "polymorphic_snps": 70254,
+    "best_model_BIC": "GTR+F",
+    "rooting": "midpoint",
+    "tree_file": "species_trees/saureus/tree_saureus_core_snp_ml.nwk"
+  }
+]

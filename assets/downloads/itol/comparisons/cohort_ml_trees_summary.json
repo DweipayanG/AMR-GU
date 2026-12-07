@@ -1,0 +1,22 @@
+[
+  {
+    "tree": "tree_16s_rrna_ml.nwk",
+    "taxa": 214,
+    "sites": 1536,
+    "best_model_BIC": "TIM3+F+R3"
+  },
+  {
+    "tree": "tree_core24_markers_ml.nwk",
+    "taxa": 216,
+    "genes": 24,
+    "sites": 11700,
+    "best_model_BIC": "LG+F+I+G4"
+  },
+  {
+    "tree": "tree_rmlst50_concat_ml.nwk",
+    "taxa": 213,
+    "genes": 50,
+    "sites": 20540,
+    "best_model_BIC": "GTR+F+I+G4"
+  }
+]

@@ -1,0 +1,12 @@
+﻿source_file,method,organism_group,source_rows,mdr_lower_bound,mdr_unresolved_in_scope,out_of_scope,unresolved_under_three_evaluable_categories,mrsa_exception_included,exact_mrsa_note_included,pae_xdr_numeric_lower_bound,xdr_confirmation,pdr_confirmation
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,Selected Enterobacterales,427,290,137,0,0,0,0,,Unassigned,Unassigned
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,Acinetobacter spp.,58,47,11,0,0,0,0,,Unassigned,Unassigned
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,Pseudomonas aeruginosa,97,54,43,0,0,0,0,0,Unassigned,Unassigned
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,Staphylococcus aureus,88,62,26,0,0,58,0,,Unassigned,Unassigned
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,Enterococcus spp.,72,0,72,0,72,0,0,,Unassigned,Unassigned
+FINAL_VITEK_IND-GJ-HH-008-2025.sqlite,VITEK MIC,Outside screened organism groups,161,0,0,161,0,0,0,,Unassigned,Unassigned
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,Selected Enterobacterales,116,103,13,0,0,0,0,,Unassigned,Unassigned
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,Acinetobacter spp.,2,2,0,0,0,0,0,,Unassigned,Unassigned
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,Pseudomonas aeruginosa,17,11,6,0,0,0,0,2,Unassigned,Unassigned
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,Staphylococcus aureus,15,12,3,0,0,10,1,,Unassigned,Unassigned
+02 Disk_IND-GJ-HH-008-2022.sqlite,Disk diffusion,Outside screened organism groups,23,0,0,23,0,0,0,,Unassigned,Unassigned

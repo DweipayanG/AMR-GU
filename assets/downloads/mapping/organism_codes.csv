@@ -1,0 +1,55 @@
+whonet_code,dictionary_name,display_name,comparison_rank,comparison_taxon
+139,Vibrio cholerae O139,Vibrio cholerae O139,serogroup,Vibrio cholerae
+aba,Acinetobacter baumannii,Acinetobacter baumannii,species,Acinetobacter baumannii
+ac-,Acinetobacter sp.,Acinetobacter spp.,genus,Acinetobacter
+ade,Achromobacter denitrificans,Achromobacter denitrificans,species,Achromobacter denitrificans
+aju,Acinetobacter junii,Acinetobacter junii,species,Acinetobacter junii
+alw,Acinetobacter lwoffii,Acinetobacter lwoffii,species,Acinetobacter lwoffii
+axy,Achromobacter xylosoxidans ss. xylosoxidans,Achromobacter xylosoxidans,species,Achromobacter xylosoxidans
+eae,Klebsiella aerogenes,Klebsiella aerogenes,species,Klebsiella aerogenes
+ecl,Enterobacter cloacae,Enterobacter cloacae,species,Enterobacter cloacae
+eco,Escherichia coli,Escherichia coli,species,Escherichia coli
+ecx,Enterobacter cloacae complex,Enterobacter cloacae complex,complex,Enterobacter
+efa,Enterococcus faecalis,Enterococcus faecalis,species,Enterococcus faecalis
+efm,Enterococcus faecium,Enterococcus faecium,species,Enterococcus faecium
+ega,Enterococcus gallinarum,Enterococcus gallinarum,species,Enterococcus gallinarum
+ent,Enterococcus sp.,Enterococcus spp.,genus,Enterococcus
+fin,Chryseobacterium indologenes,Chryseobacterium indologenes,species,Chryseobacterium indologenes
+fme,Elizabethkingia meningoseptica,Elizabethkingia meningoseptica,species,Elizabethkingia meningoseptica
+kl-,Klebsiella sp.,Klebsiella spp.,genus,Klebsiella
+kpn,Klebsiella pneumoniae ss. pneumoniae,Klebsiella pneumoniae,species,Klebsiella pneumoniae
+lcs,Lactobacillus casei,Lactobacillus casei,species,Lactobacillus casei
+pae,Pseudomonas aeruginosa,Pseudomonas aeruginosa,species,Pseudomonas aeruginosa
+pal,Providencia alcalifaciens,Providencia alcalifaciens,species,Providencia alcalifaciens
+pce,Burkholderia cepacia,Burkholderia cepacia,species,Burkholderia cepacia
+pgi,Porphyromonas gingivalis,Porphyromonas gingivalis,species,Porphyromonas gingivalis
+pmi,Proteus mirabilis,Proteus mirabilis,species,Proteus mirabilis
+ppi,Ralstonia pickettii,Ralstonia pickettii,species,Ralstonia pickettii
+ppm,Burkholderia pseudomallei,Burkholderia pseudomallei,species,Burkholderia pseudomallei
+ppu,Pseudomonas putida,Pseudomonas putida,species,Pseudomonas putida
+ps-,Pseudomonas sp.,Pseudomonas spp.,genus,Pseudomonas
+pvu,Proteus vulgaris,Proteus vulgaris,species,Proteus vulgaris
+saa,Salmonella Paratyphi A,Salmonella enterica serovar Paratyphi A,serovar,Salmonella enterica
+sat,Salmonella Typhi,Salmonella enterica serovar Typhi,serovar,Salmonella enterica
+sau,Staphylococcus aureus ss. aureus,Staphylococcus aureus,species,Staphylococcus aureus
+scn,"Staphylococcus, coagulase negative",Coagulase-negative staphylococci,group,Staphylococcus
+sem,Serratia entomophila,Serratia entomophila,species,Serratia entomophila
+sep,Staphylococcus epidermidis,Staphylococcus epidermidis,species,Staphylococcus epidermidis
+sfo,Serratia fonticola,Serratia fonticola,species,Serratia fonticola
+sgc,Streptococcus agalactiae,Streptococcus agalactiae,species,Streptococcus agalactiae
+sgo,Streptococcus gordonii,Streptococcus gordonii,species,Streptococcus gordonii
+shi,Shigella sp.,Shigella spp.,genus,Shigella
+shl,Staphylococcus haemolyticus,Staphylococcus haemolyticus,species,Staphylococcus haemolyticus
+sia,Streptococcus infantarius,Streptococcus infantarius,species,Streptococcus infantarius
+slu,Staphylococcus lugdunensis,Staphylococcus lugdunensis,species,Staphylococcus lugdunensis
+sma,Serratia marcescens,Serratia marcescens,species,Serratia marcescens
+smt,Streptococcus mitis,Streptococcus mitis,species,Streptococcus mitis
+smu,Streptococcus mutans,Streptococcus mutans,species,Streptococcus mutans
+spn,Streptococcus pneumoniae,Streptococcus pneumoniae,species,Streptococcus pneumoniae
+spu,Streptococcus gallolyticus ss. pasteurianus,Streptococcus gallolyticus,species,Streptococcus gallolyticus
+spy,Streptococcus pyogenes,Streptococcus pyogenes,species,Streptococcus pyogenes
+ssn,Streptococcus sanguinis,Streptococcus sanguinis,species,Streptococcus sanguinis
+ssv,Sphingobacterium spiritivorum,Sphingobacterium spiritivorum,species,Sphingobacterium spiritivorum
+unk,Unknown,Unknown,unknown,
+vic,Vibrio cholerae,Vibrio cholerae,species,Vibrio cholerae
+vo1,Vibrio cholerae O1,Vibrio cholerae O1,serogroup,Vibrio cholerae

@@ -1,0 +1,17 @@
+sample	consensus_species	assembly_purity	primary_mlst	parsnp_core_cov_pct
+GU245AB	Acinetobacter baumannii	PURE	abaumannii_2 ST2	62.7
+GU376AS	Acinetobacter baumannii	TRACE_MIXED	abaumannii_2 ST2	61.4
+GU422EC	Acinetobacter baumannii	PURE	abaumannii_2 ST164	62.7
+GU429AS	Acinetobacter baumannii	PURE	abaumannii_2 ST2	62.6
+GU435AS	Acinetobacter baumannii	TRACE_MIXED	abaumannii_2 ST622	58.6
+GU603EC	Acinetobacter baumannii	TRACE_MIXED	abaumannii_2 ST2	61.5
+GU629PA	Acinetobacter baumannii	PURE	abaumannii_2 ST1	61.2
+GU633MRSA	Acinetobacter baumannii	POLYMICROBIAL_MIXED	abaumannii_2	13.0
+GU634KS	Acinetobacter baumannii	PURE	abaumannii_2 ST1	61.3
+GU684AS	Acinetobacter baumannii	PURE	abaumannii_2 ST2	61.1
+GU688KP	Acinetobacter baumannii	TRACE_MIXED	abaumannii_2 ST2	58.1
+GU689EC	Acinetobacter baumannii	POLYMICROBIAL_MIXED	abaumannii_2 ST2	23.8
+GU707EC	Acinetobacter baumannii	POLYMICROBIAL_MIXED	abaumannii_2	19.3
+GU776EC	Acinetobacter baumannii	POLYMICROBIAL_MIXED	abaumannii_2 ST2	13.9
+GU896AS	Acinetobacter baumannii	POLYMICROBIAL_MIXED	abaumannii_2 ST149	19.4
+GU906AS	Acinetobacter baumannii	TRACE_MIXED	abaumannii_2 ST2	57.6

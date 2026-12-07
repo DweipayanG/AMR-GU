@@ -1,0 +1,7 @@
+tree_a	tree_b	shared_taxa	splits_a	splits_b	shared_splits	rf_distance	rf_similarity_pct	patristic_pearson_r
+Core24_Proteins_ML	rMLST50_CDS_ML	213	210	210	64	292	30.48	0.9402
+Core24_Proteins_ML	16S_rRNA_ML	213	210	210	25	370	11.9	0.8815
+Core24_Proteins_ML	WholeGenome_Mash_NJ	216	213	213	29	368	13.62	0.6915
+rMLST50_CDS_ML	16S_rRNA_ML	210	207	207	25	364	12.08	0.852
+rMLST50_CDS_ML	WholeGenome_Mash_NJ	213	210	210	35	350	16.67	0.715
+16S_rRNA_ML	WholeGenome_Mash_NJ	214	211	211	13	396	6.16	0.6263

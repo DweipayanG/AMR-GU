@@ -1,0 +1,63 @@
+sample	consensus_species	assembly_purity	primary_mlst	parsnp_core_cov_pct
+GU02KP	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST361	33.7
+GU03KS	Escherichia coli	PURE	ecoli_achtman_4 ST410	34.3
+GU113PA	Escherichia coli	PURE	ecoli_achtman_4 ST8346	33.4
+GU114EC	Escherichia coli	PURE	ecoli_achtman_4 ST73	32.2
+GU116EC	Escherichia coli	PURE	ecoli_achtman_4 ST2083	34.4
+GU117EC	Escherichia coli	PURE	ecoli_achtman_4 ST131	34.5
+GU124KP	Escherichia coli	PURE	ecoli_achtman_4 ST410	35.3
+GU126EC	Escherichia coli	PURE	ecoli_achtman_4 ST1193	34.4
+GU128EC	Escherichia coli	PURE	ecoli_achtman_4 ST405	33.8
+GU131AC	Escherichia coli	PURE	ecoli_achtman_4 ST648	34.7
+GU134ABC	Escherichia coli	PURE	ecoli_achtman_4 ST167	36.0
+GU210PS	Escherichia coli	PURE	ecoli_achtman_4 ST14	32.2
+GU218PS	Escherichia coli	POLYMICROBIAL_MIXED	ecoli	41.9
+GU355KP	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST10	37.1
+GU357KP	Escherichia coli	PURE	ecoli_achtman_4 ST90	34.3
+GU358EC	Escherichia coli	PURE	ecoli_achtman_4 ST295	36.3
+GU372EC	Escherichia coli	PURE	ecoli_achtman_4 ST131	34.0
+GU383EC	Escherichia coli	PURE	ecoli_achtman_4 ST167	34.7
+GU393EC	Escherichia coli	PURE	ecoli_achtman_4 ST48	36.5
+GU403EC	Escherichia coli	PURE	ecoli_achtman_4 ST2851	34.2
+GU424EC	Escherichia coli	PURE	ecoli_achtman_4 ST38	31.7
+GU425EC	Escherichia coli	PURE	ecoli_achtman_4 ST12	32.8
+GU439EC	Escherichia coli	PURE	ecoli_achtman_4 ST10	33.7
+GU440EC	Escherichia coli	PURE	ecoli_achtman_4 ST38	32.9
+GU452EC	Escherichia coli	PURE	ecoli_achtman_4 ST156	36.3
+GU514EC	Escherichia coli	PURE	ecoli_achtman_4 ST636	34.5
+GU516EC	Escherichia coli	PURE	ecoli_achtman_4 ST410	35.4
+GU522EC	Escherichia coli	PURE	ecoli_achtman_4 ST167	34.6
+GU525EC	Escherichia coli	PURE	ecoli ST681	35.7
+GU530EC	Escherichia coli	PURE	ecoli_achtman_4 ST117	34.0
+GU535EC	Escherichia coli	PURE	ecoli_achtman_4 ST69	32.4
+GU599KS	Escherichia coli	PURE	ecoli_achtman_4 ST448	32.4
+GU600EC	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST90	34.0
+GU610AB	Escherichia coli	PURE	ecoli_achtman_4 ST131	32.1
+GU631PA	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST617	33.4
+GU675EC	Escherichia coli	PURE	ecoli_achtman_4 ST6303	33.3
+GU681PA	Escherichia coli	PURE	ecoli_achtman_4 ST131	32.9
+GU687EC	Escherichia coli	PURE	ecoli_achtman_4 ST940	34.5
+GU690EC	Escherichia coli	PURE	ecoli_achtman_4 ST131	33.1
+GU691EC	Escherichia coli	PURE	ecoli_achtman_4 ST12	32.6
+GU692KP	Escherichia coli	PURE	ecoli_achtman_4 ST12	32.6
+GU693EC	Escherichia coli	PURE	ecoli ST2	34.1
+GU695EC	Escherichia coli	PURE	ecoli_achtman_4 ST167	33.2
+GU698EC	Escherichia coli	POLYMICROBIAL_MIXED	ecoli_achtman_4 ST410	13.2
+GU705EC	Escherichia coli	POLYMICROBIAL_MIXED	ecoli ST43	12.3
+GU747KS	Escherichia coli	PURE	ecoli_achtman_4 ST162	36.9
+GU753EC	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST131	33.1
+GU754EC	Escherichia coli	PURE	ecoli_achtman_4 ST131	33.4
+GU764EC	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST131	31.3
+GU770VC	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST130	33.1
+GU771VC	Escherichia coli	PURE	ecoli_achtman_4 ST410	36.1
+GU773EC	Escherichia coli	POLYMICROBIAL_MIXED	ecoli_achtman_4 ST131	27.5
+GU775KP	Escherichia coli	PURE	ecoli_achtman_4 ST131	34.0
+GU777EC	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST648	30.8
+GU778KP	Escherichia coli	POLYMICROBIAL_MIXED	ecoli_achtman_4	30.2
+GU855EC	Escherichia coli	PURE	ecoli_achtman_4 ST410	34.4
+GU860EC	Escherichia coli	POLYMICROBIAL_MIXED	ecoli_achtman_4 ST131	31.3
+GU862EC	Escherichia coli	PURE	ecoli_achtman_4 ST405	31.8
+GU864EC	Escherichia coli	PURE	ecoli_achtman_4 ST167	34.5
+GU887EC	Escherichia coli	POLYMICROBIAL_MIXED	ecoli_achtman_4	20.3
+GU888EC	Escherichia coli	POLYMICROBIAL_MIXED	ecoli_achtman_4	24.8
+GU889EC	Escherichia coli	TRACE_MIXED	ecoli_achtman_4 ST73	31.1

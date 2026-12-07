@@ -1,0 +1,5 @@
+﻿method,link_cohort,source_records,mdr_lower_bound,mdr_unresolved_in_scope,out_of_scope
+VITEK MIC,Exact WGS links,171,122,34,15
+VITEK MIC,No exact WGS link,732,331,255,146
+Disk diffusion,Exact WGS links,53,43,4,6
+Disk diffusion,No exact WGS link,120,85,18,17
